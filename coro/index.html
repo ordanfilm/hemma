@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv" data-v="e5cd73c4">
+<html lang="sv" data-v="41240f46">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
@@ -21,7 +21,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="manifest" href="manifest.json">
+<script>/* iPhone får ett manifest utan startadress. Då blir hemskärmens adress den man står på, med en väns kod i. Apples motor läser länken i samma stund som den läggs in, så den kan inte bytas efteråt. */
+{ const l = document.createElement('link'); l.rel = 'manifest'; l.href = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1) ? 'manifest-ios.json' : 'manifest.json'; document.head.append(l); }</script>
 <link rel="icon" href="icons/ikon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/ikon-180.png">
 <link rel="apple-touch-startup-image" href="icons/start/1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
@@ -36,13 +37,13 @@
 <link rel="apple-touch-startup-image" href="icons/start/828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="icons/start/1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="icons/start/750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="stylesheet" href="stil.9a621cea.css">
+<link rel="stylesheet" href="stil.95dac0d9.css">
 </head>
 <body>
 <canvas id="duk" class="av"></canvas>
 <main id="sidor"></main>
 <div class="start"><div class="startord"></div><div class="stav"><i style="transform:scaleX(.03)"></i></div><p></p></div>
 <noscript>Spelet behöver JavaScript.</noscript>
-<script type="module" src="app.KFYGXI6F.js"></script>
+<script type="module" src="app.IBUMT62G.js"></script>
 </body>
 </html>
