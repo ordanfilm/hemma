@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv" data-v="cda5096e">
+<html lang="sv" data-v="92c05bef">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
@@ -9,7 +9,8 @@
 <meta name="color-scheme" content="dark">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<!-- Svart, inte genomskinlig: med den genomskinliga statusraden gör iOS spelet en statusrad kortare än skärmen, så att menyn hamnar för högt. iPhone läser det här bara när spelet läggs på hemskärmen. -->
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Coro Cave">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
@@ -22,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script>/* iPhone får ett manifest utan startadress. Då blir hemskärmens adress den man står på, med en väns kod i. Apples motor läser länken i samma stund som den läggs in, så den kan inte bytas efteråt. */
-{ const l = document.createElement('link'); l.rel = 'manifest'; l.href = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1) ? 'manifest-ios.json' : 'manifest.json'; document.head.append(l); }</script>
+{ const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1), l = document.createElement('link'), k = document.documentElement.classList; l.rel = 'manifest'; l.href = ios ? 'manifest-ios.json' : 'manifest.json'; document.head.append(l); k.toggle('ios', ios); k.toggle('hemma', ios && navigator.standalone === true); }</script>
 <link rel="icon" href="icons/ikon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/ikon-180.png">
 <link rel="apple-touch-startup-image" href="icons/start/1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
@@ -37,13 +38,14 @@
 <link rel="apple-touch-startup-image" href="icons/start/828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="icons/start/1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="icons/start/750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="stylesheet" href="stil.c42c49ad.css">
+<link rel="stylesheet" href="stil.0815d4c4.css">
 </head>
 <body>
 <canvas id="duk" class="av"></canvas>
+<i class="overkant" aria-hidden="true"></i>
 <main id="sidor"></main>
 <div class="start"><div class="startord"></div><div class="stav"><i style="transform:scaleX(.03)"></i></div><p></p></div>
 <noscript>Spelet behöver JavaScript.</noscript>
-<script type="module" src="app.ZDVCRU3H.js"></script>
+<script type="module" src="app.YSCHV3PR.js"></script>
 </body>
 </html>
