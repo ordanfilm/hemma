@@ -1,8 +1,8 @@
 {
   "name": "Coro Cave",
   "short_name": "Coro Cave",
-  "description": "Hacka i mörkret. Hitta Coros. Handla, vandra och duellera.",
-  "lang": "sv",
+  "description": "Mine in the dark. Find Coros. Trade, wander and duel.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
