@@ -1,4 +1,4 @@
-import{B as b,C as P,J as k,K as O,N as T,O as K,Q as w,R as V,S as j,U as A,V as C,a as M,d as B,fa as F,g as y,ha as R,l as D,p as E,r as U,s as G,w as L,z as p}from"./del.LG3GMPC6.js";import{h}from"./del.PT42VT6I.js";var tt="varying vec2 vUv; void main() { vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }",et=`varying vec2 vUv; uniform sampler2D tBild; uniform vec2 uPx; uniform float uTroskel;
+import{B as b,C as P,J as k,K as O,N as T,O as K,Q as w,R as V,S as j,U as A,V as C,a as M,d as B,fa as F,g as y,ha as R,l as D,p as E,r as U,s as G,w as L,z as p}from"./del.KVOMC6UJ.js";import{h}from"./del.GG7HMWHZ.js";var tt="varying vec2 vUv; void main() { vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }",et=`varying vec2 vUv; uniform sampler2D tBild; uniform vec2 uPx; uniform float uTroskel;
   vec3 h(vec2 o) { return max(texture2D(tBild, vUv + o * uPx).rgb, 0.0); }
   vec3 val(vec3 c) { float l = max(c.r, max(c.g, c.b)); float k = max(l - uTroskel, 0.0); return c * (k / max(l, 1e-4)); }
   void main() {
