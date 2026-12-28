@@ -1,14 +1,6 @@
 {
- "t": 1798422855838,
+ "t": 1798422857714,
  "nu": [
-  {
-   "id": "chans",
-   "r": "Chanserna, turen och hackorna",
-   "x": "Hur ofta du hittar vad är omräknat, och varje hacka har fått en egen fördel. Provas nu.",
-   "k": 0.8,
-   "a": null,
-   "t": 1798420828394
-  },
   {
    "id": "nivaer",
    "r": "Nivåerna ner mot jordens kärna",
@@ -51,6 +43,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "chans",
+   "r": "Det finaste är svårare att få, och värt mer",
+   "x": "Från Legendary och uppåt är fynden värda två till fyra gånger mer, även de du redan har. På varje Coro står hur ovanlig den är.",
+   "b": [],
+   "t": 1798422857713
+  },
   {
    "id": "trappa",
    "r": "Du ser varje färg på vägen",
