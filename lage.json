@@ -1,13 +1,13 @@
 {
- "t": 1798452386853,
+ "t": 1798452388523,
  "nu": [
   {
    "id": "renhet",
    "r": "De nya i låg och hög renhet",
-   "x": "De trettio nya får egna bilder för låg och hög renhet, så att man ser på kroppen hur ren den är.",
-   "k": 0.15,
-   "a": "4 av 30",
-   "t": 1798444337843
+   "x": "De trettio nya får egna bilder när renheten är låg och hög.",
+   "k": 0.93,
+   "a": "28 av 30",
+   "t": 1798452388522
   },
   {
    "id": "raden",
