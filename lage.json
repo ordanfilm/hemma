@@ -1,7 +1,16 @@
 {
- "t": 1798420050481,
+ "t": 1798420050639,
  "nu": [],
  "klart": [
+  {
+   "id": "prat",
+   "r": "Skriv själv i Grottan",
+   "x": "Det du skriver kommer upp i en bubbla över huvudet, med din Coro bredvid.",
+   "b": [
+    "b/prat-1039296d-900x924.jpg"
+   ],
+   "t": 1798415640000
+  },
   {
    "id": "guldsten",
    "r": "Guldstenen är mycket ovanligare",
