@@ -1,14 +1,6 @@
 {
- "t": 1798431714224,
+ "t": 1798431724167,
  "nu": [
-  {
-   "id": "radiant",
-   "r": "Tio nya Radiant",
-   "x": "Alla tio är klara. Radon blev den sista: granit som har spruckit upp runt en lysande kärna. Versionen provas en sista gång och går sedan ut.",
-   "k": 0.95,
-   "a": "10 av 10",
-   "t": 1798431370984
-  },
   {
    "id": "hogst",
    "r": "Tio till: Astral, Exotic och Genesis",
@@ -43,6 +35,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "radiant",
+   "r": "Tio nya Radiant",
+   "x": "Fluorit, Radon, Cesium, Krypton, Fosfor, Irrbloss, Sankt Elmseld, Mareld, Neon och Torium. Nu finns det 124 att hitta. Djupa nivåer har fått egna Coros som trivs just där.",
+   "b": [
+    "b/radiant-34d1b858-900x476.jpg"
+   ],
+   "t": 1798431724029
+  },
   {
    "id": "verkstad",
    "r": "Verkstaden får plats på alla telefoner",
