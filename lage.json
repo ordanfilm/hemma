@@ -1,5 +1,5 @@
 {
- "t": 1798420050871,
+ "t": 1798420050982,
  "nu": [
   {
    "id": "chans",
@@ -16,6 +16,14 @@
    "k": null,
    "a": null,
    "t": 1798420050870
+  },
+  {
+   "id": "radiant",
+   "r": "Tio nya Coros i Radiant",
+   "x": "Ritas en i taget.",
+   "k": null,
+   "a": null,
+   "t": 1798420050981
   }
  ],
  "klart": [
