@@ -1,5 +1,5 @@
 {
- "t": 1798420051038,
+ "t": 1798420051094,
  "nu": [
   {
    "id": "chans",
@@ -32,6 +32,14 @@
    "k": null,
    "a": null,
    "t": 1798420051037
+  },
+  {
+   "id": "ljud",
+   "r": "Nya ljud när du hugger",
+   "x": "Flera olika prövas mot varandra.",
+   "k": null,
+   "a": null,
+   "t": 1798420051093
   }
  ],
  "klart": [
