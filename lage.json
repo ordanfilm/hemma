@@ -1,5 +1,5 @@
 {
- "t": 1798423242870,
+ "t": 1798423244604,
  "nu": [
   {
    "id": "nivaer",
@@ -20,10 +20,10 @@
   {
    "id": "hogst",
    "r": "Tio nya i Astral, Exotic och Genesis",
-   "x": "De finaste i spelet. Ritas en i taget.",
-   "k": null,
+   "x": "Alla tio är ritade. Tre görs om, och de första har fått sina riktiga bilder.",
+   "k": 0.4,
    "a": null,
-   "t": 1798420051037
+   "t": 1798423244603
   },
   {
    "id": "ljud",
