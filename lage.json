@@ -1,14 +1,6 @@
 {
- "t": 1798425947607,
+ "t": 1798426866228,
  "nu": [
-  {
-   "id": "nivaer",
-   "r": "Resan ner mot jordens kärna",
-   "x": "Alla fjorton är hopbyggda och provas en sista gång just nu. Sedan kommer de ut.",
-   "k": 0.98,
-   "a": null,
-   "t": 1798425947606
-  },
   {
    "id": "radiant",
    "r": "Tio nya Coros i Radiant",
@@ -51,6 +43,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "nivaer",
+   "r": "En riktig resa ner mot jordens kärna",
+   "x": "Alla fjorton nivåer är nya. Man går från gråberg genom sand, is och glöd ända ner till kärnan. Mörkt runt om och stenen i fokus. Två helt nya stenar att hacka.",
+   "b": [
+    "b/nivaer-c89a2b29-900x740.jpg"
+   ],
+   "t": 1798426866089
+  },
   {
    "id": "chans",
    "r": "Det finaste är svårare att få, och värt mer",
