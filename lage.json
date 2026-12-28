@@ -1,5 +1,5 @@
 {
- "t": 1798422908639,
+ "t": 1798423242870,
  "nu": [
   {
    "id": "nivaer",
@@ -12,10 +12,10 @@
   {
    "id": "radiant",
    "r": "Tio nya Coros i Radiant",
-   "x": "Ritas en i taget.",
-   "k": null,
+   "x": "Alla tio är ritade. Två görs om för att bli bättre, sedan får de sina riktiga bilder.",
+   "k": 0.4,
    "a": null,
-   "t": 1798420050981
+   "t": 1798423242868
   },
   {
    "id": "hogst",
