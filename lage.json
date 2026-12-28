@@ -1,13 +1,13 @@
 {
- "t": 1798427533257,
+ "t": 1798428702850,
  "nu": [
   {
    "id": "radiant",
-   "r": "Tio nya Coros i Radiant",
-   "x": "Sju av tio har fått sina riktiga bilder, senast Krypton. Mareld, Fosfor och Radon står på tur.",
-   "k": 0.68,
-   "a": "7 av 10",
-   "t": 1798427531446
+   "r": "Tio nya Radiant",
+   "x": "Åtta av tio har fått sina riktiga bilder, senast Mareld. Fosfor och Radon står på tur.",
+   "k": 0.78,
+   "a": "8 av 10",
+   "t": 1798428702849
   },
   {
    "id": "hogst",
