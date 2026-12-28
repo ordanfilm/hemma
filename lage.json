@@ -1,5 +1,5 @@
 {
- "t": 1798421149758,
+ "t": 1798421648972,
  "nu": [
   {
    "id": "chans",
@@ -56,6 +56,14 @@
    "k": 0.85,
    "a": null,
    "t": 1798421149758
+  },
+  {
+   "id": "ljusinne",
+   "r": "Ljuset inifrån stenarna",
+   "x": "Ljuset ligger djupt inne i sprickorna och bara lite läcker ut. Provas nu.",
+   "k": 0.8,
+   "a": null,
+   "t": 1798421648971
   }
  ],
  "klart": [
@@ -93,10 +101,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "ljusinne",
-   "r": "Ljuset inifrån stenarna"
-  },
   {
    "id": "sista",
    "r": "De sista tio nya Coros"
