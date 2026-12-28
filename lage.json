@@ -1,5 +1,5 @@
 {
- "t": 1798427069808,
+ "t": 1798427071544,
  "nu": [
   {
    "id": "radiant",
@@ -12,10 +12,10 @@
   {
    "id": "hogst",
    "r": "Tio nya i Astral, Exotic och Genesis",
-   "x": "Alla tio är ritade. Quasar, Supernova och Vit dvärg har fått sina riktiga bilder.",
-   "k": 0.45,
-   "a": "3 av 10",
-   "t": 1798425942371
+   "x": "Alla tio är ritade. Quasar, Supernova, Vit dvärg och Zirkon har fått sina riktiga bilder.",
+   "k": 0.5,
+   "a": "4 av 10",
+   "t": 1798427071543
   },
   {
    "id": "ljud",
