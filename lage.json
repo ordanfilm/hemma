@@ -1,5 +1,5 @@
 {
- "t": 1798425386619,
+ "t": 1798425940469,
  "nu": [
   {
    "id": "nivaer",
@@ -12,10 +12,10 @@
   {
    "id": "radiant",
    "r": "Tio nya Coros i Radiant",
-   "x": "Alla tio är ritade. Fluorit har fått sina riktiga bilder, Neon är på tur.",
-   "k": 0.45,
-   "a": null,
-   "t": 1798425068217
+   "x": "Fluorit, Neon och Irrbloss är klara i spelet. De andra sju får sina riktiga bilder nu.",
+   "k": 0.55,
+   "a": "3 av 10",
+   "t": 1798425940467
   },
   {
    "id": "hogst",
