@@ -1,5 +1,5 @@
 {
- "t": 1798452385122,
+ "t": 1798452386853,
  "nu": [
   {
    "id": "renhet",
@@ -12,10 +12,10 @@
   {
    "id": "raden",
    "r": "Raden i stället för ryggsäcken",
-   "x": "Stenarna du får ligger på rad under den du hackar på. Tryck på en så kommer den härnäst. Efter ljuden.",
-   "k": 0.05,
+   "x": "Stenarna ligger i en rad under den du hackar på. Byggd, de sista proven går.",
+   "k": 0.85,
    "a": null,
-   "t": 1798451254467
+   "t": 1798452386853
   }
  ],
  "klart": [
