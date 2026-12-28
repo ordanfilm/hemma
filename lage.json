@@ -1,16 +1,16 @@
 {
- "t": 1798454760459,
- "nu": [
+ "t": 1798455385225,
+ "nu": [],
+ "klart": [
   {
    "id": "admin",
    "r": "Admin: testa alla Coros",
-   "x": "En sida där man kan titta på och prova varje Coro. Provas nu, ute strax.",
-   "k": 0.8,
-   "a": null,
-   "t": 1798454760458
-  }
- ],
- "klart": [
+   "x": "Alla 144 på en sida i Inställningar. Se dem i låg, hög och väckt, spela öppningen, gå runt i Grottan eller prova en duell. Inget hamnar i samlingen.",
+   "b": [
+    "b/admin-d7465f07-900x1942.jpg"
+   ],
+   "t": 1798455385112
+  },
   {
    "id": "renhet",
    "r": "De nya i låg och hög renhet",
