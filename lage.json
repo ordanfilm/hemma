@@ -1,5 +1,5 @@
 {
- "t": 1798451250566,
+ "t": 1798451252400,
  "nu": [
   {
    "id": "ljud",
@@ -12,10 +12,10 @@
   {
    "id": "musik",
    "r": "Musik i spelet",
-   "x": "Klar att lyssna på, nu ihop med de nya huggen och nivåerna. Den kommer inte in i spelet förrän ni har sagt ja.",
-   "k": 1,
-   "a": "väntar på er",
-   "t": 1798429847262
+   "x": "Ni valde A, den låga. Den byggs in nu, med en knapp i inställningar för att stänga av den.",
+   "k": 0.6,
+   "a": null,
+   "t": 1798451252399
   },
   {
    "id": "renhet",
