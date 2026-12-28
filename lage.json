@@ -1,13 +1,13 @@
 {
- "t": 1798452388523,
+ "t": 1798452976171,
  "nu": [
   {
    "id": "renhet",
-   "r": "De nya i låg och hög renhet",
-   "x": "De trettio nya får egna bilder när renheten är låg och hög.",
+   "r": "Låg och hög renhet för de nya",
+   "x": "28 av 30 klara. De får egna bilder för låg och hög renhet, precis som de andra. Eld och Neon är kvar.",
    "k": 0.93,
-   "a": "28 av 30",
-   "t": 1798452388522
+   "a": "--torr",
+   "t": 1798452976160
   },
   {
    "id": "raden",
