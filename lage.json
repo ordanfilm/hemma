@@ -1,5 +1,5 @@
 {
- "t": 1798420051150,
+ "t": 1798420051206,
  "nu": [
   {
    "id": "chans",
@@ -48,6 +48,14 @@
    "k": null,
    "a": null,
    "t": 1798420051149
+  },
+  {
+   "id": "bygget",
+   "r": "Sidan Bygget",
+   "x": "Här syns vad som görs, och telefonen säger till när något är klart.",
+   "k": null,
+   "a": null,
+   "t": 1798420051205
   }
  ],
  "klart": [
