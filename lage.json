@@ -1,14 +1,6 @@
 {
- "t": 1798452383240,
+ "t": 1798452385122,
  "nu": [
-  {
-   "id": "musik",
-   "r": "Musik i spelet",
-   "x": "Ni valde A, den låga. Den byggs in nu, med en knapp i inställningar för att stänga av den.",
-   "k": 0.6,
-   "a": null,
-   "t": 1798451252399
-  },
   {
    "id": "renhet",
    "r": "De nya i låg och hög renhet",
@@ -27,6 +19,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "musik",
+   "r": "Låg musik på varje nivå",
+   "x": "Alla fjorton nivåer har sin egen lugna stämning. Den blir tyst före en stor öppning. Stäng av den i Inställningar, under Ljud.",
+   "b": [
+    "b/musik-afde9fbc-786x1704.jpg"
+   ],
+   "t": 1798452384992
+  },
   {
    "id": "ljud",
    "r": "Nya ljud på hackan och varje rarity",
