@@ -1,5 +1,5 @@
 {
- "t": 1798431724167,
+ "t": 1798431727431,
  "nu": [
   {
    "id": "hogst",
@@ -27,11 +27,11 @@
   },
   {
    "id": "sista",
-   "r": "De sista tio nya Coros",
-   "x": "Sex Void, en Genesis och tre Singularity. Alla tio har fått sin öppning, sin röst och sin text. Nu väntar de på sina riktiga bilder.",
-   "k": 0.45,
+   "r": "De sista tio",
+   "x": "Sex Void, en Genesis och tre Singularity. De har sina öppningar, röster och rörelser. Bilderna tas efter nästa omgång.",
+   "k": 0.5,
    "a": null,
-   "t": 1798430652312
+   "t": 1798431727430
   }
  ],
  "klart": [
