@@ -1,5 +1,5 @@
 {
- "t": 1798423244604,
+ "t": 1798423246214,
  "nu": [
   {
    "id": "nivaer",
@@ -40,6 +40,14 @@
    "k": null,
    "a": null,
    "t": 1798420051149
+  },
+  {
+   "id": "sista",
+   "r": "De sista tio nya Coros",
+   "x": "Sex Void, en Genesis och tre Singularity. Idéerna ritas nu.",
+   "k": 0.05,
+   "a": null,
+   "t": 1798423246214
   }
  ],
  "klart": [
@@ -119,10 +127,5 @@
    "t": 1798412580000
   }
  ],
- "kvar": [
-  {
-   "id": "sista",
-   "r": "De sista tio nya Coros"
-  }
- ]
+ "kvar": []
 }
