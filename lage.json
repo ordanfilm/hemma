@@ -1,14 +1,6 @@
 {
- "t": 1798442811050,
+ "t": 1798444335990,
  "nu": [
-  {
-   "id": "hogst",
-   "r": "Tjugo till: Astral, Exotic, Void, Genesis och Singularity",
-   "x": "Alla tjugo är klara. Nu byggs de in i spelet och provas en sista gång, sedan går de ut.",
-   "k": 0.9,
-   "a": "20 av 20",
-   "t": 1798442811049
-  },
   {
    "id": "ljud",
    "r": "Nya ljud när du hugger",
@@ -27,6 +19,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "hogst",
+   "r": "Tjugo nya Coros",
+   "x": "Blodmåne, Kvasar, Avgrund, Pangaea, Multiversum och femton till. Nu finns det 144 att hitta. Varje djup nivå har en egen Coro som bara finns där och längre ner.",
+   "b": [
+    "b/hogst-eac92317-900x624.jpg"
+   ],
+   "t": 1798444335902
+  },
   {
    "id": "radiant",
    "r": "Tio nya Radiant",
