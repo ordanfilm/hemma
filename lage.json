@@ -1,6 +1,15 @@
 {
- "t": 1798455385225,
- "nu": [],
+ "t": 1798467002503,
+ "nu": [
+  {
+   "id": "aura",
+   "r": "Ny aura och större Coros i Grottan",
+   "x": "Auran blir en flamma runt kroppen, ljuset får tjocklek, clashen blir mjuk plasma, marken går sönder och stenar svävar. De små blir större.",
+   "k": 0.35,
+   "a": null,
+   "t": 1798467002501
+  }
+ ],
  "klart": [
   {
    "id": "admin",
