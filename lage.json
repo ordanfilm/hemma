@@ -1,7 +1,14 @@
 {
- "t": 1798420050371,
+ "t": 1798420050481,
  "nu": [],
  "klart": [
+  {
+   "id": "guldsten",
+   "r": "Guldstenen är mycket ovanligare",
+   "x": "Nu kommer den ungefär en gång på tusen stenar.",
+   "b": [],
+   "t": 1798415280000
+  },
   {
    "id": "nivaer14",
    "r": "Fjorton nivåer med mörkare bakgrund",
