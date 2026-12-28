@@ -1,14 +1,6 @@
 {
- "t": 1798451254468,
+ "t": 1798452383240,
  "nu": [
-  {
-   "id": "ljud",
-   "r": "Nya ljud när du hugger",
-   "x": "Ni valde A: korta toner ur stenen, och en egen liten melodi för varje rarity. Byggs in i spelet nu.",
-   "k": 0.6,
-   "a": null,
-   "t": 1798451250565
-  },
   {
    "id": "musik",
    "r": "Musik i spelet",
@@ -35,6 +27,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "ljud",
+   "r": "Nya ljud på hackan och varje rarity",
+   "x": "Hackan låter som sten mot sten, med en ton som passar nivån man är på. Varje rarity har en egen liten melodi när den kliver fram.",
+   "b": [],
+   "t": 1798452383239
+  },
   {
    "id": "hogst",
    "r": "Tjugo nya Coros",
