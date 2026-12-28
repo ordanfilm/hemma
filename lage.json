@@ -1,13 +1,13 @@
 {
- "t": 1798425945772,
+ "t": 1798425947607,
  "nu": [
   {
    "id": "nivaer",
    "r": "Resan ner mot jordens kärna",
-   "x": "Alla fjorton är klara. De läggs ihop med nattens andra rättningar och provas en sista gång innan de kommer ut.",
-   "k": 0.95,
+   "x": "Alla fjorton är hopbyggda och provas en sista gång just nu. Sedan kommer de ut.",
+   "k": 0.98,
    "a": null,
-   "t": 1798425386618
+   "t": 1798425947606
   },
   {
    "id": "radiant",
