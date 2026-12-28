@@ -1,5 +1,5 @@
 {
- "t": 1798425944104,
+ "t": 1798425945772,
  "nu": [
   {
    "id": "nivaer",
@@ -36,10 +36,10 @@
   {
    "id": "musik",
    "r": "Musik i spelet",
-   "x": "Lugna melodier prövas.",
-   "k": null,
-   "a": null,
-   "t": 1798420051149
+   "x": "Ett prov är klart att lyssna på. Varje nivå har sin egen stämning. Den kommer inte in i spelet förrän ni har sagt ja.",
+   "k": 1,
+   "a": "väntar på er",
+   "t": 1798425945771
   },
   {
    "id": "sista",
