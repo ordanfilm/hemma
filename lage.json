@@ -1,13 +1,13 @@
 {
- "t": 1798422857714,
+ "t": 1798422908639,
  "nu": [
   {
    "id": "nivaer",
    "r": "Nivåerna ner mot jordens kärna",
-   "x": "Berget får se ut som det gör på riktigt, hela vägen ner.",
-   "k": null,
+   "x": "Fjorton platser som ser ut som berget gör på riktigt, från grottan med dagsljus till järnkärnan. De slutliga bilderna görs nu.",
+   "k": 0.75,
    "a": null,
-   "t": 1798420050870
+   "t": 1798422908638
   },
   {
    "id": "radiant",
