@@ -1,5 +1,5 @@
 {
- "t": 1798441760850,
+ "t": 1798441762716,
  "nu": [
   {
    "id": "hogst",
@@ -24,14 +24,6 @@
    "k": 1,
    "a": "väntar på er",
    "t": 1798429847262
-  },
-  {
-   "id": "sista",
-   "r": "De sista tio",
-   "x": "Pausat en stund. De har sina öppningar, röster och rörelser. Bilderna återstår.",
-   "k": 0.5,
-   "a": null,
-   "t": 1798432037131
   }
  ],
  "klart": [
