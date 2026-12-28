@@ -1,5 +1,5 @@
 {
- "t": 1798422851685,
+ "t": 1798422853658,
  "nu": [
   {
    "id": "chans",
@@ -51,6 +51,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "hackor",
+   "r": "Hackorna gör olika saker",
+   "x": "Varje hacka har en egen fördel, och du ser exakt vad den gör. Under Tur ser du dina chanser nu och efter nästa nivå.",
+   "b": [
+    "b/hackor-af2a9334-900x822.jpg"
+   ],
+   "t": 1798422853495
+  },
   {
    "id": "dubb",
    "r": "Sälj alla dubbletter på en gång",
