@@ -1,16 +1,16 @@
 {
- "t": 1798453290332,
- "nu": [
+ "t": 1798454056897,
+ "nu": [],
+ "klart": [
   {
    "id": "renhet",
    "r": "De nya i låg och hög renhet",
-   "x": "De trettio nya får egna bilder när renheten är låg och hög. Bara Neon är kvar.",
-   "k": 0.97,
-   "a": "29 av 30",
-   "t": 1798453290332
-  }
- ],
- "klart": [
+   "x": "Alla trettio nya har egna bilder för låg och hög renhet. Ju renare den är, desto starkare lyser den.",
+   "b": [
+    "b/renhet-1cb6229c-900x929.jpg"
+   ],
+   "t": 1798454056810
+  },
   {
    "id": "raden",
    "r": "Raden i stället för ryggsäcken",
