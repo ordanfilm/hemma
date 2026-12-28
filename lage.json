@@ -1,6 +1,15 @@
 {
- "t": 1798454056897,
- "nu": [],
+ "t": 1798454760459,
+ "nu": [
+  {
+   "id": "admin",
+   "r": "Admin: testa alla Coros",
+   "x": "En sida där man kan titta på och prova varje Coro. Provas nu, ute strax.",
+   "k": 0.8,
+   "a": null,
+   "t": 1798454760458
+  }
+ ],
  "klart": [
   {
    "id": "renhet",
