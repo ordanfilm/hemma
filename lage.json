@@ -1,5 +1,5 @@
 {
- "t": 1798421147875,
+ "t": 1798421149758,
  "nu": [
   {
    "id": "chans",
@@ -48,6 +48,14 @@
    "k": null,
    "a": null,
    "t": 1798420051149
+  },
+  {
+   "id": "dubb",
+   "r": "Dubbletter och nya fynd",
+   "x": "Sälj alla dubbletter på en gång. Det du behåller glider ner i Samling. Provas nu.",
+   "k": 0.85,
+   "a": null,
+   "t": 1798421149758
   }
  ],
  "klart": [
