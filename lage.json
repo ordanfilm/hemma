@@ -1,6 +1,15 @@
 {
- "t": 1798420050639,
- "nu": [],
+ "t": 1798420050700,
+ "nu": [
+  {
+   "id": "chans",
+   "r": "Chanserna, turen och hackorna",
+   "x": "Hur ofta du hittar vad räknas om, och varje hacka får en egen fördel.",
+   "k": null,
+   "a": null,
+   "t": 1798420050699
+  }
+ ],
  "klart": [
   {
    "id": "prat",
