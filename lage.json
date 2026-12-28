@@ -1,5 +1,5 @@
 {
- "t": 1798429845423,
+ "t": 1798429847263,
  "nu": [
   {
    "id": "radiant",
@@ -28,10 +28,10 @@
   {
    "id": "musik",
    "r": "Musik i spelet",
-   "x": "Ett prov är klart att lyssna på. Varje nivå har sin egen stämning. Den kommer inte in i spelet förrän ni har sagt ja.",
+   "x": "Klar att lyssna på, nu ihop med de nya huggen och nivåerna. Den kommer inte in i spelet förrän ni har sagt ja.",
    "k": 1,
    "a": "väntar på er",
-   "t": 1798425945771
+   "t": 1798429847262
   },
   {
    "id": "sista",
