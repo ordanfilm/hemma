@@ -1,5 +1,5 @@
 {
- "t": 1798444335990,
+ "t": 1798444337844,
  "nu": [
   {
    "id": "ljud",
@@ -16,6 +16,14 @@
    "k": 1,
    "a": "väntar på er",
    "t": 1798429847262
+  },
+  {
+   "id": "renhet",
+   "r": "De nya i låg och hög renhet",
+   "x": "De trettio nya får egna bilder för låg och hög renhet, så att man ser på kroppen hur ren den är.",
+   "k": 0.15,
+   "a": "4 av 30",
+   "t": 1798444337843
   }
  ],
  "klart": [
