@@ -1,5 +1,5 @@
 {
- "t": 1798420050700,
+ "t": 1798420050871,
  "nu": [
   {
    "id": "chans",
@@ -8,6 +8,14 @@
    "k": null,
    "a": null,
    "t": 1798420050699
+  },
+  {
+   "id": "nivaer",
+   "r": "Nivåerna ner mot jordens kärna",
+   "x": "Berget får se ut som det gör på riktigt, hela vägen ner.",
+   "k": null,
+   "a": null,
+   "t": 1798420050870
   }
  ],
  "klart": [
