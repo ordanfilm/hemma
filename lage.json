@@ -1,13 +1,13 @@
 {
- "t": 1798420826776,
+ "t": 1798420828395,
  "nu": [
   {
    "id": "chans",
    "r": "Chanserna, turen och hackorna",
-   "x": "Hur ofta du hittar vad räknas om, och varje hacka får en egen fördel.",
-   "k": null,
+   "x": "Hur ofta du hittar vad är omräknat, och varje hacka har fått en egen fördel. Provas nu.",
+   "k": 0.8,
    "a": null,
-   "t": 1798420050699
+   "t": 1798420828394
   },
   {
    "id": "nivaer",
