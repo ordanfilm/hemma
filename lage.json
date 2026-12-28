@@ -1,5 +1,5 @@
 {
- "t": 1798452983229,
+ "t": 1798453288421,
  "nu": [
   {
    "id": "renhet",
@@ -8,17 +8,18 @@
    "k": 0.93,
    "a": "28 av 30",
    "t": 1798452983228
-  },
-  {
-   "id": "raden",
-   "r": "Raden i stället för ryggsäcken",
-   "x": "Stenarna ligger i en rad under den du hackar på. Byggd, de sista proven går.",
-   "k": 0.85,
-   "a": null,
-   "t": 1798452386853
   }
  ],
  "klart": [
+  {
+   "id": "raden",
+   "r": "Raden i stället för ryggsäcken",
+   "x": "Stenarna ligger på rad under den du hackar på. Tryck på en så kommer den fram direkt. Den du höll på med väntar och kommer tillbaka precis som den var.",
+   "b": [
+    "b/raden-52354b66-786x1704.jpg"
+   ],
+   "t": 1798453288274
+  },
   {
    "id": "musik",
    "r": "Låg musik på varje nivå",
