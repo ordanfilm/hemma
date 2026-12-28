@@ -1,7 +1,16 @@
 {
- "t": 1798470699471,
+ "t": 1798473922732,
  "nu": [],
  "klart": [
+  {
+   "id": "daily",
+   "r": "Grottan i mitten och Daily",
+   "x": "Grottan är en grå grotta mitt i menyn. Quests heter nu Daily, med dagens sten överst och veckan under. Kameran backar bara lite när man trycker på Aura.",
+   "b": [
+    "b/daily-ad687237-900x960.jpg"
+   ],
+   "t": 1798473922612
+  },
   {
    "id": "aura",
    "r": "Ny aura i Grottan",
