@@ -1,5 +1,5 @@
 {
- "t": 1798451252400,
+ "t": 1798451254468,
  "nu": [
   {
    "id": "ljud",
@@ -24,6 +24,14 @@
    "k": 0.15,
    "a": "4 av 30",
    "t": 1798444337843
+  },
+  {
+   "id": "raden",
+   "r": "Raden i stället för ryggsäcken",
+   "x": "Stenarna du får ligger på rad under den du hackar på. Tryck på en så kommer den härnäst. Efter ljuden.",
+   "k": 0.05,
+   "a": null,
+   "t": 1798451254467
   }
  ],
  "klart": [
