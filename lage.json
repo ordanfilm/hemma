@@ -1,16 +1,16 @@
 {
- "t": 1798468622119,
- "nu": [
+ "t": 1798470699471,
+ "nu": [],
+ "klart": [
   {
    "id": "aura",
-   "r": "Ny aura och större Coros i Grottan",
-   "x": "Auran rör sig runt kroppen, marken går sönder och stenarna svävar. Den som är mycket svagare flyger in i väggen och rasar ihop. Provas nu.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798468622117
-  }
- ],
- "klart": [
+   "r": "Ny aura i Grottan",
+   "x": "Auran är en låga som rör sig runt kroppen, och marken går sönder. Möts två pressar de mot varandra. Den som är tre nivåer svagare flyger in i väggen och rasar ihop. De små har blivit större.",
+   "b": [
+    "b/aura-db9eeb81-720x1280.jpg"
+   ],
+   "t": 1798470699386
+  },
   {
    "id": "admin",
    "r": "Admin: testa alla Coros",
