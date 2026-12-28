@@ -1,5 +1,5 @@
 {
- "t": 1798422849464,
+ "t": 1798422851685,
  "nu": [
   {
    "id": "chans",
@@ -48,17 +48,18 @@
    "k": null,
    "a": null,
    "t": 1798420051149
-  },
-  {
-   "id": "dubb",
-   "r": "Dubbletter och nya fynd",
-   "x": "Sälj alla dubbletter på en gång. Det du behåller glider ner i Samling. Provas nu.",
-   "k": 0.85,
-   "a": null,
-   "t": 1798421149758
   }
  ],
  "klart": [
+  {
+   "id": "dubb",
+   "r": "Sälj alla dubbletter på en gång",
+   "x": "Du väljer vilka rarities. Det finaste av varje sparas alltid. Det du behåller glider ner i Samling.",
+   "b": [
+    "b/dubb-5d428889-900x899.jpg"
+   ],
+   "t": 1798422851537
+  },
   {
    "id": "ljusinne",
    "r": "Ljuset kommer inifrån stenen",
