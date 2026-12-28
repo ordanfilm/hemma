@@ -1,5 +1,5 @@
 {
- "t": 1798420051206,
+ "t": 1798420051261,
  "nu": [
   {
    "id": "chans",
@@ -85,5 +85,22 @@
    "t": 1798412580000
   }
  ],
- "kvar": []
+ "kvar": [
+  {
+   "id": "salja",
+   "r": "Lättare att sälja dubbletter"
+  },
+  {
+   "id": "antal",
+   "r": "Du ser att det är art 76 av 114 när du hittar en ny"
+  },
+  {
+   "id": "ljusinne",
+   "r": "Ljuset inifrån stenarna"
+  },
+  {
+   "id": "sista",
+   "r": "De sista tio nya Coros"
+  }
+ ]
 }
