@@ -1,5 +1,5 @@
 {
- "t": 1798420829975,
+ "t": 1798420973057,
  "nu": [
   {
    "id": "chans",
@@ -48,17 +48,16 @@
    "k": null,
    "a": null,
    "t": 1798420051149
-  },
-  {
-   "id": "bygget",
-   "r": "Sidan Bygget",
-   "x": "Här syns vad som görs, och telefonen säger till när något är klart.",
-   "k": 0.95,
-   "a": null,
-   "t": 1798420829974
   }
  ],
  "klart": [
+  {
+   "id": "bygget",
+   "r": "Sidan Bygget",
+   "x": "Här ser ni vad som görs, vad som är klart och vad som är kvar. Slå på notiser, så säger telefonen till.",
+   "b": [],
+   "t": 1798420973056
+  },
   {
    "id": "prat",
    "r": "Skriv själv i Grottan",
