@@ -1,16 +1,16 @@
 {
- "t": 1798569245787,
- "nu": [
+ "t": 1798569588413,
+ "nu": [],
+ "klart": [
   {
    "id": "galjud",
-   "r": "3. Nya gåljud",
-   "x": "Tio gåljud som alla Coros delar på: sten, grus, kristall, metall, is, glöd, rullar, vatten, luft och rymd. Provas en sista gång.",
-   "k": 0.9,
-   "a": "Provas en sista gång",
-   "t": 1798569245786
-  }
- ],
- "klart": [
+   "r": "Nya gåljud",
+   "x": "Tio gåljud som alla Coros delar på: sten, grus, kristall, metall, is, glöd, rullar, vatten, luft och rymd. Var och en får det som passar hur den rör sig.",
+   "b": [
+    "b/galjud-82d80fd5-900x638.jpg"
+   ],
+   "t": 1798569588313
+  },
   {
    "id": "aurag",
    "r": "Auran när man går",
