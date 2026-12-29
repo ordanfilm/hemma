@@ -1,5 +1,5 @@
 {
- "t": 1798585025741,
+ "t": 1798585027273,
  "nu": [
   {
    "id": "mjuktbyte",
@@ -20,10 +20,10 @@
   {
    "id": "chatt",
    "r": "Chatt med vänner",
-   "x": "Skriv till dina vänner, se vilka som är inne och få en notis när någon skriver.",
-   "k": 0,
-   "a": "I kö",
-   "t": 1798582531669
+   "x": "Skriva till varandra, se vem som är inne just nu och få en notis när någon skriver.",
+   "k": 0.05,
+   "a": "Ritas nu",
+   "t": 1798585027272
   },
   {
    "id": "vanegen",
