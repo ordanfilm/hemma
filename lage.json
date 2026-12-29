@@ -1,5 +1,5 @@
 {
- "t": 1798571598308,
+ "t": 1798571914055,
  "nu": [
   {
    "id": "grottknapp",
@@ -32,6 +32,14 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798571596692
+  },
+  {
+   "id": "hacklag2",
+   "r": "Lagg när man öppnar många i rad",
+   "x": "Det hugger till ibland när stenen öppnas och när Coron gör sin entré, mest när man har öppnat många. Jag letar upp var det kommer ifrån.",
+   "k": 0.05,
+   "a": "Näst på tur",
+   "t": 1798571914054
   }
  ],
  "klart": [
