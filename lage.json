@@ -1,5 +1,5 @@
 {
- "t": 1798559436752,
+ "t": 1798559951872,
  "nu": [
   {
    "id": "flyt",
@@ -32,6 +32,14 @@
    "k": null,
    "a": "sist",
    "t": 1798554864076
+  },
+  {
+   "id": "hacklag",
+   "r": "Hackningen ska flyta helt",
+   "x": "Det blev lite segare när man hackar efter ändringen av Keep. Hittar orsaken och rättar det först av allt.",
+   "k": 0.1,
+   "a": "först i kön",
+   "t": 1798559951871
   }
  ],
  "klart": [
