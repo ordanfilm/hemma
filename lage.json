@@ -1,13 +1,13 @@
 {
- "t": 1798571596693,
+ "t": 1798571598308,
  "nu": [
   {
    "id": "grottknapp",
    "r": "Knappen till Grottan",
    "x": "En grotta av riktiga stenpelare där din egen Coro står i öppningen. Byter du Coro så byts den i knappen också.",
-   "k": 0.5,
-   "a": "Bygger in",
-   "t": 1798570803857
+   "k": 0.9,
+   "a": "Läggs ut strax",
+   "t": 1798571598307
   },
   {
    "id": "ikonen",
