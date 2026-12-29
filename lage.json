@@ -1,5 +1,5 @@
 {
- "t": 1798554864077,
+ "t": 1798554969523,
  "nu": [
   {
    "id": "flyt",
@@ -28,10 +28,10 @@
   {
    "id": "slagtext",
    "r": "4. Siffran vid varje slag bort",
-   "x": "Siffran som visar hur hårt man slog och flyger upp från stenen tas bort.",
+   "x": "Siffran som visar hur hårt man slog och flyger upp från stenen tas bort. Den läggs ut först, för den går snabbast.",
    "k": null,
-   "a": "på tur",
-   "t": 1798554862168
+   "a": "görs nu",
+   "t": 1798554969522
   },
   {
    "id": "provaut",
