@@ -1,5 +1,5 @@
 {
- "t": 1798578107973,
+ "t": 1798578420256,
  "nu": [
   {
    "id": "ikonen",
@@ -32,6 +32,14 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798575589809
+  },
+  {
+   "id": "mjuktbyte",
+   "r": "Mjukare mellan stenarna",
+   "x": "Skärmen ska inte bli svart mellan två stenar. Coron försvinner och nästa sten faller ner direkt, lugnt för ögonen även när man öppnar många",
+   "k": 0.05,
+   "a": "I kö",
+   "t": 1798578420255
   }
  ],
  "klart": [
