@@ -1,5 +1,5 @@
 {
- "t": 1798555409071,
+ "t": 1798557898373,
  "nu": [
   {
    "id": "flyt",
@@ -35,6 +35,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "flytsten",
+   "r": "Stenarna hackar inte längre",
+   "x": "Spelet stannade till när nästa Coro gjordes i ordning. Nu görs det vid sidan av spelet, så bilden rör sig hela tiden när man hackar och öppnar. Allt ser likadant ut.",
+   "b": [],
+   "t": 1798557898372
+  },
   {
    "id": "slagtext",
    "r": "Siffran vid varje slag är borta",
