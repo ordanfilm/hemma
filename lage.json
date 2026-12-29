@@ -1,14 +1,6 @@
 {
- "t": 1798579471866,
+ "t": 1798581242411,
  "nu": [
-  {
-   "id": "vackta",
-   "r": "Alla Coros kan bli awakened",
-   "x": "Ljuset spräcker alla 105 inifrån, från alla håll. Nu provas det i spelet.",
-   "k": 0.6,
-   "a": "Provar",
-   "t": 1798579471864
-  },
   {
    "id": "aurakast",
    "r": "De som står nära ska alltid flyga iväg",
@@ -43,6 +35,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "vackta",
+   "r": "Alla Coros kan bli awakened",
+   "x": "Ljuset spräcker dem inifrån. Chansen är lika stor för alla, ungefär 1 på 71, och en awakened är värd 14 gånger så mycket. Kryptons öga lyser också som det ska igen.",
+   "b": [
+    "b/vackta-a22d4ace-900x1413.jpg"
+   ],
+   "t": 1798581242288
+  },
   {
    "id": "appikonen",
    "r": "Ny appikon",
