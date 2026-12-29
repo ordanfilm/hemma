@@ -1,5 +1,5 @@
 {
- "t": 1798563109433,
+ "t": 1798563119189,
  "nu": [
   {
    "id": "flyt",
@@ -24,14 +24,6 @@
    "k": null,
    "a": "på tur",
    "t": 1798554859173
-  },
-  {
-   "id": "provaut",
-   "r": "5. Prova allt och publicera",
-   "x": "Allt provas i iPhone- och Samsungstorlek och läggs sedan ut i spelet.",
-   "k": null,
-   "a": "sist",
-   "t": 1798554864076
   }
  ],
  "klart": [
