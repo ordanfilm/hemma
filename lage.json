@@ -1,5 +1,5 @@
 {
- "t": 1798571594432,
+ "t": 1798571596693,
  "nu": [
   {
    "id": "grottknapp",
@@ -24,6 +24,14 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798571594431
+  },
+  {
+   "id": "vackta",
+   "r": "Alla Coros kan bli awakened",
+   "x": "I dag kan bara Common, Uncommon och Rare vara awakened. Nu ska varenda Coro kunna bli det.",
+   "k": 0.05,
+   "a": "I kö",
+   "t": 1798571596692
   }
  ],
  "klart": [
