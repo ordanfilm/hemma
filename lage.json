@@ -1,13 +1,13 @@
 {
- "t": 1798576962358,
+ "t": 1798576965331,
  "nu": [
   {
    "id": "ikonen",
    "r": "Ny appikon och ny bild när man skapar konto",
-   "x": "De gamla gubbarna finns kvar på appikonen och på sidan där man skapar konto. Båda byts till dagens Coros.",
-   "k": 0.1,
-   "a": "Näst på tur",
-   "t": 1798571126292
+   "x": "Ritar dagens Amethyst i sin grotta. Inga gamla Coros kvar på ikonen eller kontosidan",
+   "k": 0.35,
+   "a": "Ritar",
+   "t": 1798576965329
   },
   {
    "id": "vackta",
