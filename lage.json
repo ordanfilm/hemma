@@ -1,6 +1,15 @@
 {
- "t": 1798554671554,
- "nu": [],
+ "t": 1798554674725,
+ "nu": [
+  {
+   "id": "flyt",
+   "r": "Spelet ska aldrig hacka",
+   "x": "Mäter varje bild medan man slår på stenen och släpper auran, hittar det som är tungt och gör det lättare utan att det ser sämre ut.",
+   "k": 0.25,
+   "a": "1 av 4",
+   "t": 1798554674724
+  }
+ ],
  "klart": [
   {
    "id": "daily",
