@@ -1,5 +1,5 @@
 {
- "t": 1798574263013,
+ "t": 1798574707860,
  "nu": [
   {
    "id": "ikonen",
@@ -24,6 +24,14 @@
    "k": 0.6,
    "a": "Provar",
    "t": 1798574263012
+  },
+  {
+   "id": "aurakast",
+   "r": "De som står nära ska alltid flyga iväg",
+   "x": "När man släpper sin aura i Grottan ska alla svagare som står nära kastas iväg, varje gång",
+   "k": 0.05,
+   "a": "I kö",
+   "t": 1798574707859
   }
  ],
  "klart": [
