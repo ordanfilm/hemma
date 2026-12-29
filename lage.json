@@ -1,14 +1,6 @@
 {
- "t": 1798565997423,
+ "t": 1798566482655,
  "nu": [
-  {
-   "id": "chanser3",
-   "r": "2. Lättare att få höga rarities",
-   "x": "Chanserna blir nästan som de var från början, bara lite svårare. Nu byggs det in och provas.",
-   "k": 0.7,
-   "a": "pågår",
-   "t": 1798565997422
-  },
   {
    "id": "galjud",
    "r": "3. Nya gåljud",
@@ -19,6 +11,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "chanser3",
+   "r": "Lättare att få höga rarities",
+   "x": "Epic och uppåt kommer nästan lika ofta som i början, bara lite mer sällan. En Epic kommer senast efter 75 stenar och en Legendary senast efter 500.",
+   "b": [],
+   "t": 1798566482654
+  },
   {
    "id": "flyt",
    "r": "Grottan och auran flyter",
