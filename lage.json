@@ -1,13 +1,13 @@
 {
- "t": 1798587716847,
+ "t": 1798588709581,
  "nu": [
   {
    "id": "chatt",
    "r": "Chatt med vänner",
-   "x": "Två provtelefoner skriver till varandra och får notiser. Kvar: alla gamla prov och språken.",
-   "k": 0.7,
-   "a": "Provas nu",
-   "t": 1798587716846
+   "x": "Klar och ute, men osynlig tills spelets databas får sina nya regler.",
+   "k": 0.95,
+   "a": "Väntar",
+   "t": 1798588709580
   }
  ],
  "klart": [
