@@ -1,5 +1,5 @@
 {
- "t": 1798554857280,
+ "t": 1798554859173,
  "nu": [
   {
    "id": "flyt",
@@ -16,6 +16,14 @@
    "k": null,
    "a": "på tur",
    "t": 1798554857279
+  },
+  {
+   "id": "galjud",
+   "r": "3. Nya gåljud",
+   "x": "I stället för ett eget gåljud till varje Coro: några riktigt bra grupper, som sten, kristall, metall och svävande, som alla Coros delar.",
+   "k": null,
+   "a": "på tur",
+   "t": 1798554859173
   }
  ],
  "klart": [
@@ -191,10 +199,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "galjud",
-   "r": "Nya gåljud i grupper som alla Coros delar"
-  },
   {
    "id": "slagtext",
    "r": "Siffran som flyger upp vid varje slag tas bort"
