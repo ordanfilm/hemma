@@ -1,5 +1,5 @@
 {
- "t": 1798572210143,
+ "t": 1798574263013,
  "nu": [
   {
    "id": "ikonen",
@@ -20,10 +20,10 @@
   {
    "id": "hacklag2",
    "r": "Lagg när man öppnar många i rad",
-   "x": "Mäter varje bild när många stenar öppnas i högt tempo, i samma motor som iPhone använder, för att hitta vad som hugger till.",
-   "k": 0.2,
-   "a": "Letar",
-   "t": 1798572210142
+   "x": "Hittat: allt för nästa Coro gjordes på en gång när stenen sprack. Nu görs det i förväg, lite i taget",
+   "k": 0.6,
+   "a": "Provar",
+   "t": 1798574263012
   }
  ],
  "klart": [
