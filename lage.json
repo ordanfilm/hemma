@@ -1,5 +1,5 @@
 {
- "t": 1798576965331,
+ "t": 1798578104264,
  "nu": [
   {
    "id": "ikonen",
@@ -35,6 +35,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kontosida",
+   "r": "Dagens Amethyst när man skapar konto",
+   "x": "Den gamla Coron är borta. Nu står dagens Amethyst där, med ljus som andas i kristallerna och ett öga som blinkar.",
+   "b": [
+    "b/kontosida-45b4a9c6-620x1317.jpg"
+   ],
+   "t": 1798578104195
+  },
   {
    "id": "hacklag2",
    "r": "Mjukare när man öppnar många i rad",
