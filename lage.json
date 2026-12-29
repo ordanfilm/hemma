@@ -1,14 +1,6 @@
 {
- "t": 1798563119189,
+ "t": 1798565995527,
  "nu": [
-  {
-   "id": "flyt",
-   "r": "1. Spelet ska aldrig hacka",
-   "x": "Hackningen är klar. Nu auran och Grottan: lättare bilder och inga stopp när man går in eller när någon ny dyker upp.",
-   "k": 0.7,
-   "a": "del 2 av 2",
-   "t": 1798563109432
-  },
   {
    "id": "chanser3",
    "r": "2. Lättare att få höga rarities",
@@ -27,6 +19,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "flyt",
+   "r": "Grottan och auran flyter",
+   "x": "Auran och sprickorna i golvet kostar telefonen ungefär hälften mot förut. Bilden stannar inte längre när någon ny kommer in eller när jättestenen slår ner. Allt ser likadant ut, alla 144 är jämförda.",
+   "b": [],
+   "t": 1798565995526
+  },
   {
    "id": "hacklag",
    "r": "Hackningen är mycket lättare för telefonen",
