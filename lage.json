@@ -1,5 +1,5 @@
 {
- "t": 1798559119865,
+ "t": 1798559436752,
  "nu": [
   {
    "id": "flyt",
@@ -32,17 +32,16 @@
    "k": null,
    "a": "sist",
    "t": 1798554864076
-  },
-  {
-   "id": "resa",
-   "r": "Coron åker inte ner till Collection",
-   "x": "När man trycker Keep löses den upp där den står, som önskat. Provas och läggs ut nu.",
-   "k": 0.8,
-   "a": "snart ute",
-   "t": 1798559119865
   }
  ],
  "klart": [
+  {
+   "id": "resa",
+   "r": "Coron åker inte ner till Collection längre",
+   "x": "När man trycker Keep löses den upp där den står, och knappen Collection lyser till.",
+   "b": [],
+   "t": 1798559436751
+  },
   {
    "id": "flytsten",
    "r": "Stenarna hackar inte längre",
