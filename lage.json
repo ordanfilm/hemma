@@ -1,5 +1,5 @@
 {
- "t": 1798554969523,
+ "t": 1798555406668,
  "nu": [
   {
    "id": "flyt",
@@ -26,14 +26,6 @@
    "t": 1798554859173
   },
   {
-   "id": "slagtext",
-   "r": "4. Siffran vid varje slag bort",
-   "x": "Siffran som visar hur hårt man slog och flyger upp från stenen tas bort. Den läggs ut först, för den går snabbast.",
-   "k": null,
-   "a": "görs nu",
-   "t": 1798554969522
-  },
-  {
    "id": "provaut",
    "r": "5. Prova allt och publicera",
    "x": "Allt provas i iPhone- och Samsungstorlek och läggs sedan ut i spelet.",
@@ -43,6 +35,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "slagtext",
+   "r": "Siffran vid varje slag är borta",
+   "x": "När man slår på stenen flyger ingen siffra upp längre. Man ser sprickorna, strecket och takten.",
+   "b": [
+    "b/slagtext-26e97211-786x1704.jpg"
+   ],
+   "t": 1798555406577
+  },
   {
    "id": "daily",
    "r": "Grottan i mitten och Daily",
