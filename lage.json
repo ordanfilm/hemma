@@ -1,5 +1,5 @@
 {
- "t": 1798585547351,
+ "t": 1798585555861,
  "nu": [
   {
    "id": "chatt",
@@ -11,6 +11,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "mjuktbyte",
+   "r": "Mjukare mellan stenarna",
+   "x": "Ingen svart skärm längre. Coron löses upp där den står och nästa sten är redan på väg ner. Det går nästan dubbelt så fort som förut.",
+   "b": [
+    "b/mjuktbyte-859999d5-900x835.jpg"
+   ],
+   "t": 1798585555759
+  },
   {
    "id": "nyruta",
    "r": "Rutan om ny version bara för admin",
@@ -31,15 +40,6 @@
    "x": "Inte när stenen öppnas, inte när man trycker vidare, och inte på Behåll eller Sälj.",
    "b": [],
    "t": 1798585540215
-  },
-  {
-   "id": "mjuktbyte",
-   "r": "Mjukare mellan stenarna",
-   "x": "Ingen svart skärm längre. Coron löses upp där den står och nästa sten är redan på väg ner. Det går dubbelt så fort som förut.",
-   "b": [
-    "b/mjuktbyte-859999d5-900x835.jpg"
-   ],
-   "t": 1798585537772
   },
   {
    "id": "spoiler",
