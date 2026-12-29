@@ -1,5 +1,5 @@
 {
- "t": 1798554855500,
+ "t": 1798554857280,
  "nu": [
   {
    "id": "flyt",
@@ -8,6 +8,14 @@
    "k": null,
    "a": "görs nu",
    "t": 1798554855497
+  },
+  {
+   "id": "chanser3",
+   "r": "2. Lättare att få höga rarities",
+   "x": "Chanserna blir nästan som de var från början, bara lite svårare.",
+   "k": null,
+   "a": "på tur",
+   "t": 1798554857279
   }
  ],
  "klart": [
@@ -183,10 +191,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "chanser3",
-   "r": "Chanserna nästan som de var från början, lite svårare"
-  },
   {
    "id": "galjud",
    "r": "Nya gåljud i grupper som alla Coros delar"
