@@ -1,13 +1,13 @@
 {
- "t": 1798578724359,
+ "t": 1798579471866,
  "nu": [
   {
    "id": "vackta",
    "r": "Alla Coros kan bli awakened",
-   "x": "Sprickor som lyser inifrån, ritade på varje Corons egen form och i dess egen färg. 105 Coros får sitt vakna utseende",
-   "k": 0.25,
-   "a": "Ritar",
-   "t": 1798578675841
+   "x": "Ljuset spräcker alla 105 inifrån, från alla håll. Nu provas det i spelet.",
+   "k": 0.6,
+   "a": "Provar",
+   "t": 1798579471864
   },
   {
    "id": "aurakast",
