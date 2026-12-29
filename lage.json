@@ -1,5 +1,5 @@
 {
- "t": 1798578673117,
+ "t": 1798578675842,
  "nu": [
   {
    "id": "ikonen",
@@ -12,10 +12,10 @@
   {
    "id": "vackta",
    "r": "Alla Coros kan bli awakened",
-   "x": "I dag kan bara Common, Uncommon och Rare vara awakened. Nu ska varenda Coro kunna bli det.",
-   "k": 0.05,
-   "a": "I kö",
-   "t": 1798571596692
+   "x": "Sprickor som lyser inifrån, ritade på varje Corons egen form och i dess egen färg. 105 Coros får sitt vakna utseende",
+   "k": 0.25,
+   "a": "Ritar",
+   "t": 1798578675841
   },
   {
    "id": "aurakast",
