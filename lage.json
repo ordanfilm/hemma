@@ -1,5 +1,5 @@
 {
- "t": 1798581941362,
+ "t": 1798582531670,
  "nu": [
   {
    "id": "spoiler",
@@ -24,6 +24,14 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798578673115
+  },
+  {
+   "id": "chatt",
+   "r": "Chatt med vänner",
+   "x": "Skriv till dina vänner, se vilka som är inne och få en notis när någon skriver.",
+   "k": 0,
+   "a": "I kö",
+   "t": 1798582531669
   }
  ],
  "klart": [
