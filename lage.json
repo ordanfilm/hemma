@@ -1,5 +1,5 @@
 {
- "t": 1798585023963,
+ "t": 1798585025741,
  "nu": [
   {
    "id": "mjuktbyte",
@@ -12,10 +12,10 @@
   {
    "id": "vibbar",
    "r": "Vibrationen bara när man slår stenen",
-   "x": "Tryck medan stenen öppnas, eller när Coron visas, ska inte kännas.",
-   "k": 0.7,
-   "a": "Provas",
-   "t": 1798584275708
+   "x": "Inte när stenen öppnas, inte när man trycker vidare, och inte på Behåll eller Sälj.",
+   "k": 0.95,
+   "a": "Sista proven",
+   "t": 1798585025740
   },
   {
    "id": "chatt",
