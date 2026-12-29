@@ -1,13 +1,13 @@
 {
- "t": 1798581939641,
+ "t": 1798581941362,
  "nu": [
   {
    "id": "spoiler",
    "r": "Inga spoilers i andras samlingar",
-   "x": "Coros som man själv inte har hittat än ska inte avslöjas när man tittar på någon annans samling",
-   "k": 0.05,
-   "a": "I kö",
-   "t": 1798575589809
+   "x": "Coros du inte har hittat syns bara som en mörk kontur hos andra. Du ser hur sällsynt den är, men inte vilken.",
+   "k": 0.6,
+   "a": "Provar",
+   "t": 1798581941361
   },
   {
    "id": "mjuktbyte",
