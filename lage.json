@@ -1,13 +1,13 @@
 {
- "t": 1798569003459,
+ "t": 1798569005707,
  "nu": [
   {
    "id": "galjud",
    "r": "3. Nya gåljud",
-   "x": "I stället för ett eget gåljud till varje Coro: några riktigt bra grupper, som sten, kristall, metall och svävande, som alla Coros delar.",
-   "k": 0.4,
-   "a": "efter auran",
-   "t": 1798566550754
+   "x": "Tio gåljud som alla Coros delar på: sten, grus, kristall, metall, is, glöd, rullar, vatten, luft och rymd. De är inkopplade och provas.",
+   "k": 0.75,
+   "a": "Provas",
+   "t": 1798569005706
   }
  ],
  "klart": [
