@@ -1,14 +1,6 @@
 {
- "t": 1798571914055,
+ "t": 1798571932253,
  "nu": [
-  {
-   "id": "grottknapp",
-   "r": "Knappen till Grottan",
-   "x": "En grotta av riktiga stenpelare där din egen Coro står i öppningen. Byter du Coro så byts den i knappen också.",
-   "k": 0.9,
-   "a": "Läggs ut strax",
-   "t": 1798571598307
-  },
   {
    "id": "ikonen",
    "r": "Ny appikon och ny bild när man skapar konto",
@@ -43,6 +35,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "grottknapp",
+   "r": "Ny knapp till Grottan",
+   "x": "En grotta av stenpelare där din egen Coro står i öppningen, med ljus i sin egen färg. Byter du Coro så byts den i knappen också.",
+   "b": [
+    "b/grottknapp-9cbf791a-900x587.jpg"
+   ],
+   "t": 1798571932163
+  },
   {
    "id": "galjud",
    "r": "Nya gåljud",
