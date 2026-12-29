@@ -1,5 +1,5 @@
 {
- "t": 1798584275708,
+ "t": 1798584277432,
  "nu": [
   {
    "id": "mjuktbyte",
@@ -24,6 +24,14 @@
    "k": 0,
    "a": "I kö",
    "t": 1798582531669
+  },
+  {
+   "id": "vanegen",
+   "r": "Vännens egen Coro syns",
+   "x": "Den Coro en vän har valt som sin syns som vanligt överallt. Resten av samlingen är dold.",
+   "k": 0.9,
+   "a": "Provas",
+   "t": 1798584277431
   }
  ],
  "klart": [
