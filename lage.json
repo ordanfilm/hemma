@@ -1,13 +1,13 @@
 {
- "t": 1798578104264,
+ "t": 1798578107973,
  "nu": [
   {
    "id": "ikonen",
-   "r": "Ny appikon och ny bild när man skapar konto",
-   "x": "Ritar dagens Amethyst i sin grotta. Inga gamla Coros kvar på ikonen eller kontosidan",
-   "k": 0.35,
-   "a": "Ritar",
-   "t": 1798576965329
+   "r": "Ny appikon",
+   "x": "En sten som just har öppnats, full av kristaller, och någon därinne som tittar ut. Vald, läggs in nu",
+   "k": 0.85,
+   "a": "Läggs in",
+   "t": 1798578107972
   },
   {
    "id": "vackta",
