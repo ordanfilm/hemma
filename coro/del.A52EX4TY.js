@@ -1,4 +1,4 @@
-import{A as g,B as C,D as F,G as y,I as E,J as _,M as T,N as M,P as S,Q as K,R as N,T as z,U as I,a as B,d as D,fa as W,g as L,h as P,ha as R,k as G,l as U,m as j,q as w,r as A,s as V,v as O,y as p}from"./del.OFBFJLQC.js";import{h as m}from"./del.XAMSFWQ6.js";var ft="varying vec2 vUv; void main() { vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }",vt=`varying vec2 vUv; uniform sampler2D tBild; uniform vec2 uPx; uniform float uTroskel;
+import{A as g,B as C,D as F,G as y,I as E,J as _,M as T,N as M,P as S,Q as K,R as N,T as z,U as I,a as B,d as D,fa as W,g as L,h as P,ha as R,k as G,l as U,m as j,q as w,r as A,s as V,v as O,y as p}from"./del.JLIXAKN7.js";import{h as m}from"./del.WZTCQDBX.js";var ft="varying vec2 vUv; void main() { vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }",vt=`varying vec2 vUv; uniform sampler2D tBild; uniform vec2 uPx; uniform float uTroskel;
   vec3 h(vec2 o) { return max(texture2D(tBild, vUv + o * uPx).rgb, 0.0); }
   vec3 val(vec3 c) { float l = max(c.r, max(c.g, c.b)); float k = max(l - uTroskel, 0.0); return c * (k / max(l, 1e-4)); }
   void main() {
