@@ -1,5 +1,5 @@
 {
- "t": 1798571126293,
+ "t": 1798571594432,
  "nu": [
   {
    "id": "grottknapp",
@@ -16,6 +16,14 @@
    "k": 0.1,
    "a": "Näst på tur",
    "t": 1798571126292
+  },
+  {
+   "id": "samlingen",
+   "r": "Samlingen får heta Coro Collection",
+   "x": "Det står på själva sidan. I menyn längst ner är det som förut, för där får det inte plats.",
+   "k": 0.05,
+   "a": "I kö",
+   "t": 1798571594431
   }
  ],
  "klart": [
