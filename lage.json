@@ -1,14 +1,6 @@
 {
- "t": 1798585027273,
+ "t": 1798585537871,
  "nu": [
-  {
-   "id": "mjuktbyte",
-   "r": "Mjukare mellan stenarna",
-   "x": "Ingen svart skärm längre. Coron löses upp och nästa sten är redan på väg ner.",
-   "k": 0.95,
-   "a": "Sista proven",
-   "t": 1798585023962
-  },
   {
    "id": "vibbar",
    "r": "Vibrationen bara när man slår stenen",
@@ -43,6 +35,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "mjuktbyte",
+   "r": "Mjukare mellan stenarna",
+   "x": "Ingen svart skärm längre. Coron löses upp där den står och nästa sten är redan på väg ner. Det går dubbelt så fort som förut.",
+   "b": [
+    "b/mjuktbyte-859999d5-900x835.jpg"
+   ],
+   "t": 1798585537772
+  },
   {
    "id": "spoiler",
    "r": "Inga spoilers i andras samlingar",
