@@ -1,14 +1,6 @@
 {
- "t": 1798585537871,
+ "t": 1798585540216,
  "nu": [
-  {
-   "id": "vibbar",
-   "r": "Vibrationen bara när man slår stenen",
-   "x": "Inte när stenen öppnas, inte när man trycker vidare, och inte på Behåll eller Sälj.",
-   "k": 0.95,
-   "a": "Sista proven",
-   "t": 1798585025740
-  },
   {
    "id": "chatt",
    "r": "Chatt med vänner",
@@ -35,6 +27,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "vibbar",
+   "r": "Vibrationen bara när man slår stenen",
+   "x": "Inte när stenen öppnas, inte när man trycker vidare, och inte på Behåll eller Sälj.",
+   "b": [],
+   "t": 1798585540215
+  },
   {
    "id": "mjuktbyte",
    "r": "Mjukare mellan stenarna",
