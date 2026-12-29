@@ -1,13 +1,13 @@
 {
- "t": 1798554674725,
+ "t": 1798554855500,
  "nu": [
   {
    "id": "flyt",
-   "r": "Spelet ska aldrig hacka",
-   "x": "Mäter varje bild medan man slår på stenen och släpper auran, hittar det som är tungt och gör det lättare utan att det ser sämre ut.",
-   "k": 0.25,
-   "a": "1 av 4",
-   "t": 1798554674724
+   "r": "1. Spelet ska aldrig hacka",
+   "x": "Hitta det som får bilden att hacka när man slår på stenen och när auran släpps. Göra det lättare, utan att spelet ser sämre ut.",
+   "k": null,
+   "a": "görs nu",
+   "t": 1798554855497
   }
  ],
  "klart": [
