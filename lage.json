@@ -1,14 +1,6 @@
 {
- "t": 1798581244667,
+ "t": 1798581939641,
  "nu": [
-  {
-   "id": "aurakast",
-   "r": "Auran kastar alltid i väg dem som står nära",
-   "x": "Alla som är minst tre nivåer lägre flyger varje gång, även den som står tätt intill berget.",
-   "k": 0.7,
-   "a": "Provar",
-   "t": 1798581244666
-  },
   {
    "id": "spoiler",
    "r": "Inga spoilers i andras samlingar",
@@ -35,6 +27,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "aurakast",
+   "r": "Auran kastar i väg alla nära, varje gång",
+   "x": "Alla som är minst tre nivåer lägre flyger varje gång man släpper sin aura. Även den som står intill berget eller kliver in medan auran brinner.",
+   "b": [],
+   "t": 1798581939641
+  },
   {
    "id": "vackta",
    "r": "Alla Coros kan bli awakened",
