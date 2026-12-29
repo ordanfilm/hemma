@@ -1,5 +1,5 @@
 {
- "t": 1798568369677,
+ "t": 1798569003459,
  "nu": [
   {
    "id": "galjud",
@@ -8,17 +8,18 @@
    "k": 0.4,
    "a": "efter auran",
    "t": 1798566550754
-  },
-  {
-   "id": "aurag",
-   "r": "Auran när man går",
-   "x": "Lågan sitter nu på kroppen och lutar mjukt bakåt när man går, även bredvid andra. Provas en sista gång.",
-   "k": 0.9,
-   "a": null,
-   "t": 1798568369676
   }
  ],
  "klart": [
+  {
+   "id": "aurag",
+   "r": "Auran när man går",
+   "x": "Lågan sitter på kroppen och lutar mjukt bakåt när man går, även när man går bredvid någon annan. Den avskurna fläcken på golvet är borta.",
+   "b": [
+    "b/aurag-067742f8-900x1617.jpg"
+   ],
+   "t": 1798569003326
+  },
   {
    "id": "chanser3",
    "r": "Lättare att få höga rarities",
