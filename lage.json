@@ -1,5 +1,5 @@
 {
- "t": 1798578722393,
+ "t": 1798578724359,
  "nu": [
   {
    "id": "vackta",
@@ -43,6 +43,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "appikonen",
+   "r": "Ny appikon",
+   "x": "En sten som just har öppnats, full av kristaller, och någon därinne som tittar ut.",
+   "b": [
+    "b/appikonen-f0cf2d90-900x900.jpg"
+   ],
+   "t": 1798578724270
+  },
   {
    "id": "kontosida",
    "r": "Dagens Amethyst när man skapar konto",
