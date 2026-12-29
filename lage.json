@@ -1,5 +1,5 @@
 {
- "t": 1798575589810,
+ "t": 1798576962358,
  "nu": [
   {
    "id": "ikonen",
@@ -16,14 +16,6 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798571596692
-  },
-  {
-   "id": "hacklag2",
-   "r": "Lagg när man öppnar många i rad",
-   "x": "Hittat: allt för nästa Coro gjordes på en gång när stenen sprack. Nu görs det i förväg, lite i taget",
-   "k": 0.6,
-   "a": "Provar",
-   "t": 1798574263012
   },
   {
    "id": "aurakast",
@@ -43,6 +35,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "hacklag2",
+   "r": "Mjukare när man öppnar många i rad",
+   "x": "Nästa Coro görs nu i ordning en hel sten i förväg, lite i taget. Förut gjordes allt på en gång precis när stenen sprack. Entrén är också lättare för telefonen. Allt ser likadant ut.",
+   "b": [],
+   "t": 1798576962357
+  },
   {
    "id": "samlingen",
    "r": "Coro Collection",
