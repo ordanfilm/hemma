@@ -1,5 +1,5 @@
 {
- "t": 1798578420256,
+ "t": 1798578673117,
  "nu": [
   {
    "id": "ikonen",
@@ -40,6 +40,14 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798578420255
+  },
+  {
+   "id": "vibbar",
+   "r": "Vibrationen bara när man slår stenen",
+   "x": "Telefonen ska bara vibrera när slaget träffar en sten som går att slå. Aldrig när den öppnas eller när Coron visas",
+   "k": 0.05,
+   "a": "I kö",
+   "t": 1798578673115
   }
  ],
  "klart": [
