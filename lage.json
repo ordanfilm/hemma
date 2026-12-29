@@ -1,13 +1,13 @@
 {
- "t": 1798570005108,
+ "t": 1798570803858,
  "nu": [
   {
    "id": "grottknapp",
    "r": "Knappen till Grottan",
-   "x": "Den grå grottan mitt i menyn ritas om så att den passar ihop med resten av spelet.",
-   "k": 0.1,
-   "a": "Ritar",
-   "t": 1798570005107
+   "x": "En grotta av riktiga stenpelare där din egen Coro står i öppningen. Byter du Coro så byts den i knappen också.",
+   "k": 0.5,
+   "a": "Bygger in",
+   "t": 1798570803857
   }
  ],
  "klart": [
