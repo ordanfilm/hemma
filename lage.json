@@ -1,5 +1,5 @@
 {
- "t": 1798554859173,
+ "t": 1798554862169,
  "nu": [
   {
    "id": "flyt",
@@ -24,6 +24,14 @@
    "k": null,
    "a": "på tur",
    "t": 1798554859173
+  },
+  {
+   "id": "slagtext",
+   "r": "4. Siffran vid varje slag bort",
+   "x": "Siffran som visar hur hårt man slog och flyger upp från stenen tas bort.",
+   "k": null,
+   "a": "på tur",
+   "t": 1798554862168
   }
  ],
  "klart": [
@@ -198,10 +206,5 @@
    "t": 1798412580000
   }
  ],
- "kvar": [
-  {
-   "id": "slagtext",
-   "r": "Siffran som flyger upp vid varje slag tas bort"
-  }
- ]
+ "kvar": []
 }
