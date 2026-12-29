@@ -1,5 +1,5 @@
 {
- "t": 1798584273828,
+ "t": 1798584275708,
  "nu": [
   {
    "id": "mjuktbyte",
@@ -12,10 +12,10 @@
   {
    "id": "vibbar",
    "r": "Vibrationen bara när man slår stenen",
-   "x": "Telefonen ska bara vibrera när slaget träffar en sten som går att slå. Aldrig när den öppnas eller när Coron visas",
-   "k": 0.05,
-   "a": "I kö",
-   "t": 1798578673115
+   "x": "Tryck medan stenen öppnas, eller när Coron visas, ska inte kännas.",
+   "k": 0.7,
+   "a": "Provas",
+   "t": 1798584275708
   },
   {
    "id": "chatt",
