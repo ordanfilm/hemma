@@ -1,13 +1,13 @@
 {
- "t": 1798584279070,
+ "t": 1798585023963,
  "nu": [
   {
    "id": "mjuktbyte",
    "r": "Mjukare mellan stenarna",
-   "x": "Nästa sten faller ner medan den förra Coron löses upp. Ingen svart skärm emellan.",
-   "k": 0.85,
-   "a": "Provas",
-   "t": 1798584273827
+   "x": "Ingen svart skärm längre. Coron löses upp och nästa sten är redan på väg ner.",
+   "k": 0.95,
+   "a": "Sista proven",
+   "t": 1798585023962
   },
   {
    "id": "vibbar",
