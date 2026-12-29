@@ -1,5 +1,5 @@
 {
- "t": 1798584277432,
+ "t": 1798584279070,
  "nu": [
   {
    "id": "mjuktbyte",
@@ -32,6 +32,14 @@
    "k": 0.9,
    "a": "Provas",
    "t": 1798584277431
+  },
+  {
+   "id": "nyruta",
+   "r": "Rutan om ny version bara för admin",
+   "x": "För alla andra uppdaterar spelet sig självt i tysthet.",
+   "k": 0.9,
+   "a": "Provas",
+   "t": 1798584279069
   }
  ],
  "klart": [
