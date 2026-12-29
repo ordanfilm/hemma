@@ -1,13 +1,13 @@
 {
- "t": 1798582954684,
+ "t": 1798584273828,
  "nu": [
   {
    "id": "mjuktbyte",
    "r": "Mjukare mellan stenarna",
-   "x": "Skärmen ska inte bli svart mellan två stenar. Coron försvinner och nästa sten faller ner direkt, lugnt för ögonen även när man öppnar många.",
-   "k": 0.4,
-   "a": "Bygger",
-   "t": 1798582954683
+   "x": "Nästa sten faller ner medan den förra Coron löses upp. Ingen svart skärm emellan.",
+   "k": 0.85,
+   "a": "Provas",
+   "t": 1798584273827
   },
   {
    "id": "vibbar",
