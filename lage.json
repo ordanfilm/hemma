@@ -1,5 +1,5 @@
 {
- "t": 1798586283955,
+ "t": 1798586297762,
  "nu": [
   {
    "id": "chatt",
@@ -24,15 +24,6 @@
    "x": "Och när man trycker bort en Coro för att gå vidare. Inte medan stenen öppnas.",
    "b": [],
    "t": 1798586282096
-  },
-  {
-   "id": "mjuktbyte",
-   "r": "Mjukare mellan stenarna",
-   "x": "Ingen svart skärm längre. Coron löses upp där den står och nästa sten är redan på väg ner. Det går nästan dubbelt så fort som förut.",
-   "b": [
-    "b/mjuktbyte-859999d5-900x835.jpg"
-   ],
-   "t": 1798585555759
   },
   {
    "id": "nyruta",
