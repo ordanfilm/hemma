@@ -1,5 +1,5 @@
 {
- "t": 1798559951872,
+ "t": 1798561736721,
  "nu": [
   {
    "id": "flyt",
@@ -36,10 +36,10 @@
   {
    "id": "hacklag",
    "r": "Hackningen ska flyta helt",
-   "x": "Det blev lite segare när man hackar efter ändringen av Keep. Hittar orsaken och rättar det först av allt.",
-   "k": 0.1,
+   "x": "Orsaken är hittad: Coron räknades ut fyra gånger i varje bild. Nu räknas den ut en gång. Provar att allt ser likadant ut.",
+   "k": 0.7,
    "a": "först i kön",
-   "t": 1798559951871
+   "t": 1798561736720
   }
  ],
  "klart": [
