@@ -1,5 +1,5 @@
 {
- "t": 1798574707860,
+ "t": 1798575589810,
  "nu": [
   {
    "id": "ikonen",
@@ -32,6 +32,14 @@
    "k": 0.05,
    "a": "I kö",
    "t": 1798574707859
+  },
+  {
+   "id": "spoiler",
+   "r": "Inga spoilers i andras samlingar",
+   "x": "Coros som man själv inte har hittat än ska inte avslöjas när man tittar på någon annans samling",
+   "k": 0.05,
+   "a": "I kö",
+   "t": 1798575589809
   }
  ],
  "klart": [
