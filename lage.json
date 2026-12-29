@@ -1,5 +1,5 @@
 {
- "t": 1798585557609,
+ "t": 1798586282097,
  "nu": [
   {
    "id": "chatt",
@@ -11,6 +11,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "vibbar",
+   "r": "Vibrationen bara när man slår stenen",
+   "x": "Och när man trycker bort en Coro för att gå vidare. Inte medan stenen öppnas.",
+   "b": [],
+   "t": 1798586282096
+  },
   {
    "id": "mjuktbyte",
    "r": "Mjukare mellan stenarna",
@@ -33,13 +40,6 @@
    "x": "Den som en vän har valt att vara syns med bild och namn. Resten av samlingen är fortfarande hemlig.",
    "b": [],
    "t": 1798585541918
-  },
-  {
-   "id": "vibbar",
-   "r": "Vibrationen bara när man slår stenen",
-   "x": "Inte när stenen öppnas, inte när man trycker vidare, och inte på Behåll eller Sälj.",
-   "b": [],
-   "t": 1798585540215
   },
   {
    "id": "spoiler",
