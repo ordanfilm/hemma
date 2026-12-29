@@ -1,5 +1,5 @@
 {
- "t": 1798566550755,
+ "t": 1798568369677,
  "nu": [
   {
    "id": "galjud",
@@ -12,10 +12,10 @@
   {
    "id": "aurag",
    "r": "Auran när man går",
-   "x": "När man går blev auran en platt fläck med hård kant. Den ska vara en mjuk låga hela tiden, både på en själv och på andra.",
-   "k": 0.1,
-   "a": "pågår",
-   "t": 1798566548833
+   "x": "Lågan sitter nu på kroppen och lutar mjukt bakåt när man går, även bredvid andra. Provas en sista gång.",
+   "k": 0.9,
+   "a": null,
+   "t": 1798568369676
   }
  ],
  "klart": [
