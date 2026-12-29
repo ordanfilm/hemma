@@ -1,5 +1,5 @@
 {
- "t": 1798561736721,
+ "t": 1798563107631,
  "nu": [
   {
    "id": "flyt",
@@ -32,17 +32,16 @@
    "k": null,
    "a": "sist",
    "t": 1798554864076
-  },
-  {
-   "id": "hacklag",
-   "r": "Hackningen ska flyta helt",
-   "x": "Orsaken är hittad: Coron räknades ut fyra gånger i varje bild. Nu räknas den ut en gång. Provar att allt ser likadant ut.",
-   "k": 0.7,
-   "a": "först i kön",
-   "t": 1798561736720
   }
  ],
  "klart": [
+  {
+   "id": "hacklag",
+   "r": "Hackningen är mycket lättare för telefonen",
+   "x": "Coron räknades ut fyra gånger i varje bild, nu en gång. Slagen är ungefär en tredjedel lättare och bilden när Coron står där är två till tre gånger lättare. Allt ser likadant ut, alla 144 är jämförda.",
+   "b": [],
+   "t": 1798563107630
+  },
   {
    "id": "resa",
    "r": "Coron åker inte ner till Collection längre",
