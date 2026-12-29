@@ -1,6 +1,15 @@
 {
- "t": 1798569588413,
- "nu": [],
+ "t": 1798570005108,
+ "nu": [
+  {
+   "id": "grottknapp",
+   "r": "Knappen till Grottan",
+   "x": "Den grå grottan mitt i menyn ritas om så att den passar ihop med resten av spelet.",
+   "k": 0.1,
+   "a": "Ritar",
+   "t": 1798570005107
+  }
+ ],
  "klart": [
   {
    "id": "galjud",
