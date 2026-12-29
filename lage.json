@@ -1,5 +1,5 @@
 {
- "t": 1798571932253,
+ "t": 1798572208135,
  "nu": [
   {
    "id": "ikonen",
@@ -8,14 +8,6 @@
    "k": 0.1,
    "a": "Näst på tur",
    "t": 1798571126292
-  },
-  {
-   "id": "samlingen",
-   "r": "Samlingen får heta Coro Collection",
-   "x": "Det står på själva sidan. I menyn längst ner är det som förut, för där får det inte plats.",
-   "k": 0.05,
-   "a": "I kö",
-   "t": 1798571594431
   },
   {
    "id": "vackta",
@@ -35,6 +27,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "samlingen",
+   "r": "Coro Collection",
+   "x": "Samlingens sida heter Coro Collection, på svenska Coro-samlingen. I menyn står det korta ordet kvar, för där får inte hela namnet plats.",
+   "b": [
+    "b/samlingen-fc35364c-880x1070.jpg"
+   ],
+   "t": 1798572208064
+  },
   {
    "id": "grottknapp",
    "r": "Ny knapp till Grottan",
