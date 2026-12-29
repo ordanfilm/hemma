@@ -1,5 +1,5 @@
 {
- "t": 1798585540216,
+ "t": 1798585541919,
  "nu": [
   {
    "id": "chatt",
@@ -8,14 +8,6 @@
    "k": 0.05,
    "a": "Ritas nu",
    "t": 1798585027272
-  },
-  {
-   "id": "vanegen",
-   "r": "Vännens egen Coro syns",
-   "x": "Den Coro en vän har valt som sin syns som vanligt överallt. Resten av samlingen är dold.",
-   "k": 0.9,
-   "a": "Provas",
-   "t": 1798584277431
   },
   {
    "id": "nyruta",
@@ -27,6 +19,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "vanegen",
+   "r": "Vännens egen Coro syns",
+   "x": "Den som en vän har valt att vara syns med bild och namn. Resten av samlingen är fortfarande hemlig.",
+   "b": [],
+   "t": 1798585541918
+  },
   {
    "id": "vibbar",
    "r": "Vibrationen bara när man slår stenen",
