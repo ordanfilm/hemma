@@ -1,5 +1,5 @@
 {
- "t": 1798570803858,
+ "t": 1798571126293,
  "nu": [
   {
    "id": "grottknapp",
@@ -8,6 +8,14 @@
    "k": 0.5,
    "a": "Bygger in",
    "t": 1798570803857
+  },
+  {
+   "id": "ikonen",
+   "r": "Ny appikon och ny bild när man skapar konto",
+   "x": "De gamla gubbarna finns kvar på appikonen och på sidan där man skapar konto. Båda byts till dagens Coros.",
+   "k": 0.1,
+   "a": "Näst på tur",
+   "t": 1798571126292
   }
  ],
  "klart": [
