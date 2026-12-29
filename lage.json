@@ -1,5 +1,5 @@
 {
- "t": 1798473922732,
+ "t": 1798554671554,
  "nu": [],
  "klart": [
   {
@@ -173,5 +173,18 @@
    "t": 1798412580000
   }
  ],
- "kvar": []
+ "kvar": [
+  {
+   "id": "chanser3",
+   "r": "Chanserna nästan som de var från början, lite svårare"
+  },
+  {
+   "id": "galjud",
+   "r": "Nya gåljud i grupper som alla Coros delar"
+  },
+  {
+   "id": "slagtext",
+   "r": "Siffran som flyger upp vid varje slag tas bort"
+  }
+ ]
 }
