@@ -1,13 +1,13 @@
 {
- "t": 1798586297762,
+ "t": 1798587716847,
  "nu": [
   {
    "id": "chatt",
    "r": "Chatt med vänner",
-   "x": "Skriva till varandra, se vem som är inne just nu och få en notis när någon skriver.",
-   "k": 0.12,
-   "a": "Byggs nu",
-   "t": 1798585557608
+   "x": "Två provtelefoner skriver till varandra och får notiser. Kvar: alla gamla prov och språken.",
+   "k": 0.7,
+   "a": "Provas nu",
+   "t": 1798587716846
   }
  ],
  "klart": [
