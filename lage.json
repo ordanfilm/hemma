@@ -1,5 +1,5 @@
 {
- "t": 1798572208135,
+ "t": 1798572210143,
  "nu": [
   {
    "id": "ikonen",
@@ -20,10 +20,10 @@
   {
    "id": "hacklag2",
    "r": "Lagg när man öppnar många i rad",
-   "x": "Det hugger till ibland när stenen öppnas och när Coron gör sin entré, mest när man har öppnat många. Jag letar upp var det kommer ifrån.",
-   "k": 0.05,
-   "a": "Näst på tur",
-   "t": 1798571914054
+   "x": "Mäter varje bild när många stenar öppnas i högt tempo, i samma motor som iPhone använder, för att hitta vad som hugger till.",
+   "k": 0.2,
+   "a": "Letar",
+   "t": 1798572210142
   }
  ],
  "klart": [
