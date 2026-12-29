@@ -1,13 +1,13 @@
 {
- "t": 1798581242411,
+ "t": 1798581244667,
  "nu": [
   {
    "id": "aurakast",
-   "r": "De som står nära ska alltid flyga iväg",
-   "x": "När man släpper sin aura i Grottan ska alla svagare som står nära kastas iväg, varje gång",
-   "k": 0.05,
-   "a": "I kö",
-   "t": 1798574707859
+   "r": "Auran kastar alltid i väg dem som står nära",
+   "x": "Alla som är minst tre nivåer lägre flyger varje gång, även den som står tätt intill berget.",
+   "k": 0.7,
+   "a": "Provar",
+   "t": 1798581244666
   },
   {
    "id": "spoiler",
