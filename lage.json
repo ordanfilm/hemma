@@ -1,14 +1,6 @@
 {
- "t": 1798582531670,
+ "t": 1798582952470,
  "nu": [
-  {
-   "id": "spoiler",
-   "r": "Inga spoilers i andras samlingar",
-   "x": "Coros du inte har hittat syns bara som en mörk kontur hos andra. Du ser hur sällsynt den är, men inte vilken.",
-   "k": 0.6,
-   "a": "Provar",
-   "t": 1798581941361
-  },
   {
    "id": "mjuktbyte",
    "r": "Mjukare mellan stenarna",
@@ -35,6 +27,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "spoiler",
+   "r": "Inga spoilers i andras samlingar",
+   "x": "Coros du inte har hittat syns bara som en mörk kontur hos andra, i byten, på topplistan och på Börsen. Du ser hur sällsynt den är, men inte vilken.",
+   "b": [
+    "b/spoiler-d5dddf7b-900x540.jpg"
+   ],
+   "t": 1798582952386
+  },
   {
    "id": "aurakast",
    "r": "Auran kastar i väg alla nära, varje gång",
