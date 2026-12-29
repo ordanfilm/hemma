@@ -1,5 +1,5 @@
 {
- "t": 1798585541919,
+ "t": 1798585545639,
  "nu": [
   {
    "id": "chatt",
@@ -8,17 +8,16 @@
    "k": 0.05,
    "a": "Ritas nu",
    "t": 1798585027272
-  },
-  {
-   "id": "nyruta",
-   "r": "Rutan om ny version bara för admin",
-   "x": "För alla andra uppdaterar spelet sig självt i tysthet.",
-   "k": 0.9,
-   "a": "Provas",
-   "t": 1798584279069
   }
  ],
  "klart": [
+  {
+   "id": "nyruta",
+   "r": "Rutan om ny version bara för admin",
+   "x": "De som spelar ser den inte längre. Spelet byter till den nya av sig självt.",
+   "b": [],
+   "t": 1798585545638
+  },
   {
    "id": "vanegen",
    "r": "Vännens egen Coro syns",
