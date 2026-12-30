@@ -1,6 +1,15 @@
 {
- "t": 1798644788278,
- "nu": [],
+ "t": 1798644790277,
+ "nu": [
+  {
+   "id": "gavor",
+   "r": "Inslagna gåvor",
+   "x": "Den som får en Coro får en sten att spräcka, så att det blir en överraskning. Nu tittar jag på hur gåvorna går till idag.",
+   "k": 0.05,
+   "a": "1 av 5",
+   "t": 1798644790276
+  }
+ ],
  "klart": [
   {
    "id": "bytupp",
