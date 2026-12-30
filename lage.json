@@ -1,7 +1,14 @@
 {
- "t": 1798652903677,
+ "t": 1798652906518,
  "nu": [],
  "klart": [
+  {
+   "id": "grottin",
+   "r": "Grottan öppnas för alla igen",
+   "x": "Den som hade valt att vara en av fem sällsynta Coros kom inte in i Grottan. Nu kommer man in vem man än är.",
+   "b": [],
+   "t": 1798652906517
+  },
   {
    "id": "gavor",
    "r": "Inslagna gåvor",
@@ -322,13 +329,6 @@
     "b/nivaer-c89a2b29-900x740.jpg"
    ],
    "t": 1798426866089
-  },
-  {
-   "id": "chans",
-   "r": "Det finaste är svårare att få, och värt mer",
-   "x": "Från Legendary och uppåt är fynden värda två till fyra gånger mer, även de du redan har. På varje Coro står hur ovanlig den är.",
-   "b": [],
-   "t": 1798422857713
   }
  ],
  "kvar": [
