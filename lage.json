@@ -1,6 +1,15 @@
 {
- "t": 1798638903155,
- "nu": [],
+ "t": 1798638905131,
+ "nu": [
+  {
+   "id": "pilar",
+   "r": "Bläddra med pilar i samlingen",
+   "x": "När man tittar på en Coro finns en pil åt vänster och en åt höger, så att man slipper gå ut och in.",
+   "k": 0.1,
+   "a": "1 av 5",
+   "t": 1798638905130
+  }
+ ],
  "klart": [
   {
    "id": "turdjup",
