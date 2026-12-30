@@ -1,7 +1,14 @@
 {
- "t": 1798611730003,
+ "t": 1798638901138,
  "nu": [],
  "klart": [
+  {
+   "id": "turdjup",
+   "r": "Svar: ja, turen blir bättre ju djupare man är",
+   "x": "Längst ner är en Legendary nästan dubbelt så vanlig som högst upp, och en Singularity två och en halv gång. Tryck på raden om nästa Epic under stenen, där står dina chanser.",
+   "b": [],
+   "t": 1798638901136
+  },
   {
    "id": "chatt",
    "r": "Chatt med vänner",
@@ -320,13 +327,6 @@
     "b/prat-1039296d-900x924.jpg"
    ],
    "t": 1798415640000
-  },
-  {
-   "id": "guldsten",
-   "r": "Guldstenen är mycket ovanligare",
-   "x": "Nu kommer den ungefär en gång på tusen stenar.",
-   "b": [],
-   "t": 1798415280000
   }
  ],
  "kvar": []
