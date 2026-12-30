@@ -1,5 +1,5 @@
 {
- "t": 1798644965744,
+ "t": 1798645620415,
  "nu": [
   {
    "id": "gavor",
@@ -341,6 +341,10 @@
   }
  ],
  "kvar": [
+  {
+   "id": "kvallsrusch",
+   "r": "Kvällsrusch: klockan åtta varje kväll faller flera jättestenar i rad"
+  },
   {
    "id": "trailer",
    "r": "Trailern: filmscener i 3D blandat med spelet"
