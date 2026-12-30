@@ -1,6 +1,15 @@
 {
- "t": 1798652906518,
- "nu": [],
+ "t": 1798652908295,
+ "nu": [
+  {
+   "id": "kvallsrusch",
+   "r": "Kvällsrusch",
+   "x": "Klockan åtta varje kväll faller fem jättestenar i rad i samma sal, så att alla samlas.",
+   "k": 0.05,
+   "a": "1 av 4",
+   "t": 1798652908294
+  }
+ ],
  "klart": [
   {
    "id": "grottin",
@@ -332,10 +341,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "kvallsrusch",
-   "r": "Kvällsrusch: klockan åtta varje kväll faller flera jättestenar i rad"
-  },
   {
    "id": "trailer",
    "r": "Trailern: första bilden är klar, hela filmen kommer imorgon förmiddag"
