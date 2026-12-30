@@ -1,6 +1,15 @@
 {
- "t": 1798639774923,
- "nu": [],
+ "t": 1798639776970,
+ "nu": [
+  {
+   "id": "volym",
+   "r": "Volymen går att höja och sänka",
+   "x": "Ljud och musik har fått varsitt reglage. Den färdiga versionen provas nu.",
+   "k": 0.8,
+   "a": "2 av 5",
+   "t": 1798639776969
+  }
+ ],
  "klart": [
   {
    "id": "pilar",
@@ -330,10 +339,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "volym",
-   "r": "Volymen går att höja och sänka"
-  },
   {
    "id": "grottvan",
    "r": "Lägg till den man ser i Grottan som vän"
