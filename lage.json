@@ -1,5 +1,5 @@
 {
- "t": 1798643880499,
+ "t": 1798644788278,
  "nu": [],
  "klart": [
   {
@@ -331,5 +331,10 @@
    "t": 1798422855513
   }
  ],
- "kvar": []
+ "kvar": [
+  {
+   "id": "kvallsrusch",
+   "r": "Kvällsrusch: klockan åtta varje kväll faller flera jättestenar i rad"
+  }
+ ]
 }
