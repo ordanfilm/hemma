@@ -1,16 +1,16 @@
 {
- "t": 1798647848803,
- "nu": [
+ "t": 1798652903677,
+ "nu": [],
+ "klart": [
   {
    "id": "gavor",
    "r": "Inslagna gåvor",
-   "x": "Den som får en Coro får en sten att spräcka, så att det blir en överraskning. Nu tittar jag på hur gåvorna går till idag.",
-   "k": 0.05,
-   "a": "1 av 5",
-   "t": 1798644790276
-  }
- ],
- "klart": [
+   "x": "Skickar du en Coro till en vän kommer den i en egen sten. Vännen hackar upp den själv och ser vad det är först när stenen spricker. Ju finare den är, desto fler slag behövs.",
+   "b": [
+    "b/gavor-45900f96-892x956.jpg"
+   ],
+   "t": 1798652903575
+  },
   {
    "id": "bytupp",
    "r": "Byt upp: nio olika blir en bättre",
@@ -329,15 +329,6 @@
    "x": "Från Legendary och uppåt är fynden värda två till fyra gånger mer, även de du redan har. På varje Coro står hur ovanlig den är.",
    "b": [],
    "t": 1798422857713
-  },
-  {
-   "id": "trappa",
-   "r": "Du ser varje färg på vägen",
-   "x": "En Exotic visar varje rarity före sig, ett slag var. Ingen hoppas över, hur stark hacka du än har.",
-   "b": [
-    "b/trappa-4b20a911-900x674.jpg"
-   ],
-   "t": 1798422855513
   }
  ],
  "kvar": [
