@@ -1,6 +1,15 @@
 {
- "t": 1798641117059,
- "nu": [],
+ "t": 1798641119286,
+ "nu": [
+  {
+   "id": "hackvinkel",
+   "r": "Hackan slår från olika håll",
+   "x": "Från höger, från vänster eller uppifrån, beroende på var man trycker. Två hugg i rad ser aldrig likadana ut.",
+   "k": 0.6,
+   "a": "4 av 5",
+   "t": 1798641119285
+  }
+ ],
  "klart": [
   {
    "id": "grottvan",
@@ -332,10 +341,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "hackvinkel",
-   "r": "Hackan slår från olika håll, beroende på var man trycker och hur man hackar"
-  },
   {
    "id": "bytupp",
    "r": "Byt upp: nio olika Epic blir en Legendary, och likadant hela vägen upp"
