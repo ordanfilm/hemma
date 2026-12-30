@@ -1,16 +1,14 @@
 {
- "t": 1798588709581,
- "nu": [
+ "t": 1798611730003,
+ "nu": [],
+ "klart": [
   {
    "id": "chatt",
    "r": "Chatt med vänner",
-   "x": "Klar och ute, men osynlig tills spelets databas får sina nya regler.",
-   "k": 0.95,
-   "a": "Väntar",
-   "t": 1798588709580
-  }
- ],
- "klart": [
+   "x": "I Vänner har varje vän en pratbubbla. Man ser vem som är inne, i Grottan eller offline, och bara ni två kan läsa. Stäng spelet och öppna det igen.",
+   "b": [],
+   "t": 1798611730001
+  },
   {
    "id": "bytetater",
    "r": "Bytet mellan stenarna som förut",
