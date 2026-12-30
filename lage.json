@@ -1,6 +1,15 @@
 {
- "t": 1798641942074,
- "nu": [],
+ "t": 1798641943965,
+ "nu": [
+  {
+   "id": "bytupp",
+   "r": "Nio olika Epic blir en Legendary",
+   "x": "Byt upp nio olika av samma sort mot en av nästa. Samma sak från Legendary och uppåt.",
+   "k": 0.25,
+   "a": "5 av 5",
+   "t": 1798641943964
+  }
+ ],
  "klart": [
   {
    "id": "hackvinkel",
@@ -331,10 +340,5 @@
    "t": 1798422853495
   }
  ],
- "kvar": [
-  {
-   "id": "bytupp",
-   "r": "Byt upp: nio olika Epic blir en Legendary, och likadant hela vägen upp"
-  }
- ]
+ "kvar": []
 }
