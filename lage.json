@@ -1,16 +1,16 @@
 {
- "t": 1798639776970,
- "nu": [
+ "t": 1798640194041,
+ "nu": [],
+ "klart": [
   {
    "id": "volym",
    "r": "Volymen går att höja och sänka",
-   "x": "Ljud och musik har fått varsitt reglage. Den färdiga versionen provas nu.",
-   "k": 0.8,
-   "a": "2 av 5",
-   "t": 1798639776969
-  }
- ],
- "klart": [
+   "x": "Under Inställningar finns ett reglage för ljud och ett för musik. Dra åt höger för högre och åt vänster för lägre. Längst till vänster är det tyst.",
+   "b": [
+    "b/volym-b0874cc9-880x1912.jpg"
+   ],
+   "t": 1798640193956
+  },
   {
    "id": "pilar",
    "r": "Bläddra med pilar i samlingen",
@@ -329,13 +329,6 @@
     "b/ljusinne-5d8e0831-900x666.jpg"
    ],
    "t": 1798422849289
-  },
-  {
-   "id": "bygget",
-   "r": "Sidan Bygget",
-   "x": "Här ser ni vad som görs, vad som är klart och vad som är kvar. Slå på notiser, så säger telefonen till.",
-   "b": [],
-   "t": 1798420973056
   }
  ],
  "kvar": [
