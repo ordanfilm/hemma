@@ -1,6 +1,15 @@
 {
- "t": 1798640194041,
- "nu": [],
+ "t": 1798640195929,
+ "nu": [
+  {
+   "id": "grottvan",
+   "r": "Bli vän med dem man möter i grottan",
+   "x": "Ett litet märke bredvid namnet. Ett tryck på det frågar om ni ska bli vänner.",
+   "k": 0.6,
+   "a": "3 av 5",
+   "t": 1798640195928
+  }
+ ],
  "klart": [
   {
    "id": "volym",
@@ -332,10 +341,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "grottvan",
-   "r": "Lägg till den man ser i Grottan som vän"
-  },
   {
    "id": "hackvinkel",
    "r": "Hackan slår från olika håll, beroende på var man trycker och hur man hackar"
