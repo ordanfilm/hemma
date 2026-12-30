@@ -1,16 +1,16 @@
 {
- "t": 1798658681244,
- "nu": [
+ "t": 1798673063681,
+ "nu": [],
+ "klart": [
   {
    "id": "trailer",
-   "r": "Trailern ritas i full skärpa",
-   "x": "Filmscenerna ritas klart i natt, en bild i taget. Den färdiga trailern är klar imorgon.",
-   "k": 0.35,
-   "a": null,
-   "t": 1798658681244
-  }
- ],
- "klart": [
+   "r": "Trailern är klar",
+   "x": "46 sekunder i full skärpa. Filmscener där två Coros möts i en grotta, blandat med riktigt spel. Stående format, gjord för TikTok.",
+   "b": [
+    "b/trailer-8d93665d-786x1397.jpg"
+   ],
+   "t": 1798673063586
+  },
   {
    "id": "kvallsrusch",
    "r": "Kvällsrusch klockan åtta",
@@ -331,13 +331,6 @@
     "b/radiant-34d1b858-900x476.jpg"
    ],
    "t": 1798431724029
-  },
-  {
-   "id": "verkstad",
-   "r": "Verkstaden får plats på alla telefoner",
-   "x": "Köpknapparna hamnade delvis utanför skärmen när nästa hacka var dyr. Det är rättat.",
-   "b": [],
-   "t": 1798426878933
   }
  ],
  "kvar": []
