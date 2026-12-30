@@ -1,13 +1,13 @@
 {
- "t": 1798653988981,
+ "t": 1798655942535,
  "nu": [
   {
    "id": "kvallsrusch",
    "r": "Kvällsrusch",
    "x": "Klockan åtta varje kväll faller fem jättestenar i rad i samma sal, så att alla samlas.",
-   "k": 0.05,
-   "a": "1 av 4",
-   "t": 1798652908294
+   "k": 0.75,
+   "a": "3 av 4",
+   "t": 1798655942533
   }
  ],
  "klart": [
