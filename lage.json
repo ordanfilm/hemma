@@ -1,16 +1,16 @@
 {
- "t": 1798641119286,
- "nu": [
+ "t": 1798641942074,
+ "nu": [],
+ "klart": [
   {
    "id": "hackvinkel",
    "r": "Hackan slår från olika håll",
-   "x": "Från höger, från vänster eller uppifrån, beroende på var man trycker. Två hugg i rad ser aldrig likadana ut.",
-   "k": 0.6,
-   "a": "4 av 5",
-   "t": 1798641119285
-  }
- ],
- "klart": [
+   "x": "Tryck till vänster och hackan kommer från vänster. Till höger kommer den från höger, och högst upp slår den uppifrån. Inga två slag ser exakt likadana ut.",
+   "b": [
+    "b/hackvinkel-fef66ce4-900x377.jpg"
+   ],
+   "t": 1798641941965
+  },
   {
    "id": "grottvan",
    "r": "Bli vän med dem man möter i grottan",
@@ -329,15 +329,6 @@
     "b/hackor-af2a9334-900x822.jpg"
    ],
    "t": 1798422853495
-  },
-  {
-   "id": "dubb",
-   "r": "Sälj alla dubbletter på en gång",
-   "x": "Du väljer vilka rarities. Det finaste av varje sparas alltid. Det du behåller glider ner i Samling.",
-   "b": [
-    "b/dubb-5d428889-900x899.jpg"
-   ],
-   "t": 1798422851537
   }
  ],
  "kvar": [
