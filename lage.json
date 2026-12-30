@@ -1,6 +1,15 @@
 {
- "t": 1798658677300,
- "nu": [],
+ "t": 1798658681244,
+ "nu": [
+  {
+   "id": "trailer",
+   "r": "Trailern ritas i full skärpa",
+   "x": "Filmscenerna ritas klart i natt, en bild i taget. Den färdiga trailern är klar imorgon.",
+   "k": 0.35,
+   "a": null,
+   "t": 1798658681244
+  }
+ ],
  "klart": [
   {
    "id": "kvallsrusch",
@@ -331,10 +340,5 @@
    "t": 1798426878933
   }
  ],
- "kvar": [
-  {
-   "id": "trailer",
-   "r": "Trailern: den ritas klart i natt och är färdig imorgon"
-  }
- ]
+ "kvar": []
 }
