@@ -1,16 +1,16 @@
 {
- "t": 1798638905131,
- "nu": [
+ "t": 1798639774923,
+ "nu": [],
+ "klart": [
   {
    "id": "pilar",
    "r": "Bläddra med pilar i samlingen",
-   "x": "När man tittar på en Coro finns en pil åt vänster och en åt höger, så att man slipper gå ut och in.",
-   "k": 0.1,
-   "a": "1 av 5",
-   "t": 1798638905130
-  }
- ],
- "klart": [
+   "x": "Öppna en Coro i samlingen och tryck på pilen till höger eller vänster, så kommer nästa direkt. De ligger i samma ordning som i skåpet.",
+   "b": [
+    "b/pilar-75c83c7d-900x969.jpg"
+   ],
+   "t": 1798639774821
+  },
   {
    "id": "turdjup",
    "r": "Svar: ja, turen blir bättre ju djupare man är",
@@ -327,15 +327,6 @@
    "x": "Här ser ni vad som görs, vad som är klart och vad som är kvar. Slå på notiser, så säger telefonen till.",
    "b": [],
    "t": 1798420973056
-  },
-  {
-   "id": "prat",
-   "r": "Skriv själv i Grottan",
-   "x": "Det du skriver kommer upp i en bubbla över huvudet, med din Coro bredvid.",
-   "b": [
-    "b/prat-1039296d-900x924.jpg"
-   ],
-   "t": 1798415640000
   }
  ],
  "kvar": [
