@@ -1,16 +1,16 @@
 {
- "t": 1798655942535,
- "nu": [
+ "t": 1798658677300,
+ "nu": [],
+ "klart": [
   {
    "id": "kvallsrusch",
-   "r": "Kvällsrusch",
-   "x": "Klockan åtta varje kväll faller fem jättestenar i rad i samma sal, så att alla samlas.",
-   "k": 0.75,
-   "a": "3 av 4",
-   "t": 1798655942533
-  }
- ],
- "klart": [
+   "r": "Kvällsrusch klockan åtta",
+   "x": "Varje kväll klockan 20 faller fem jättestenar i rad i samma sal, en varannan minut. En ruta säger till en minut innan, och under kartan i Grottan står nästa rusch. Första gången imorgon.",
+   "b": [
+    "b/kvallsrusch-8f630613-900x1955.jpg"
+   ],
+   "t": 1798658677114
+  },
   {
    "id": "grottin",
    "r": "Grottan öppnas för alla igen",
@@ -329,15 +329,6 @@
    "x": "Köpknapparna hamnade delvis utanför skärmen när nästa hacka var dyr. Det är rättat.",
    "b": [],
    "t": 1798426878933
-  },
-  {
-   "id": "nivaer",
-   "r": "En riktig resa ner mot jordens kärna",
-   "x": "Alla fjorton nivåer är nya. Man går från gråberg genom sand, is och glöd ända ner till kärnan. Mörkt runt om och stenen i fokus. Två helt nya stenar att hacka.",
-   "b": [
-    "b/nivaer-c89a2b29-900x740.jpg"
-   ],
-   "t": 1798426866089
   }
  ],
  "kvar": [
