@@ -1,5 +1,5 @@
 {
- "t": 1798638901138,
+ "t": 1798638903155,
  "nu": [],
  "klart": [
   {
@@ -329,5 +329,22 @@
    "t": 1798415640000
   }
  ],
- "kvar": []
+ "kvar": [
+  {
+   "id": "volym",
+   "r": "Volymen går att höja och sänka"
+  },
+  {
+   "id": "grottvan",
+   "r": "Lägg till den man ser i Grottan som vän"
+  },
+  {
+   "id": "hackvinkel",
+   "r": "Hackan slår från olika håll, beroende på var man trycker och hur man hackar"
+  },
+  {
+   "id": "bytupp",
+   "r": "Byt upp: nio olika Epic blir en Legendary, och likadant hela vägen upp"
+  }
+ ]
 }
