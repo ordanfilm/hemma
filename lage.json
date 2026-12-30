@@ -1,16 +1,16 @@
 {
- "t": 1798643705525,
- "nu": [
+ "t": 1798643880499,
+ "nu": [],
+ "klart": [
   {
    "id": "bytupp",
-   "r": "Nio olika Epic blir en Legendary",
-   "x": "Alla prov gick. Den nya versionen är skickad och kommer ut om någon minut.",
-   "k": 0.95,
-   "a": "5 av 5",
-   "t": 1798643705524
-  }
- ],
- "klart": [
+   "r": "Byt upp: nio olika blir en bättre",
+   "x": "Nio olika Epic blir en Legendary, nio olika Legendary blir en Mythic och så vidare ner till Genesis. Raden Byt upp finns i Samling. Köpta på Börsen räknas inte.",
+   "b": [
+    "b/bytupp-5cef1f43-900x479.jpg"
+   ],
+   "t": 1798643880405
+  },
   {
    "id": "hackvinkel",
    "r": "Hackan slår från olika håll",
@@ -329,15 +329,6 @@
     "b/trappa-4b20a911-900x674.jpg"
    ],
    "t": 1798422855513
-  },
-  {
-   "id": "hackor",
-   "r": "Hackorna gör olika saker",
-   "x": "Varje hacka har en egen fördel, och du ser exakt vad den gör. Under Tur ser du dina chanser nu och efter nästa nivå.",
-   "b": [
-    "b/hackor-af2a9334-900x822.jpg"
-   ],
-   "t": 1798422853495
   }
  ],
  "kvar": []
