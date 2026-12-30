@@ -1,16 +1,16 @@
 {
- "t": 1798640195929,
- "nu": [
+ "t": 1798641117059,
+ "nu": [],
+ "klart": [
   {
    "id": "grottvan",
    "r": "Bli vän med dem man möter i grottan",
-   "x": "Ett litet märke bredvid namnet. Ett tryck på det frågar om ni ska bli vänner.",
-   "k": 0.6,
-   "a": "3 av 5",
-   "t": 1798640195928
-  }
- ],
- "klart": [
+   "x": "Riktiga spelare nära dig har ett litet märke bredvid namnet. Tryck på det för att fråga. Den andra trycker på samma märke för att säga ja.",
+   "b": [
+    "b/grottvan-9ddb11b7-900x969.jpg"
+   ],
+   "t": 1798641116944
+  },
   {
    "id": "volym",
    "r": "Volymen går att höja och sänka",
@@ -329,15 +329,6 @@
     "b/dubb-5d428889-900x899.jpg"
    ],
    "t": 1798422851537
-  },
-  {
-   "id": "ljusinne",
-   "r": "Ljuset kommer inifrån stenen",
-   "x": "Det lyser djupt nere i sprickorna, och bara lite läcker ut runt om. Till vänster som det var, till höger som det är nu.",
-   "b": [
-    "b/ljusinne-5d8e0831-900x666.jpg"
-   ],
-   "t": 1798422849289
   }
  ],
  "kvar": [
