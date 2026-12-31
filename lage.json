@@ -1,7 +1,16 @@
 {
- "t": 1798673063681,
+ "t": 1798710398612,
  "nu": [],
  "klart": [
+  {
+   "id": "svartgolv",
+   "r": "Golvet i Grottan blinkar inte svart",
+   "x": "När någon släpper sin aura medan en annan redan brinner lyser golvet hela tiden. De raka strecken vid skärmens kant när man går mot någon som brinner är också borta.",
+   "b": [
+    "b/svartgolv-ffc06d99-900x1211.jpg"
+   ],
+   "t": 1798710398493
+  },
   {
    "id": "trailer",
    "r": "Trailern är klar",
@@ -322,15 +331,6 @@
     "b/hogst-eac92317-900x624.jpg"
    ],
    "t": 1798444335902
-  },
-  {
-   "id": "radiant",
-   "r": "Tio nya Radiant",
-   "x": "Fluorit, Radon, Cesium, Krypton, Fosfor, Irrbloss, Sankt Elmseld, Mareld, Neon och Torium. Nu finns det 124 att hitta. Djupa nivåer har fått egna Coros som trivs just där.",
-   "b": [
-    "b/radiant-34d1b858-900x476.jpg"
-   ],
-   "t": 1798431724029
   }
  ],
  "kvar": []
