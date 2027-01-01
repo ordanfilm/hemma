@@ -1,6 +1,15 @@
 {
- "t": 1798829298489,
- "nu": [],
+ "t": 1798829301619,
+ "nu": [
+  {
+   "id": "o18-4",
+   "r": "Meteorer och stråle ur ögat",
+   "x": "Meteorerna ger alltid Epic eller högre, och knäcks med en stråle rakt ur ögat i stället för att man trycker på dem.",
+   "k": 0.4,
+   "a": "4 av 10",
+   "t": 1798829301619
+  }
+ ],
  "klart": [
   {
    "id": "o18-3",
@@ -336,10 +345,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "o18-4",
-   "r": "Meteorer alltid Epic eller högre, ny gest Stråle"
-  },
   {
    "id": "o18-5",
    "r": "Lobby i mitten, ojämn mark och dolda gångar"
