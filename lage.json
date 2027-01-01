@@ -1,6 +1,15 @@
 {
- "t": 1798831613075,
- "nu": [],
+ "t": 1798831616489,
+ "nu": [
+  {
+   "id": "o18-3b",
+   "r": "Krocken: ljud, kraft, vind och kamp som syns",
+   "x": "Auran slår ut en vind, båda spjärnar emot och den som förlorar slungas iväg.",
+   "k": 0.4,
+   "a": "4 av 10",
+   "t": 1798831616475
+  }
+ ],
  "klart": [
   {
    "id": "o18-4",
@@ -336,10 +345,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "o18-3b",
-   "r": "Krocken: ljud, kraft, vind och kamp som syns"
-  },
   {
    "id": "o18-5",
    "r": "Lobby i mitten, ojämn mark och dolda gångar"
