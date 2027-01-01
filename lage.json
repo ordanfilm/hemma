@@ -1,13 +1,13 @@
 {
- "t": 1798839287020,
+ "t": 1798839289300,
  "nu": [
   {
    "id": "o18-5",
-   "r": "Lobby i mitten, ojämn mark och dolda gångar",
-   "x": "Lobbyn och den ojämna marken läggs ut nu. Sedan de dolda gångarna.",
-   "k": 0.55,
+   "r": "Dolda gångar och hål i golvet",
+   "x": "Gångar bakom ras som man öppnar med auran, strålen eller hackan. Byggda, provas nu.",
+   "k": 0.9,
    "a": "5 av 10",
-   "t": 1798837406900
+   "t": 1798839289299
   }
  ],
  "klart": [
