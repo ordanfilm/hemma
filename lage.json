@@ -1,16 +1,16 @@
 {
- "t": 1798839289300,
- "nu": [
+ "t": 1798839718426,
+ "nu": [],
+ "klart": [
   {
    "id": "o18-5",
    "r": "Dolda gångar och hål i golvet",
-   "x": "Gångar bakom ras som man öppnar med auran, strålen eller hackan. Byggda, provas nu.",
-   "k": 0.9,
-   "a": "5 av 10",
-   "t": 1798839289299
-  }
- ],
- "klart": [
+   "x": "Några gångar i Grottan är rasade. Auran, strålen eller hackan öppnar dem, och golvet lyser under fötterna där inne. I golvet finns hål som man ramlar ner i och kommer ut någon annanstans.",
+   "b": [
+    "b/o18-5-150063e8-900x923.jpg"
+   ],
+   "t": 1798839718056
+  },
   {
    "id": "o18-5a",
    "r": "Lobby i mitten och ojämn mark",
@@ -333,15 +333,6 @@
     "b/daily-ad687237-900x960.jpg"
    ],
    "t": 1798473922612
-  },
-  {
-   "id": "aura",
-   "r": "Ny aura i Grottan",
-   "x": "Auran är en låga som rör sig runt kroppen, och marken går sönder. Möts två pressar de mot varandra. Den som är tre nivåer svagare flyger in i väggen och rasar ihop. De små har blivit större.",
-   "b": [
-    "b/aura-db9eeb81-720x1280.jpg"
-   ],
-   "t": 1798470699386
   }
  ],
  "kvar": [
