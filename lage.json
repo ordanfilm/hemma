@@ -1,5 +1,5 @@
 {
- "t": 1798824625276,
+ "t": 1798824628066,
  "nu": [
   {
    "id": "o18-1",
@@ -342,5 +342,42 @@
    "t": 1798444335902
   }
  ],
- "kvar": []
+ "kvar": [
+  {
+   "id": "o18-2",
+   "r": "Mörk grotta: litet ljus runt Coron, större ju högre raritet. Ljuskristallerna bort"
+  },
+  {
+   "id": "o18-3",
+   "r": "Auran växer och släpps sedan. Krocken syns mycket mer"
+  },
+  {
+   "id": "o18-4",
+   "r": "Meteorer ger alltid Epic eller högre. Ny gest: Stråle ur ögat"
+  },
+  {
+   "id": "o18-5",
+   "r": "Lobby i mitten, ojämn mark och dolda gångar"
+  },
+  {
+   "id": "o18-6",
+   "r": "Gömda trädgården med rinnande vatten"
+  },
+  {
+   "id": "o18-7",
+   "r": "Renhetskristallen, 1 på 100 000"
+  },
+  {
+   "id": "o18-8",
+   "r": "Nivåer upp till X med större aura"
+  },
+  {
+   "id": "o18-9",
+   "r": "Ny kropp på tio Coros"
+  },
+  {
+   "id": "o18-10",
+   "r": "Byta med vem som helst i Grottan"
+  }
+ ]
 }
