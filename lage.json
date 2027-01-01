@@ -1,6 +1,15 @@
 {
- "t": 1798825490836,
- "nu": [],
+ "t": 1798825493055,
+ "nu": [
+  {
+   "id": "o18-2",
+   "r": "Mörk grotta",
+   "x": "Bara en liten ljusring runt Coron, större ju högre raritet. Ljuset ligger kvar där man har gått. Ljuskristallerna är borta.",
+   "k": 0.5,
+   "a": "2 av 10",
+   "t": 1798825493054
+  }
+ ],
  "klart": [
   {
    "id": "o18-1",
@@ -334,10 +343,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "o18-2",
-   "r": "Mörk grotta: litet ljus runt Coron, större ju högre raritet. Ljuskristallerna bort"
-  },
   {
    "id": "o18-3",
    "r": "Auran växer och släpps sedan. Krocken syns mycket mer"
