@@ -1,5 +1,5 @@
 {
- "t": 1798829303428,
+ "t": 1798830061168,
  "nu": [
   {
    "id": "o18-4",
@@ -345,6 +345,10 @@
   }
  ],
  "kvar": [
+  {
+   "id": "o18-3b",
+   "r": "Krocken: ljud, kraft, vind och kamp som syns"
+  },
   {
    "id": "o18-5",
    "r": "Lobby i mitten, ojämn mark och dolda gångar"
