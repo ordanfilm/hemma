@@ -1,16 +1,16 @@
 {
- "t": 1798825494738,
- "nu": [
+ "t": 1798826796592,
+ "nu": [],
+ "klart": [
   {
    "id": "o18-2",
    "r": "Mörk grotta",
-   "x": "Bara en liten ljusring runt Coron, större ju högre raritet. Ljuset ligger kvar där man har gått. Ljuskristallerna är borta.",
-   "k": 0.5,
-   "a": "2 av 10",
-   "t": 1798825493054
-  }
- ],
- "klart": [
+   "x": "Runt varje Coro finns bara en liten ring av ljus. Ju mer sällsynt den är, desto större är ringen och desto längre ligger ljuset kvar där den har gått. Ljuskristallerna är borta. Vill man se långt får man släppa auran.",
+   "b": [
+    "b/o18-2-5b5e800b-900x477.jpg"
+   ],
+   "t": 1798826796449
+  },
   {
    "id": "o18-1",
    "r": "Samlingen, väckt-chansen och spaken",
@@ -333,13 +333,6 @@
     "b/musik-afde9fbc-786x1704.jpg"
    ],
    "t": 1798452384992
-  },
-  {
-   "id": "ljud",
-   "r": "Nya ljud på hackan och varje rarity",
-   "x": "Hackan låter som sten mot sten, med en ton som passar nivån man är på. Varje rarity har en egen liten melodi när den kliver fram.",
-   "b": [],
-   "t": 1798452383239
   }
  ],
  "kvar": [
