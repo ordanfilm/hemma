@@ -1,16 +1,16 @@
 {
- "t": 1798824628066,
- "nu": [
+ "t": 1798825490836,
+ "nu": [],
+ "klart": [
   {
    "id": "o18-1",
-   "r": "Spaken, väckt-chansen och filter",
-   "x": "Spaken i Grottan står kvar där man satte tummen. Väckta visar sin riktiga chans. Samlingen går att visa efter renhet eller pris.",
-   "k": 0.1,
-   "a": "1 av 10",
-   "t": 1798824625274
-  }
- ],
- "klart": [
+   "r": "Samlingen, väckt-chansen och spaken",
+   "x": "Ordna Samlingen efter renhet eller säljpris. En väckt Coro visar sin egen chans, 1 på 74 miljoner för den på bilden. Spaken i Grottan står kvar där man sätter tummen.",
+   "b": [
+    "b/o18-1-11240547-900x642.jpg"
+   ],
+   "t": 1798825490285
+  },
   {
    "id": "svartgolv",
    "r": "Golvet i Grottan blinkar inte svart",
@@ -331,15 +331,6 @@
    "x": "Hackan låter som sten mot sten, med en ton som passar nivån man är på. Varje rarity har en egen liten melodi när den kliver fram.",
    "b": [],
    "t": 1798452383239
-  },
-  {
-   "id": "hogst",
-   "r": "Tjugo nya Coros",
-   "x": "Blodmåne, Kvasar, Avgrund, Pangaea, Multiversum och femton till. Nu finns det 144 att hitta. Varje djup nivå har en egen Coro som bara finns där och längre ner.",
-   "b": [
-    "b/hogst-eac92317-900x624.jpg"
-   ],
-   "t": 1798444335902
   }
  ],
  "kvar": [
