@@ -1,16 +1,16 @@
 {
- "t": 1798826800439,
- "nu": [
+ "t": 1798829298489,
+ "nu": [],
+ "klart": [
   {
    "id": "o18-3",
    "r": "Auran växer och släpps",
-   "x": "Auran växer sig stor runt kroppen innan den släpps, och krocken mellan två auror ska synas mycket mer.",
-   "k": 0.3,
-   "a": "3 av 10",
-   "t": 1798826798748
-  }
- ],
- "klart": [
+   "x": "Den växer sig stor i pulser och lyfter stenar från golvet innan den släpps. När två möts blir det en hög vägg av plasma i bådas färger, och den svagare hinner kämpa emot innan den faller.",
+   "b": [
+    "b/o18-3-665a791d-590x1279.jpg"
+   ],
+   "t": 1798829298354
+  },
   {
    "id": "o18-2",
    "r": "Mörk grotta",
@@ -333,15 +333,6 @@
     "b/raden-52354b66-786x1704.jpg"
    ],
    "t": 1798453288274
-  },
-  {
-   "id": "musik",
-   "r": "Låg musik på varje nivå",
-   "x": "Alla fjorton nivåer har sin egen lugna stämning. Den blir tyst före en stor öppning. Stäng av den i Inställningar, under Ljud.",
-   "b": [
-    "b/musik-afde9fbc-786x1704.jpg"
-   ],
-   "t": 1798452384992
   }
  ],
  "kvar": [
