@@ -1,16 +1,16 @@
 {
- "t": 1798832974666,
- "nu": [
+ "t": 1798833485996,
+ "nu": [],
+ "klart": [
   {
    "id": "o18-3b",
-   "r": "Krocken: ljud, kraft, vind och kamp som syns",
-   "x": "Auran slår ut en vind, båda spjärnar emot och den som förlorar slungas iväg.",
-   "k": 0.9,
-   "a": "4 av 10",
-   "t": 1798832974661
-  }
- ],
- "klart": [
+   "r": "Krocken känns på riktigt",
+   "x": "Auran slår ut en vind när den släpps. Två auror möts med en smäll, båda spjärnar emot och den som förlorar slungas iväg. Nya ljud till allt.",
+   "b": [
+    "b/o18-3b-79c3172e-786x989.jpg"
+   ],
+   "t": 1798833485878
+  },
   {
    "id": "o18-4",
    "r": "Meteorer och stråle ur ögat",
@@ -333,15 +333,6 @@
     "b/admin-d7465f07-900x1942.jpg"
    ],
    "t": 1798455385112
-  },
-  {
-   "id": "renhet",
-   "r": "De nya i låg och hög renhet",
-   "x": "Alla trettio nya har egna bilder för låg och hög renhet. Ju renare den är, desto starkare lyser den.",
-   "b": [
-    "b/renhet-1cb6229c-900x929.jpg"
-   ],
-   "t": 1798454056810
   }
  ],
  "kvar": [
