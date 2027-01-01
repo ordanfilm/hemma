@@ -1,5 +1,5 @@
 {
- "t": 1798839725863,
+ "t": 1798843675466,
  "nu": [
   {
    "id": "o18-6",
@@ -11,6 +11,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "o18-7",
+   "r": "Renhetskristallen",
+   "x": "Ljuskristallerna är borta. Ibland växer det fram en enda kristall i mörkret, chansen är 1 på 100 000 varje sekund man går. Den höjer renheten på en Coro man väljer. Strecket i auran är också borta.",
+   "b": [
+    "b/o18-7-0d3f2caf-660x1434.jpg"
+   ],
+   "t": 1798843675143
+  },
   {
    "id": "o18-5",
    "r": "Dolda gångar och hål i golvet",
@@ -333,22 +342,9 @@
     "b/slagtext-26e97211-786x1704.jpg"
    ],
    "t": 1798555406577
-  },
-  {
-   "id": "daily",
-   "r": "Grottan i mitten och Daily",
-   "x": "Grottan är en grå grotta mitt i menyn. Quests heter nu Daily, med dagens sten överst och veckan under. Kameran backar bara lite när man trycker på Aura.",
-   "b": [
-    "b/daily-ad687237-900x960.jpg"
-   ],
-   "t": 1798473922612
   }
  ],
  "kvar": [
-  {
-   "id": "o18-7",
-   "r": "Renhetskristallen 1 på 100 000"
-  },
   {
    "id": "o18-8",
    "r": "Nivåer upp till X"
