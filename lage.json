@@ -1,13 +1,13 @@
 {
- "t": 1798833490802,
+ "t": 1798837406902,
  "nu": [
   {
    "id": "o18-5",
    "r": "Lobby i mitten, ojämn mark och dolda gångar",
-   "x": "Alla börjar i en lobby mitt på kartan. Marken får backar och kanter, och det finns gångar man måste hitta.",
-   "k": 0.05,
+   "x": "Lobbyn och den ojämna marken läggs ut nu. Sedan de dolda gångarna.",
+   "k": 0.55,
    "a": "5 av 10",
-   "t": 1798833489020
+   "t": 1798837406900
   }
  ],
  "klart": [
