@@ -1,5 +1,5 @@
 {
- "t": 1798843680091,
+ "t": 1798847572965,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,14 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "o18-8",
+   "r": "Nivåer upp till X",
+   "x": "Varje nivå över I är ett ljus till som far runt din Coro. Provas nu.",
+   "k": 0.9,
+   "a": "8 av 10",
+   "t": 1798847572962
   }
  ],
  "klart": [
@@ -345,10 +353,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "o18-8",
-   "r": "Nivåer upp till X"
-  },
   {
    "id": "o18-9",
    "r": "Ny kropp på tio Coros"
