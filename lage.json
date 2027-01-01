@@ -1,6 +1,15 @@
 {
- "t": 1798710398612,
- "nu": [],
+ "t": 1798824625276,
+ "nu": [
+  {
+   "id": "o18-1",
+   "r": "Spaken, väckt-chansen och filter",
+   "x": "Spaken i Grottan står kvar där man satte tummen. Väckta visar sin riktiga chans. Samlingen går att visa efter renhet eller pris.",
+   "k": 0.1,
+   "a": "1 av 10",
+   "t": 1798824625274
+  }
+ ],
  "klart": [
   {
    "id": "svartgolv",
