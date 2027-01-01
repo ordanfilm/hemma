@@ -1,6 +1,15 @@
 {
- "t": 1798826796592,
- "nu": [],
+ "t": 1798826798749,
+ "nu": [
+  {
+   "id": "o18-3",
+   "r": "Auran växer och släpps",
+   "x": "Auran växer sig stor runt kroppen innan den släpps, och krocken mellan två auror ska synas mycket mer.",
+   "k": 0.3,
+   "a": "3 av 10",
+   "t": 1798826798748
+  }
+ ],
  "klart": [
   {
    "id": "o18-2",
@@ -336,10 +345,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "o18-3",
-   "r": "Auran växer och släpps, krocken syns mer"
-  },
   {
    "id": "o18-4",
    "r": "Meteorer alltid Epic eller högre, ny gest Stråle"
