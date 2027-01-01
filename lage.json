@@ -1,6 +1,15 @@
 {
- "t": 1798833485996,
- "nu": [],
+ "t": 1798833489022,
+ "nu": [
+  {
+   "id": "o18-5",
+   "r": "Lobby i mitten, ojämn mark och dolda gångar",
+   "x": "Alla börjar i en lobby mitt på kartan. Marken får backar och kanter, och det finns gångar man måste hitta.",
+   "k": 0.05,
+   "a": "5 av 10",
+   "t": 1798833489020
+  }
+ ],
  "klart": [
   {
    "id": "o18-3b",
@@ -336,10 +345,6 @@
   }
  ],
  "kvar": [
-  {
-   "id": "o18-5",
-   "r": "Lobby i mitten, ojämn mark och dolda gångar"
-  },
   {
    "id": "o18-6",
    "r": "Gömda trädgården"
