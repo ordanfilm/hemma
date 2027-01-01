@@ -1,16 +1,16 @@
 {
- "t": 1798830063072,
- "nu": [
+ "t": 1798831613075,
+ "nu": [],
+ "klart": [
   {
    "id": "o18-4",
    "r": "Meteorer och stråle ur ögat",
-   "x": "Strålen är klar. Nu provas den i alla lägen innan den går ut.",
-   "k": 0.8,
-   "a": "4 av 10",
-   "t": 1798830063071
-  }
- ],
- "klart": [
+   "x": "Stå nära en meteor och tryck på ögat nere till höger. Strålen går rakt ur ögat och fler som skjuter knäcker den fortare. Du får en Meteorit som alltid ger minst Epic.",
+   "b": [
+    "b/o18-4-44232a0d-590x1279.jpg"
+   ],
+   "t": 1798831612923
+  },
   {
    "id": "o18-3",
    "r": "Auran växer och släpps",
@@ -333,15 +333,6 @@
     "b/renhet-1cb6229c-900x929.jpg"
    ],
    "t": 1798454056810
-  },
-  {
-   "id": "raden",
-   "r": "Raden i stället för ryggsäcken",
-   "x": "Stenarna ligger på rad under den du hackar på. Tryck på en så kommer den fram direkt. Den du höll på med väntar och kommer tillbaka precis som den var.",
-   "b": [
-    "b/raden-52354b66-786x1704.jpg"
-   ],
-   "t": 1798453288274
   }
  ],
  "kvar": [
