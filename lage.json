@@ -1,5 +1,5 @@
 {
- "t": 1798837406902,
+ "t": 1798839287020,
  "nu": [
   {
    "id": "o18-5",
@@ -11,6 +11,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "o18-5a",
+   "r": "Lobby i mitten och ojämn mark",
+   "x": "Alla börjar i lobbyn mitt på kartan, runt en jättelik fossil. Marken i gångarna går i backar och avsatser, och Coron hoppar upp och ner för kanterna.",
+   "b": [
+    "b/o18-5a-ed690f86-900x965.jpg"
+   ],
+   "t": 1798839286534
+  },
   {
    "id": "o18-3b",
    "r": "Krocken känns på riktigt",
@@ -333,15 +342,6 @@
     "b/aura-db9eeb81-720x1280.jpg"
    ],
    "t": 1798470699386
-  },
-  {
-   "id": "admin",
-   "r": "Admin: testa alla Coros",
-   "x": "Alla 144 på en sida i Inställningar. Se dem i låg, hög och väckt, spela öppningen, gå runt i Grottan eller prova en duell. Inget hamnar i samlingen.",
-   "b": [
-    "b/admin-d7465f07-900x1942.jpg"
-   ],
-   "t": 1798455385112
   }
  ],
  "kvar": [
