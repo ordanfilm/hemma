@@ -1,13 +1,13 @@
 {
- "t": 1798830061168,
+ "t": 1798830063072,
  "nu": [
   {
    "id": "o18-4",
    "r": "Meteorer och stråle ur ögat",
-   "x": "Meteorerna ger alltid Epic eller högre, och knäcks med en stråle rakt ur ögat i stället för att man trycker på dem.",
-   "k": 0.4,
+   "x": "Strålen är klar. Nu provas den i alla lägen innan den går ut.",
+   "k": 0.8,
    "a": "4 av 10",
-   "t": 1798829301619
+   "t": 1798830063071
   }
  ],
  "klart": [
