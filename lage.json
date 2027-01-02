@@ -1,7 +1,16 @@
 {
- "t": 1798880404599,
+ "t": 1798880407820,
  "nu": [],
  "klart": [
+  {
+   "id": "faller-ihop",
+   "r": "Den som förlorar ramlar ihop på riktigt",
+   "x": "Stenarna lägger sig ner platt och ögat syns. Förut blev många stående. Armarna släpar efter när den kastas iväg.",
+   "b": [
+    "b/faller-ihop-8dbce566-900x791.jpg"
+   ],
+   "t": 1798880407690
+  },
   {
    "id": "kropp-seasparkle",
    "r": "Sea Sparkle har fått en ny kropp",
@@ -328,15 +337,6 @@
     "b/gavor-45900f96-892x956.jpg"
    ],
    "t": 1798652903575
-  },
-  {
-   "id": "bytupp",
-   "r": "Byt upp: nio olika blir en bättre",
-   "x": "Nio olika Epic blir en Legendary, nio olika Legendary blir en Mythic och så vidare ner till Genesis. Raden Byt upp finns i Samling. Köpta på Börsen räknas inte.",
-   "b": [
-    "b/bytupp-5cef1f43-900x479.jpg"
-   ],
-   "t": 1798643880405
   }
  ],
  "kvar": [
@@ -354,6 +354,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Den som förlorar ramlar ihop på riktigt",
+   "t": 1798880407690
+  },
   {
    "s": "klart",
    "r": "Sea Sparkle har fått en ny kropp",
