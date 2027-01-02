@@ -1,6 +1,16 @@
 {
- "t": 1798900483079,
- "nu": [],
+ "t": 1798900486111,
+ "nu": [
+  {
+   "id": "nova-armar",
+   "r": "Supernova går med armarna nere",
+   "x": "Armarna hänger och svänger mot benen när den går. Den lyfter dem när den jublar.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798900486109,
+   "b0": 1798900486109
+  }
+ ],
  "klart": [
   {
    "id": "admin-graf",
@@ -335,17 +345,17 @@
  ],
  "kvar": [
   {
-   "id": "nova-armar",
-   "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
-   "t": 1798899820884
-  },
-  {
    "id": "rare-snabb",
    "r": "Rare öppnas lika snabbt som Common och Uncommon",
    "t": 1798900200541
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Supernova går med armarna nere",
+   "t": 1798900486109
+  },
   {
    "s": "klart",
    "r": "Egna odds för varje Coro",
@@ -540,11 +550,6 @@
    "s": "nu",
    "r": "Ny kropp: Fluorite",
    "t": 1798881662335
-  },
-  {
-   "s": "klart",
-   "r": "Will o' Wisp har fått en ny kropp",
-   "t": 1798881657870
   }
  ]
 }
