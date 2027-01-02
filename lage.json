@@ -1,17 +1,16 @@
 {
- "t": 1798875498745,
- "nu": [
+ "t": 1798880404599,
+ "nu": [],
+ "klart": [
   {
    "id": "kropp-seasparkle",
-   "r": "Ny kropp: Sea Sparkle",
-   "x": "En våg av mörkt vatten som glittrar blått. Den fotas just nu.",
-   "k": 0.5,
-   "a": null,
-   "t": 1798875498744,
-   "b0": 1798875498744
-  }
- ],
- "klart": [
+   "r": "Sea Sparkle har fått en ny kropp",
+   "x": "Havet har rest sig och går. En våg bryter på ryggen, och vattnet under den lyser där den rör sig.",
+   "b": [
+    "b/kropp-seasparkle-76e2150d-872x613.jpg"
+   ],
+   "t": 1798880404409
+  },
   {
    "id": "kropp-radon",
    "r": "Radon har fått en ny kropp",
@@ -338,15 +337,6 @@
     "b/bytupp-5cef1f43-900x479.jpg"
    ],
    "t": 1798643880405
-  },
-  {
-   "id": "hackvinkel",
-   "r": "Hackan slår från olika håll",
-   "x": "Tryck till vänster och hackan kommer från vänster. Till höger kommer den från höger, och högst upp slår den uppifrån. Inga två slag ser exakt likadana ut.",
-   "b": [
-    "b/hackvinkel-fef66ce4-900x377.jpg"
-   ],
-   "t": 1798641941965
   }
  ],
  "kvar": [
@@ -364,6 +354,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Sea Sparkle har fått en ny kropp",
+   "t": 1798880404409
+  },
   {
    "s": "nu",
    "r": "Ny kropp: Sea Sparkle",
