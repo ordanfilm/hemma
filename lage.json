@@ -1,5 +1,5 @@
 {
- "t": 1798896390943,
+ "t": 1798898218014,
  "nu": [
   {
    "id": "vrid-gubbar",
@@ -343,8 +343,69 @@
    "t": 1798839286534
   }
  ],
- "kvar": [],
+ "kvar": [
+  {
+   "id": "odds-trappa",
+   "r": "Nya odds: Epic, Legendary och Mythic oftare, Radiant och uppåt svårare",
+   "t": 1798898218012
+  },
+  {
+   "id": "tur-vagg",
+   "r": "Turen i verkstaden: dubbelt så ofta upp till Mythic, bara lite för Radiant",
+   "t": 1798898218012
+  },
+  {
+   "id": "mythic-senast",
+   "r": "En Mythic kommer alltid inom 2 000 stenar, Epic och Legendary snabbare",
+   "t": 1798898218012
+  },
+  {
+   "id": "hopp-radiant",
+   "r": "Chansen på Radiant växer för varje sten tills man får en",
+   "t": 1798898218012
+  },
+  {
+   "id": "byt-upp-mythic",
+   "r": "Byt upp: alla 15 Mythic blir en säker Radiant",
+   "t": 1798898218012
+  },
+  {
+   "id": "forsta-fynden",
+   "r": "Nya spelare får sin första Legendary och Mythic snabbare",
+   "t": 1798898218012
+  }
+ ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Nya spelare får sin första Legendary och Mythic snabbare",
+   "t": 1798898218012
+  },
+  {
+   "s": "ko",
+   "r": "Byt upp: alla 15 Mythic blir en säker Radiant",
+   "t": 1798898218012
+  },
+  {
+   "s": "ko",
+   "r": "Chansen på Radiant växer för varje sten tills man får en",
+   "t": 1798898218012
+  },
+  {
+   "s": "ko",
+   "r": "En Mythic kommer alltid inom 2 000 stenar, Epic och Legendary snabbare",
+   "t": 1798898218012
+  },
+  {
+   "s": "ko",
+   "r": "Turen i verkstaden: dubbelt så ofta upp till Mythic, bara lite för Radiant",
+   "t": 1798898218012
+  },
+  {
+   "s": "ko",
+   "r": "Nya odds: Epic, Legendary och Mythic oftare, Radiant och uppåt svårare",
+   "t": 1798898218012
+  },
   {
    "s": "nu",
    "r": "Nya gubbarna vänder sig i Grottan",
@@ -514,36 +575,6 @@
    "s": "klart",
    "r": "Phosphorus har fått en ny kropp",
    "t": 1798859552610
-  },
-  {
-   "s": "klart",
-   "r": "Neon har fått en ny kropp",
-   "t": 1798859550450
-  },
-  {
-   "s": "klart",
-   "r": "Pangaea har fått en ny kropp",
-   "t": 1798859548298
-  },
-  {
-   "s": "klart",
-   "r": "Ruby har fått en ny kropp",
-   "t": 1798859546146
-  },
-  {
-   "s": "klart",
-   "r": "Byta med vem som helst i Grottan",
-   "t": 1798857845918
-  },
-  {
-   "s": "klart",
-   "r": "Byta i Grottan",
-   "t": 1798857843920
-  },
-  {
-   "s": "nu",
-   "r": "Byta med alla i Grottan",
-   "t": 1798855677562
   }
  ]
 }
