@@ -1,6 +1,16 @@
 {
- "t": 1798895501080,
- "nu": [],
+ "t": 1798896390943,
+ "nu": [
+  {
+   "id": "vrid-gubbar",
+   "r": "Nya gubbarna vänder sig i Grottan",
+   "x": "Fluorit, Fosfor och de andra nygjorda går baklänges i stället för att vända sig. De ska vända sig dit de går.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798896390941,
+   "b0": 1798896390941
+  }
+ ],
  "klart": [
   {
    "id": "admin-graf",
@@ -336,6 +346,11 @@
  "kvar": [],
  "h": [
   {
+   "s": "nu",
+   "r": "Nya gubbarna vänder sig i Grottan",
+   "t": 1798896390941
+  },
+  {
    "s": "klart",
    "r": "Admin: graf över nya spelare",
    "t": 1798895500998
@@ -529,11 +544,6 @@
    "s": "nu",
    "r": "Byta med alla i Grottan",
    "t": 1798855677562
-  },
-  {
-   "s": "nu",
-   "r": "Bytesbordet i Grottan",
-   "t": 1798855675905
   }
  ]
 }
