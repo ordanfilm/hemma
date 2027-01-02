@@ -1,17 +1,16 @@
 {
- "t": 1798898218014,
- "nu": [
+ "t": 1798898791285,
+ "nu": [],
+ "klart": [
   {
    "id": "vrid-gubbar",
-   "r": "Nya gubbarna vänder sig i Grottan",
-   "x": "Fluorit, Fosfor och de andra nygjorda går baklänges i stället för att vända sig. De ska vända sig dit de går.",
-   "k": 0.1,
-   "a": null,
-   "t": 1798896390941,
-   "b0": 1798896390941
-  }
- ],
- "klart": [
+   "r": "Figurerna vänder sig dit de går",
+   "x": "I Grottan gick de nya figurerna baklänges när de gick bort från en. Nu vänder de sig dit de går, 61 stycken. De platta, som Galaxy och Snöflinga, går på sned så att de aldrig blir ett streck.",
+   "b": [
+    "b/vrid-gubbar-bc883047-872x951.jpg"
+   ],
+   "t": 1798898791153
+  },
   {
    "id": "admin-graf",
    "r": "Admin: graf över nya spelare",
@@ -332,15 +331,6 @@
     "b/o18-5-150063e8-900x923.jpg"
    ],
    "t": 1798839718056
-  },
-  {
-   "id": "o18-5a",
-   "r": "Lobby i mitten och ojämn mark",
-   "x": "Alla börjar i lobbyn mitt på kartan, runt en jättelik fossil. Marken i gångarna går i backar och avsatser, och Coron hoppar upp och ner för kanterna.",
-   "b": [
-    "b/o18-5a-ed690f86-900x965.jpg"
-   ],
-   "t": 1798839286534
   }
  ],
  "kvar": [
@@ -376,6 +366,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Figurerna vänder sig dit de går",
+   "t": 1798898791153
+  },
   {
    "s": "ko",
    "r": "Nya spelare får sin första Legendary och Mythic snabbare",
@@ -570,11 +565,6 @@
    "s": "klart",
    "r": "First Life har fått en ny kropp",
    "t": 1798859554570
-  },
-  {
-   "s": "klart",
-   "r": "Phosphorus har fått en ny kropp",
-   "t": 1798859552610
   }
  ]
 }
