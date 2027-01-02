@@ -1,5 +1,5 @@
 {
- "t": 1798891001175,
+ "t": 1798892582943,
  "nu": [],
  "klart": [
   {
@@ -343,9 +343,29 @@
   {
    "id": "niva-andra",
    "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
+  },
+  {
+   "id": "admin-konton",
+   "r": "Admin: se alla som har ett konto",
+   "t": 1798892582942
+  },
+  {
+   "id": "admin-profil",
+   "r": "Admin: öppna en spelare och se profilen",
+   "t": 1798892582942
   }
  ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Admin: öppna en spelare och se profilen",
+   "t": 1798892582942
+  },
+  {
+   "s": "ko",
+   "r": "Admin: se alla som har ett konto",
+   "t": 1798892582942
+  },
   {
    "s": "klart",
    "r": "Stenarna ligger kvar på golvet i duellen",
@@ -535,16 +555,6 @@
    "s": "klart",
    "r": "Autoclicker slutar fungera",
    "t": 1798853693314
-  },
-  {
-   "s": "nu",
-   "r": "Autoclicker slutar fungera",
-   "t": 1798852891068
-  },
-  {
-   "s": "klart",
-   "r": "Notis när en uppgift läggs in eller börjar göras",
-   "t": 1798852888527
   }
  ]
 }
