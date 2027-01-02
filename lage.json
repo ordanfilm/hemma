@@ -1,16 +1,6 @@
 {
- "t": 1798901760412,
- "nu": [
-  {
-   "id": "rare-snabb",
-   "r": "Rare öppnas lika snabbt",
-   "x": "Rare brister direkt, precis som Common och Uncommon. Epic och uppåt är som förut.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798900488926,
-   "b0": 1798900488926
-  }
- ],
+ "t": 1798901764179,
+ "nu": [],
  "klart": [
   {
    "id": "admin-graf",
@@ -334,17 +324,20 @@
    "t": 1798839718056
   },
   {
-   "id": "nova-armar",
-   "r": "Supernova går med armarna nere",
-   "x": "Armarna hänger och svänger mot benen när den går och står. Den lyfter dem bara när den jublar eller vinkar.",
-   "b": [
-    "b/nova-armar-96f81922-872x642.jpg"
-   ],
+   "id": "rare-snabb",
+   "r": "Rare öppnas lika snabbt",
+   "x": "Rare brister direkt, precis som Common och Uncommon, också i Öppna alla. Epic och uppåt har sin långsammare öppning kvar.",
+   "b": [],
    "t": 978447300000
   }
  ],
  "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Rare öppnas lika snabbt",
+   "t": 1798901764176
+  },
   {
    "s": "klart",
    "r": "Supernova går med armarna nere",
@@ -539,11 +532,6 @@
    "s": "ko",
    "r": "Admin: se alla som har ett konto",
    "t": 1798892582942
-  },
-  {
-   "s": "klart",
-   "r": "Stenarna ligger kvar på golvet i duellen",
-   "t": 1798891001174
   }
  ]
 }
