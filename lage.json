@@ -1,5 +1,5 @@
 {
- "t": 1798895336418,
+ "t": 1798895496936,
  "nu": [
   {
    "id": "admin-graf",
@@ -12,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "admin-van",
+   "r": "Admin: lägg till som vän",
+   "x": "Spelarens sida har samma knappar som en vanlig profil: Lägg till vän, och för vänner Skriv, Utmana och Byt.",
+   "b": [
+    "b/admin-van-47266ffb-872x873.jpg"
+   ],
+   "t": 1798895496853
+  },
   {
    "id": "admin-konton",
    "r": "Admin: alla som har ett konto",
@@ -334,23 +343,9 @@
     "b/o18-4-44232a0d-590x1279.jpg"
    ],
    "t": 1798831612923
-  },
-  {
-   "id": "o18-3",
-   "r": "Auran växer och släpps",
-   "x": "Den växer sig stor i pulser och lyfter stenar från golvet innan den släpps. När två möts blir det en hög vägg av plasma i bådas färger, och den svagare hinner kämpa emot innan den faller.",
-   "b": [
-    "b/o18-3-665a791d-590x1279.jpg"
-   ],
-   "t": 1798829298354
   }
  ],
  "kvar": [
-  {
-   "id": "admin-van",
-   "r": "Admin: lägg till en spelare som vän",
-   "t": 1798894580284
-  },
   {
    "id": "admin-ga",
    "r": "Admin: gå till där spelaren är",
@@ -358,6 +353,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: lägg till som vän",
+   "t": 1798895496853
+  },
   {
    "s": "nu",
    "r": "Admin: graf över nya spelare",
@@ -552,11 +552,6 @@
    "s": "klart",
    "r": "100 i renhet slår tre rarities högre",
    "t": 1798855672356
-  },
-  {
-   "s": "klart",
-   "r": "Ingen skadas av auror i trädgården",
-   "t": 1798855670357
   }
  ]
 }
