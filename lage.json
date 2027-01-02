@@ -1,5 +1,5 @@
 {
- "t": 1798894273737,
+ "t": 1798894276812,
  "nu": [
   {
    "id": "admin-konton",
@@ -9,15 +9,6 @@
    "a": null,
    "t": 1798893831948,
    "b0": 1798892586224
-  },
-  {
-   "id": "niva-andra",
-   "r": "Andra ser nivå VI till X",
-   "x": "Klart och provat. Kommer i nästa version av spelet.",
-   "k": 0.9,
-   "a": null,
-   "t": 1798893835632,
-   "b0": 1798892611406
   },
   {
    "id": "admin-profil",
@@ -30,6 +21,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "niva-andra",
+   "r": "Andra ser nivå VI till X",
+   "x": "Bältena och ljuset på nivå VI till X syns nu för alla andra också, inte bara för den som äger Coron.",
+   "b": [],
+   "t": 1798894276811
+  },
   {
    "id": "autoclicker-dator",
    "r": "Autoclickern på datorn stoppas",
@@ -356,19 +354,15 @@
     "b/o18-1-11240547-900x642.jpg"
    ],
    "t": 1798825490285
-  },
-  {
-   "id": "svartgolv",
-   "r": "Golvet i Grottan blinkar inte svart",
-   "x": "När någon släpper sin aura medan en annan redan brinner lyser golvet hela tiden. De raka strecken vid skärmens kant när man går mot någon som brinner är också borta.",
-   "b": [
-    "b/svartgolv-ffc06d99-900x1211.jpg"
-   ],
-   "t": 1798710398493
   }
  ],
  "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Andra ser nivå VI till X",
+   "t": 1798894276811
+  },
   {
    "s": "klart",
    "r": "Autoclickern på datorn stoppas",
@@ -563,11 +557,6 @@
    "s": "nu",
    "r": "Byt upp alla på en gång",
    "t": 1798854493344
-  },
-  {
-   "s": "nu",
-   "r": "Byt upp flera gånger i rad",
-   "t": 1798854491728
   }
  ]
 }
