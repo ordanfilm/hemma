@@ -1,15 +1,6 @@
 {
- "t": 1798855084529,
+ "t": 1798855668217,
  "nu": [
-  {
-   "id": "o18-6",
-   "r": "Gömda trädgården",
-   "x": "Trädgården är byggd och provas i spelet. Den kommer ut härnäst.",
-   "k": 0.9,
-   "a": "9 av 10",
-   "t": 1798855084528,
-   "b0": 1798843680090
-  },
   {
    "id": "ren100-slar",
    "r": "100 i renhet slår tre rarities högre",
@@ -21,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "o18-6",
+   "r": "Den gömda trädgården",
+   "x": "Ett ljust, grönt ställe djupt inne i grottan, med fall från flera håll och mineraler som lyser. Mycket svårt att hitta.",
+   "b": [
+    "b/o18-6-ed2e2708-900x641.jpg"
+   ],
+   "t": 1798855668009
+  },
   {
    "id": "bytupp-alla",
    "r": "Byt upp alla på en gång",
@@ -341,13 +341,6 @@
     "b/kontosida-45b4a9c6-620x1317.jpg"
    ],
    "t": 1798578104195
-  },
-  {
-   "id": "hacklag2",
-   "r": "Mjukare när man öppnar många i rad",
-   "x": "Nästa Coro görs nu i ordning en hel sten i förväg, lite i taget. Förut gjordes allt på en gång precis när stenen sprack. Entrén är också lättare för telefonen. Allt ser likadant ut.",
-   "b": [],
-   "t": 1798576962357
   }
  ],
  "kvar": [
@@ -417,6 +410,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Den gömda trädgården",
+   "t": 1798855668009
+  },
   {
    "s": "nu",
    "r": "100 i renhet slår tre rarities högre",
