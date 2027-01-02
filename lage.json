@@ -1,5 +1,5 @@
 {
- "t": 1798854490110,
+ "t": 1798854491729,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,15 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "bytupp-rad",
+   "r": "Byt upp flera gånger i rad",
+   "x": "Efter ett byte ligger nästa nio redan framme",
+   "k": 0.9,
+   "a": null,
+   "t": 1798854491728,
+   "b0": 1798854491728
   }
  ],
  "klart": [
@@ -335,10 +344,6 @@
  ],
  "kvar": [
   {
-   "id": "bytupp-rad",
-   "r": "Byt upp flera gånger i rad utan att gå ut och in"
-  },
-  {
    "id": "bytupp-alla",
    "r": "Byt upp alla på en gång"
   },
@@ -412,6 +417,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Byt upp flera gånger i rad",
+   "t": 1798854491728
+  },
   {
    "s": "klart",
    "r": "Ingen extra chans längre",
