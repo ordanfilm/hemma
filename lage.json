@@ -1,5 +1,5 @@
 {
- "t": 1798867191181,
+ "t": 1798867193027,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -27,6 +27,15 @@
    "a": null,
    "t": 1798861566331,
    "b0": 1798861566331
+  },
+  {
+   "id": "kropp-radon",
+   "r": "Ny kropp: Radon",
+   "x": "Gul frusen gas som stiger ur en spricka. Två band av sten vindlar upp runt den och blir armar.",
+   "k": 0.4,
+   "a": null,
+   "t": 1798867193026,
+   "b0": 1798867193026
   }
  ],
  "klart": [
@@ -367,10 +376,6 @@
  ],
  "kvar": [
   {
-   "id": "kropp-radon",
-   "r": "Ny kropp: Radon"
-  },
-  {
    "id": "kropp-seasparkle",
    "r": "Ny kropp: Sea Sparkle"
   },
@@ -388,6 +393,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Ny kropp: Radon",
+   "t": 1798867193026
+  },
   {
    "s": "nu",
    "r": "100 i renhet: marken lyfter där den går",
