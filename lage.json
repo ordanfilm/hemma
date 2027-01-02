@@ -1,6 +1,16 @@
 {
- "t": 1798894580286,
- "nu": [],
+ "t": 1798894583242,
+ "nu": [
+  {
+   "id": "admin-graf",
+   "r": "Admin: graf över nya spelare",
+   "x": "En linje som en aktie på sidan Spelare. Där syns hur många nya som kommer varje dag och hur många det är totalt.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798894583241,
+   "b0": 1798894583241
+  }
+ ],
  "klart": [
   {
    "id": "admin-konton",
@@ -349,6 +359,11 @@
  ],
  "h": [
   {
+   "s": "nu",
+   "r": "Admin: graf över nya spelare",
+   "t": 1798894583241
+  },
+  {
    "s": "ko",
    "r": "Admin: gå till där spelaren är",
    "t": 1798894580284
@@ -542,11 +557,6 @@
    "s": "klart",
    "r": "Ingen skadas av auror i trädgården",
    "t": 1798855670357
-  },
-  {
-   "s": "klart",
-   "r": "Den gömda trädgården",
-   "t": 1798855668009
   }
  ]
 }
