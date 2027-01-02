@@ -1,5 +1,5 @@
 {
- "t": 1798892611408,
+ "t": 1798893267156,
  "nu": [
   {
    "id": "admin-konton",
@@ -18,6 +18,15 @@
    "a": null,
    "t": 1798892611406,
    "b0": 1798892611406
+  },
+  {
+   "id": "autoclicker-dator",
+   "r": "Autoclickern på datorn ska stoppas",
+   "x": "OP Auto Clicker på en dator går fortfarande att fuska med. Den ska inte ge något i spelet.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798893267153,
+   "b0": 1798893267153
   }
  ],
  "klart": [
@@ -368,6 +377,11 @@
  "h": [
   {
    "s": "nu",
+   "r": "Autoclickern på datorn ska stoppas",
+   "t": 1798893267153
+  },
+  {
+   "s": "nu",
    "r": "Andra ser nivå VI till X",
    "t": 1798892611406
   },
@@ -560,11 +574,6 @@
    "s": "klart",
    "r": "De som hör hemma på ett djup",
    "t": 1798854486819
-  },
-  {
-   "s": "klart",
-   "r": "Chanserna är lika på alla djup",
-   "t": 1798854485133
   }
  ]
 }
