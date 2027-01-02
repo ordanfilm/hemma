@@ -1,5 +1,5 @@
 {
- "t": 1798850716509,
+ "t": 1798851623026,
  "nu": [
   {
    "id": "o18-6",
@@ -8,14 +8,6 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "fusk",
-   "r": "Stopp för fusk",
-   "x": "Klockan och autoclickern slutar ge något",
-   "k": 0.1,
-   "a": "före resten",
-   "t": 1798850102612
   }
  ],
  "klart": [
