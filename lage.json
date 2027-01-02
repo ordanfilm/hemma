@@ -1,5 +1,5 @@
 {
- "t": 1798861564592,
+ "t": 1798861566332,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -18,6 +18,15 @@
    "a": null,
    "t": 1798861562543,
    "b0": 1798861562543
+  },
+  {
+   "id": "ren100-mark",
+   "r": "100 i renhet: marken lyfter där den går",
+   "x": "Stenar och damm svävar runt den, glöder i dess färg och faller ner när den har gått förbi. Byggd, provas nu.",
+   "k": 0.8,
+   "a": null,
+   "t": 1798861566331,
+   "b0": 1798861566331
   }
  ],
  "klart": [
@@ -358,10 +367,6 @@
  ],
  "kvar": [
   {
-   "id": "ren100-mark",
-   "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
    "id": "kropp-radon",
    "r": "Ny kropp: Radon"
   },
@@ -383,6 +388,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "100 i renhet: marken lyfter där den går",
+   "t": 1798861566331
+  },
   {
    "s": "nu",
    "r": "Ny kropp: Thorium",
