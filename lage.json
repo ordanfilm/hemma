@@ -1,5 +1,5 @@
 {
- "t": 1798855081080,
+ "t": 1798855082901,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,15 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "ren100-slar",
+   "r": "100 i renhet slår tre rarities högre",
+   "x": "När två auror möts slår den som har 100 i renhet alla upp till tre rarities högre. Har båda 100 vinner den högre.",
+   "k": 0.9,
+   "a": null,
+   "t": 1798855082900,
+   "b0": 1798855082900
   }
  ],
  "klart": [
@@ -350,10 +359,6 @@
    "r": "100 i renhet: marken lyfter där den går"
   },
   {
-   "id": "ren100-slar",
-   "r": "100 i renhet: slår alla upp till tre rarities högre"
-  },
-  {
    "id": "tradgard-void",
    "r": "Trädgården: bara en Void över 95 i renhet kan skada någon där"
   },
@@ -411,6 +416,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "100 i renhet slår tre rarities högre",
+   "t": 1798855082900
+  },
   {
    "s": "klart",
    "r": "Byt upp alla på en gång",
