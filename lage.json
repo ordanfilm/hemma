@@ -1,5 +1,5 @@
 {
- "t": 1798859552701,
+ "t": 1798859554670,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -12,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kropp-firstlife",
+   "r": "First Life har fått en ny kropp",
+   "x": "Ett genomskinligt träd av celler där allt liv börjar. Ögat sitter i den största cellen.",
+   "b": [
+    "b/kropp-firstlife-04689d40-872x702.jpg"
+   ],
+   "t": 1798859554570
+  },
   {
    "id": "kropp-phosphorus",
    "r": "Phosphorus har fått en ny kropp",
@@ -336,23 +345,12 @@
    "x": "I Vänner har varje vän en pratbubbla. Man ser vem som är inne, i Grottan eller offline, och bara ni två kan läsa. Stäng spelet och öppna det igen.",
    "b": [],
    "t": 1798611730001
-  },
-  {
-   "id": "bytetater",
-   "r": "Bytet mellan stenarna som förut",
-   "x": "Det mjukare bytet är borttaget. Det är precis som det var innan igen.",
-   "b": [],
-   "t": 1798586283954
   }
  ],
  "kvar": [
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
-   "id": "kropp-firstlife",
-   "r": "Ny kropp: First Life"
   },
   {
    "id": "kropp-thorium",
@@ -380,6 +378,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "First Life har fått en ny kropp",
+   "t": 1798859554570
+  },
   {
    "s": "klart",
    "r": "Phosphorus har fått en ny kropp",
