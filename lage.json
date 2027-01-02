@@ -1,17 +1,16 @@
 {
- "t": 1798918971124,
- "nu": [
+ "t": 1798919561362,
+ "nu": [],
+ "klart": [
   {
    "id": "hem-djup",
    "r": "Golv och väggar från varje djup",
-   "x": "Välj berg i din egen grotta: ett för varje djup du har nått, och det nya sprider sig från dig över hela rummet.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798918971123,
-   "b0": 1798918971123
-  }
- ],
- "klart": [
+   "x": "Under Inreda finns nu fliken Berg med ett golv för varje djup du har nått. Det nya sprider sig från dig över hela rummet.",
+   "b": [
+    "b/hem-djup-a9456f33-872x1242.jpg"
+   ],
+   "t": 1798919561208
+  },
   {
    "id": "hem-inreda",
    "r": "Inred din egen grotta",
@@ -338,13 +337,6 @@
    "x": "Den Coro man saknar är precis lika svår som alla andra i sin rarity.",
    "b": [],
    "t": 1798854488386
-  },
-  {
-   "id": "odds-hemma",
-   "r": "De som hör hemma på ett djup",
-   "x": "De blir bara lite lättare just där: från 0 procent högst upp till 7 procent i Kärnan.",
-   "b": [],
-   "t": 1798854486819
   }
  ],
  "kvar": [
@@ -385,6 +377,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Golv och väggar från varje djup",
+   "t": 1798919561208
+  },
   {
    "s": "nu",
    "r": "Golv och väggar från varje djup",
@@ -579,11 +576,6 @@
    "s": "nu",
    "r": "Supernova går med armarna nere",
    "t": 1798900486109
-  },
-  {
-   "s": "klart",
-   "r": "Egna odds för varje Coro",
-   "t": 1798900482971
   }
  ]
 }
