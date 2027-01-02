@@ -1,5 +1,5 @@
 {
- "t": 1798853693730,
+ "t": 1798853695812,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,15 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "odds-djup",
+   "r": "Chanserna blir lika på alla djup",
+   "x": "Djupet ska inte göra det lättare att få de ovanligaste",
+   "k": 0.2,
+   "a": null,
+   "t": 1798853695811,
+   "b0": 1798853695811
   }
  ],
  "klart": [
@@ -348,10 +357,6 @@
  ],
  "kvar": [
   {
-   "id": "odds-djup",
-   "r": "Chanserna blir lika på alla djup"
-  },
-  {
    "id": "odds-hemma",
    "r": "De som hör hemma på ett djup blir bara lite lättare där"
   },
@@ -437,6 +442,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Chanserna blir lika på alla djup",
+   "t": 1798853695811
+  },
   {
    "s": "klart",
    "r": "Autoclicker slutar fungera",
