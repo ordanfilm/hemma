@@ -1,17 +1,16 @@
 {
- "t": 1798881662336,
- "nu": [
+ "t": 1798889551515,
+ "nu": [],
+ "klart": [
   {
    "id": "kropp-fluorite",
-   "r": "Ny kropp: Fluorite",
-   "x": "Den sista av de tio. Den fotas just nu.",
-   "k": 0.5,
-   "a": null,
-   "t": 1798881662335,
-   "b0": 1798881662335
-  }
- ],
- "klart": [
+   "r": "Fluorite har fått en ny kropp",
+   "x": "En stor kub som går på armar av allt mindre kuber. Nu har alla tio på listan fått nya kroppar.",
+   "b": [
+    "b/kropp-fluorite-d46d505b-872x613.jpg"
+   ],
+   "t": 1798889551330
+  },
   {
    "id": "kropp-wisp",
    "r": "Will o' Wisp har fått en ny kropp",
@@ -340,13 +339,6 @@
     "b/kvallsrusch-8f630613-900x1955.jpg"
    ],
    "t": 1798658677114
-  },
-  {
-   "id": "grottin",
-   "r": "Grottan öppnas för alla igen",
-   "x": "Den som hade valt att vara en av fem sällsynta Coros kom inte in i Grottan. Nu kommer man in vem man än är.",
-   "b": [],
-   "t": 1798652906517
   }
  ],
  "kvar": [
@@ -356,6 +348,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Fluorite har fått en ny kropp",
+   "t": 1798889551330
+  },
   {
    "s": "nu",
    "r": "Ny kropp: Fluorite",
@@ -550,11 +547,6 @@
    "s": "klart",
    "r": "Nya uppgifter syns direkt",
    "t": 1798852886786
-  },
-  {
-   "s": "klart",
-   "r": "Varje uppgift har en egen rad",
-   "t": 1798852884849
   }
  ]
 }
