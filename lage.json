@@ -1,6 +1,16 @@
 {
- "t": 1798923163711,
- "nu": [],
+ "t": 1798923748425,
+ "nu": [
+  {
+   "id": "hem-besok",
+   "r": "Hälsa på varandra",
+   "x": "Byggt och provat mellan två telefoner: hälsa på, prata, bjuda in och slänga ut. Läggs ut när de nya reglerna är inlagda.",
+   "k": 0.9,
+   "a": null,
+   "t": 1798923748418,
+   "b0": 1798923748418
+  }
+ ],
  "klart": [
   {
    "id": "hem-gor",
@@ -345,11 +355,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-besok",
-   "r": "Egen grotta: bjud in vänner",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-avtryck",
    "r": "Egen grotta: gäster lämnar avtryck",
    "t": 1798912274344
@@ -361,6 +366,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Hälsa på varandra",
+   "t": 1798923748418
+  },
   {
    "s": "klart",
    "r": "Stenar som klingar och en gejser",
@@ -555,11 +565,6 @@
    "s": "klart",
    "r": "Admin: tydlig rad i profilen",
    "t": 1798906976273
-  },
-  {
-   "s": "klart",
-   "r": "Admin: en sida med allt",
-   "t": 1798906973416
   }
  ]
 }
