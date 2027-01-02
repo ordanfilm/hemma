@@ -1,5 +1,5 @@
 {
- "t": 1798922023561,
+ "t": 1798922026510,
  "nu": [
   {
    "id": "hem-oppning",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798922023558,
    "b0": 1798922023558
+  },
+  {
+   "id": "hem-gor",
+   "r": "Saker som gör något",
+   "x": "Agatskivor i golvet som lyser och klingar när man kliver på dem, och en gejser som skjuter upp en i luften.",
+   "k": 0.5,
+   "a": null,
+   "t": 1798922026509,
+   "b0": 1798922026509
   }
  ],
  "klart": [
@@ -355,11 +364,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-gor",
-   "r": "Egen grotta: saker som gör något",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-besok",
    "r": "Egen grotta: bjud in vänner",
    "t": 1798912274344
@@ -376,6 +380,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Saker som gör något",
+   "t": 1798922026509
+  },
   {
    "s": "nu",
    "r": "Egen öppning i Lobbyns vägg",
@@ -569,11 +578,6 @@
   {
    "s": "ko",
    "r": "Admin: översikt först",
-   "t": 1798905509431
-  },
-  {
-   "s": "ko",
-   "r": "Admin: tydlig rad i profilen",
    "t": 1798905509431
   }
  ]
