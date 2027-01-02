@@ -1,5 +1,5 @@
 {
- "t": 1798898867535,
+ "t": 1798899089264,
  "nu": [
   {
    "id": "odds-trappa",
@@ -368,9 +368,19 @@
    "id": "forsta-fynden",
    "r": "Nya spelare får sin första Legendary och Mythic snabbare",
    "t": 1798898218012
+  },
+  {
+   "id": "trappan",
+   "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
+   "t": 1798899089262
   }
  ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
+   "t": 1798899089262
+  },
   {
    "s": "klart",
    "r": "Figurerna vänder sig dit de går",
@@ -565,11 +575,6 @@
    "s": "nu",
    "r": "Ny kropp: Radon",
    "t": 1798867193026
-  },
-  {
-   "s": "nu",
-   "r": "100 i renhet: marken lyfter där den går",
-   "t": 1798861566331
   }
  ]
 }
