@@ -1,6 +1,16 @@
 {
- "t": 1798875495573,
- "nu": [],
+ "t": 1798875498745,
+ "nu": [
+  {
+   "id": "kropp-seasparkle",
+   "r": "Ny kropp: Sea Sparkle",
+   "x": "En våg av mörkt vatten som glittrar blått. Den fotas just nu.",
+   "k": 0.5,
+   "a": null,
+   "t": 1798875498744,
+   "b0": 1798875498744
+  }
+ ],
  "klart": [
   {
    "id": "kropp-radon",
@@ -341,10 +351,6 @@
  ],
  "kvar": [
   {
-   "id": "kropp-seasparkle",
-   "r": "Ny kropp: Sea Sparkle"
-  },
-  {
    "id": "kropp-wisp",
    "r": "Ny kropp: Will o' Wisp"
   },
@@ -358,6 +364,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Ny kropp: Sea Sparkle",
+   "t": 1798875498744
+  },
   {
    "s": "klart",
    "r": "Radon har fått en ny kropp",
