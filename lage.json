@@ -1,5 +1,5 @@
 {
- "t": 1798851623026,
+ "t": 1798851624978,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,14 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "fusk-tid",
+   "r": "Det går inte att spola fram tiden",
+   "x": "Spelet tar tiden från nätet i stället för från telefonen. Byggt och provat, går ut nu",
+   "k": 0.9,
+   "a": null,
+   "t": 1798851624977
   }
  ],
  "klart": [
