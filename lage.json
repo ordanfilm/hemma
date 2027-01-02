@@ -1,5 +1,5 @@
 {
- "t": 1798917689024,
+ "t": 1798917862681,
  "nu": [
   {
    "id": "hem-inreda",
@@ -385,9 +385,19 @@
    "id": "hem-sallsynt",
    "r": "Egen grotta: sällsynta saker att hitta och byta",
    "t": 1798912274344
+  },
+  {
+   "id": "odds-lattare",
+   "r": "Lättare att få Mythic och allt över",
+   "t": 1798917862680
   }
  ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Lättare att få Mythic och allt över",
+   "t": 1798917862680
+  },
   {
    "s": "klart",
    "r": "Kristaller till alla som har konto",
@@ -582,11 +592,6 @@
    "s": "klart",
    "r": "En Mythic inom 2 000 stenar",
    "t": 1798900475235
-  },
-  {
-   "s": "klart",
-   "r": "Turen hjälper mest upp till Mythic",
-   "t": 1798900473089
   }
  ]
 }
