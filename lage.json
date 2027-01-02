@@ -1,13 +1,13 @@
 {
- "t": 1798895063881,
+ "t": 1798895336418,
  "nu": [
   {
    "id": "admin-graf",
    "r": "Admin: graf över nya spelare",
-   "x": "Färdig och provad på svenska, engelska och turkiska. Den nya versionen byggs och testas en sista gång.",
-   "k": 0.8,
+   "x": "Skickad. Den nya versionen når alla om ett par minuter.",
+   "k": 0.95,
    "a": null,
-   "t": 1798895063880,
+   "t": 1798895336416,
    "b0": 1798894583241
   }
  ],
