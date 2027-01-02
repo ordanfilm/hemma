@@ -1,17 +1,16 @@
 {
- "t": 1798923160427,
- "nu": [
+ "t": 1798923163711,
+ "nu": [],
+ "klart": [
   {
    "id": "hem-gor",
-   "r": "Saker som gör något",
-   "x": "Agatskivor i golvet som lyser och klingar när man kliver på dem, och en gejser som skjuter upp en i luften.",
-   "k": 0.5,
-   "a": null,
-   "t": 1798922026509,
-   "b0": 1798922026509
-  }
- ],
- "klart": [
+   "r": "Stenar som klingar och en gejser",
+   "x": "Skivor av agat lyser och klingar när man kliver på dem, varje färg har sin egen ton. Gejsern skjuter upp en i luften. Båda ligger under Inreda.",
+   "b": [
+    "b/hem-gor-d589eed9-872x1242.jpg"
+   ],
+   "t": 1798923163523
+  },
   {
    "id": "hem-oppning",
    "r": "En öppning i Lobbyns vägg",
@@ -342,15 +341,6 @@
    "x": "Bara en Void med mer än 95 i renhet kan slå omkull någon där.",
    "b": [],
    "t": 1798855670357
-  },
-  {
-   "id": "o18-6",
-   "r": "Den gömda trädgården",
-   "x": "Ett ljust, grönt ställe djupt inne i grottan, med fall från flera håll och mineraler som lyser. Mycket svårt att hitta.",
-   "b": [
-    "b/o18-6-ed2e2708-900x641.jpg"
-   ],
-   "t": 1798855668009
   }
  ],
  "kvar": [
@@ -371,6 +361,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Stenar som klingar och en gejser",
+   "t": 1798923163523
+  },
   {
    "s": "klart",
    "r": "En öppning i Lobbyns vägg",
@@ -565,11 +560,6 @@
    "s": "klart",
    "r": "Admin: en sida med allt",
    "t": 1798906973416
-  },
-  {
-   "s": "nu",
-   "r": "Admin: en sida med allt",
-   "t": 1798905731972
   }
  ]
 }
