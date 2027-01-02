@@ -1,6 +1,16 @@
 {
- "t": 1798880407820,
- "nu": [],
+ "t": 1798880409700,
+ "nu": [
+  {
+   "id": "kropp-wisp",
+   "r": "Ny kropp: Will o' Wisp",
+   "x": "Den tredje sista av de tio. Den fotas just nu.",
+   "k": 0.5,
+   "a": null,
+   "t": 1798880409698,
+   "b0": 1798880409698
+  }
+ ],
  "klart": [
   {
    "id": "faller-ihop",
@@ -341,10 +351,6 @@
  ],
  "kvar": [
   {
-   "id": "kropp-wisp",
-   "r": "Ny kropp: Will o' Wisp"
-  },
-  {
    "id": "kropp-fluorite",
    "r": "Ny kropp: Fluorite"
   },
@@ -354,6 +360,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Ny kropp: Will o' Wisp",
+   "t": 1798880409698
+  },
   {
    "s": "klart",
    "r": "Den som förlorar ramlar ihop på riktigt",
