@@ -1,5 +1,5 @@
 {
- "t": 1798851624978,
+ "t": 1798851626940,
  "nu": [
   {
    "id": "o18-6",
@@ -354,24 +354,108 @@
  ],
  "kvar": [
   {
-   "id": "odds",
-   "r": "Djupet gör inte längre de sällsynta mycket lättare"
+   "id": "fusk-klick",
+   "r": "Autoclicker slutar fungera"
   },
   {
-   "id": "byt",
-   "r": "Byt upp: fortsätt direkt, eller alla på en gång"
+   "id": "admin-alla",
+   "r": "Bygget: varje uppgift på en egen rad"
   },
   {
-   "id": "hundra",
-   "r": "100 i renhet: en jätte av eld, marken släpper, och slår tre rarities högre"
+   "id": "admin-live",
+   "r": "Bygget: nya uppgifter syns direkt, utan omstart"
   },
   {
-   "id": "o18-9",
-   "r": "Ny kropp på tio Coros"
+   "id": "admin-notis",
+   "r": "Bygget: notis när en uppgift läggs in eller börjar göras"
   },
   {
-   "id": "o18-10",
-   "r": "Byta med vem som helst i Grottan"
+   "id": "odds-djup",
+   "r": "Chanserna blir lika på alla djup"
+  },
+  {
+   "id": "odds-hemma",
+   "r": "De som hör hemma på ett djup blir bara lite lättare där"
+  },
+  {
+   "id": "odds-saknad",
+   "r": "Ingen extra chans för de Coros man saknar"
+  },
+  {
+   "id": "bytupp-rad",
+   "r": "Byt upp flera gånger i rad utan att gå ut och in"
+  },
+  {
+   "id": "bytupp-alla",
+   "r": "Byt upp alla på en gång"
+  },
+  {
+   "id": "ren100-jatte",
+   "r": "100 i renhet: en jätte av eld reser sig bakom Coron"
+  },
+  {
+   "id": "ren100-mark",
+   "r": "100 i renhet: marken lyfter där den går"
+  },
+  {
+   "id": "ren100-slar",
+   "r": "100 i renhet: slår alla upp till tre rarities högre"
+  },
+  {
+   "id": "tradgard-void",
+   "r": "Trädgården: bara en Void över 95 i renhet kan skada någon där"
+  },
+  {
+   "id": "kropp-ruby",
+   "r": "Ny kropp: Ruby"
+  },
+  {
+   "id": "kropp-pangaea",
+   "r": "Ny kropp: Pangaea"
+  },
+  {
+   "id": "kropp-neon",
+   "r": "Ny kropp: Neon"
+  },
+  {
+   "id": "kropp-phosphorus",
+   "r": "Ny kropp: Phosphorus"
+  },
+  {
+   "id": "kropp-firstlife",
+   "r": "Ny kropp: First Life"
+  },
+  {
+   "id": "kropp-thorium",
+   "r": "Ny kropp: Thorium"
+  },
+  {
+   "id": "kropp-radon",
+   "r": "Ny kropp: Radon"
+  },
+  {
+   "id": "kropp-seasparkle",
+   "r": "Ny kropp: Sea Sparkle"
+  },
+  {
+   "id": "kropp-wisp",
+   "r": "Ny kropp: Will o' Wisp"
+  },
+  {
+   "id": "kropp-fluorite",
+   "r": "Ny kropp: Fluorite"
+  },
+  {
+   "id": "byta-alla",
+   "r": "Byta med vem som helst i Grottan, även om man inte är vänner"
+  },
+  {
+   "id": "byta-bord",
+   "r": "Nytt bytesbord där båda lägger fram och båda godkänner"
+  },
+  {
+   "id": "niva-andra",
+   "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
   }
  ]
 }
