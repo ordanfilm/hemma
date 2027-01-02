@@ -1,5 +1,5 @@
 {
- "t": 1798871760104,
+ "t": 1798871763975,
  "nu": [
   {
    "id": "kropp-thorium",
@@ -9,15 +9,6 @@
    "a": null,
    "t": 1798867191180,
    "b0": 1798861562543
-  },
-  {
-   "id": "ren100-mark",
-   "r": "100 i renhet: marken lyfter där den går",
-   "x": "Stenar och damm svävar runt den, glöder i dess färg och faller ner när den har gått förbi. Byggd, provas nu.",
-   "k": 0.8,
-   "a": null,
-   "t": 1798861566331,
-   "b0": 1798861566331
   },
   {
    "id": "kropp-radon",
@@ -30,6 +21,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "ren100-mark",
+   "r": "100 i renhet: marken släpper där den går",
+   "x": "Stenar och damm lyfter från marken, svävar runt Coron, glöder i dess färg och faller ner när den har gått förbi.",
+   "b": [
+    "b/ren100-mark-3a0ed01e-800x578.jpg"
+   ],
+   "t": 1798871763854
+  },
   {
    "id": "ren100-jatte",
    "r": "Jätten av eld vid 100 i renhet",
@@ -356,15 +356,6 @@
     "b/volym-b0874cc9-880x1912.jpg"
    ],
    "t": 1798640193956
-  },
-  {
-   "id": "pilar",
-   "r": "Bläddra med pilar i samlingen",
-   "x": "Öppna en Coro i samlingen och tryck på pilen till höger eller vänster, så kommer nästa direkt. De ligger i samma ordning som i skåpet.",
-   "b": [
-    "b/pilar-75c83c7d-900x969.jpg"
-   ],
-   "t": 1798639774821
   }
  ],
  "kvar": [
@@ -386,6 +377,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "100 i renhet: marken släpper där den går",
+   "t": 1798871763854
+  },
   {
    "s": "klart",
    "r": "Jätten av eld vid 100 i renhet",
