@@ -1,17 +1,16 @@
 {
- "t": 1798908865361,
- "nu": [
+ "t": 1798909572957,
+ "nu": [],
+ "klart": [
   {
    "id": "admin-status",
    "r": "Admin: Bygget heter Status och kommer först",
-   "x": "Status blir det första man ser på sidan Admin.",
-   "k": 0.3,
-   "a": null,
-   "t": 1798908865360,
-   "b0": 1798908865360
-  }
- ],
- "klart": [
+   "x": "Det första man ser på Admin är vad som görs just nu, vad som står i kö och vad som är klart.",
+   "b": [
+    "b/admin-status-03a82c23-872x1087.jpg"
+   ],
+   "t": 1798909572790
+  },
   {
    "id": "admin-oversikt",
    "r": "Admin: översikt först",
@@ -330,15 +329,6 @@
    "x": "Spelet tar tiden från nätet. Att ställa om telefonens klocka ger ingen lön, ingen ny sten och inga andra priser. Utan nät väntar lönen tills telefonen har kontakt igen.",
    "b": [],
    "t": 1798851946316
-  },
-  {
-   "id": "o18-8",
-   "r": "Nivåer upp till X",
-   "x": "Nivå II till IX ger fler ljus runt Coron och en större aura. På X blir ljusen en ring av sten och ljus. Från V räcker en till på V för varje steg.",
-   "b": [
-    "b/o18-8-273f5852-900x639.jpg"
-   ],
-   "t": 1798850099254
   }
  ],
  "kvar": [
@@ -349,6 +339,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: Bygget heter Status och kommer först",
+   "t": 1798909572790
+  },
   {
    "s": "nu",
    "r": "Admin: Bygget heter Status och kommer först",
@@ -542,11 +537,6 @@
   {
    "s": "ko",
    "r": "Admin: gå till där spelaren är",
-   "t": 1798894580284
-  },
-  {
-   "s": "ko",
-   "r": "Admin: lägg till en spelare som vän",
    "t": 1798894580284
   }
  ]
