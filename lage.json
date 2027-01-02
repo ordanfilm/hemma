@@ -1,5 +1,5 @@
 {
- "t": 1798855668217,
+ "t": 1798855670358,
  "nu": [
   {
    "id": "ren100-slar",
@@ -12,6 +12,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "tradgard-void",
+   "r": "Ingen skadas av auror i trädgården",
+   "x": "Bara en Void med mer än 95 i renhet kan slå omkull någon där.",
+   "b": [],
+   "t": 1798855670357
+  },
   {
    "id": "o18-6",
    "r": "Den gömda trädgården",
@@ -332,15 +339,6 @@
     "b/appikonen-f0cf2d90-900x900.jpg"
    ],
    "t": 1798578724270
-  },
-  {
-   "id": "kontosida",
-   "r": "Dagens Amethyst när man skapar konto",
-   "x": "Den gamla Coron är borta. Nu står dagens Amethyst där, med ljus som andas i kristallerna och ett öga som blinkar.",
-   "b": [
-    "b/kontosida-45b4a9c6-620x1317.jpg"
-   ],
-   "t": 1798578104195
   }
  ],
  "kvar": [
@@ -351,10 +349,6 @@
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
-   "id": "tradgard-void",
-   "r": "Trädgården: bara en Void över 95 i renhet kan skada någon där"
   },
   {
    "id": "kropp-ruby",
@@ -410,6 +404,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Ingen skadas av auror i trädgården",
+   "t": 1798855670357
+  },
   {
    "s": "klart",
    "r": "Den gömda trädgården",
