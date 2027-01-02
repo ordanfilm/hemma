@@ -1,6 +1,16 @@
 {
- "t": 1798892582943,
- "nu": [],
+ "t": 1798892586226,
+ "nu": [
+  {
+   "id": "admin-konton",
+   "r": "Admin: se alla som har ett konto",
+   "x": "En lista med alla spelare, när de var inne senast och hur många stenar de hackat.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798892586224,
+   "b0": 1798892586224
+  }
+ ],
  "klart": [
   {
    "id": "golv-duellen",
@@ -345,17 +355,17 @@
    "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
   },
   {
-   "id": "admin-konton",
-   "r": "Admin: se alla som har ett konto",
-   "t": 1798892582942
-  },
-  {
    "id": "admin-profil",
    "r": "Admin: öppna en spelare och se profilen",
    "t": 1798892582942
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Admin: se alla som har ett konto",
+   "t": 1798892586224
+  },
   {
    "s": "ko",
    "r": "Admin: öppna en spelare och se profilen",
@@ -550,11 +560,6 @@
    "s": "nu",
    "r": "Chanserna blir lika på alla djup",
    "t": 1798853695811
-  },
-  {
-   "s": "klart",
-   "r": "Autoclicker slutar fungera",
-   "t": 1798853693314
   }
  ]
 }
