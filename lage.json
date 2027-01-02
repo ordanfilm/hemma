@@ -1,5 +1,5 @@
 {
- "t": 1798855674056,
+ "t": 1798855675907,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798855674056,
    "b0": 1798855674056
+  },
+  {
+   "id": "byta-bord",
+   "r": "Bytesbordet i Grottan",
+   "x": "Båda lägger fram i samma fönster, upp till nio var, och båda måste godkänna. Provas mellan två telefoner.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798855675905,
+   "b0": 1798855675905
   }
  ],
  "klart": [
@@ -389,15 +398,16 @@
    "r": "Byta med vem som helst i Grottan, även om man inte är vänner"
   },
   {
-   "id": "byta-bord",
-   "r": "Nytt bytesbord där båda lägger fram och båda godkänner"
-  },
-  {
    "id": "niva-andra",
    "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Bytesbordet i Grottan",
+   "t": 1798855675905
+  },
   {
    "s": "nu",
    "r": "Jätten bakom den som har 100 i renhet",
