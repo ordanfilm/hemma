@@ -1,17 +1,14 @@
 {
- "t": 1798906496764,
- "nu": [
+ "t": 1798906973418,
+ "nu": [],
+ "klart": [
   {
    "id": "admin-sida",
    "r": "Admin: en sida med allt",
-   "x": "Översikt, Bygget, Spelare och alla Coros har varsin flik. Läggs ut nu.",
-   "k": 0.9,
-   "a": null,
-   "t": 1798906496762,
-   "b0": 1798905731972
-  }
- ],
- "klart": [
+   "x": "Översikt, Bygget, Spelare och alla Coros har varsin flik. Spelare och Coros går att söka i.",
+   "b": [],
+   "t": 1798906973416
+  },
   {
    "id": "admin-graf",
    "r": "Admin: graf över nya spelare",
@@ -332,13 +329,6 @@
     "b/o18-5-150063e8-900x923.jpg"
    ],
    "t": 1798839718056
-  },
-  {
-   "id": "rare-snabb",
-   "r": "Rare öppnas lika snabbt",
-   "x": "Rare brister direkt, precis som Common och Uncommon, också i Öppna alla. Epic och uppåt har sin långsammare öppning kvar.",
-   "b": [],
-   "t": 978447300000
   }
  ],
  "kvar": [
@@ -354,6 +344,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: en sida med allt",
+   "t": 1798906973416
+  },
   {
    "s": "nu",
    "r": "Admin: en sida med allt",
@@ -548,11 +543,6 @@
    "s": "nu",
    "r": "Admin: öppna en spelare och se profilen",
    "t": 1798893833903
-  },
-  {
-   "s": "nu",
-   "r": "Autoclickern på datorn ska stoppas",
-   "t": 1798893267153
   }
  ]
 }
