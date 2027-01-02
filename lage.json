@@ -1,13 +1,13 @@
 {
- "t": 1798871766133,
+ "t": 1798871767979,
  "nu": [
   {
    "id": "kropp-radon",
    "r": "Ny kropp: Radon",
    "x": "Gul frusen gas som stiger ur en spricka. Två band av sten vindlar upp runt den och blir armar.",
-   "k": 0.4,
+   "k": 0.6,
    "a": null,
-   "t": 1798867193026,
+   "t": 1798871767978,
    "b0": 1798867193026
   }
  ],
