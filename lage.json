@@ -1,6 +1,16 @@
 {
- "t": 1798922020200,
- "nu": [],
+ "t": 1798922023561,
+ "nu": [
+  {
+   "id": "hem-oppning",
+   "r": "Egen öppning i Lobbyns vägg",
+   "x": "En öppning som glöder i din Coros färg. Kliver du in är du hemma.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798922023558,
+   "b0": 1798922023558
+  }
+ ],
  "klart": [
   {
    "id": "hem-staty",
@@ -345,11 +355,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-oppning",
-   "r": "Egen grotta: din öppning i Lobbyn",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-gor",
    "r": "Egen grotta: saker som gör något",
    "t": 1798912274344
@@ -371,6 +376,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Egen öppning i Lobbyns vägg",
+   "t": 1798922023558
+  },
   {
    "s": "klart",
    "r": "Staty av ditt finaste fynd",
@@ -564,11 +574,6 @@
   {
    "s": "ko",
    "r": "Admin: tydlig rad i profilen",
-   "t": 1798905509431
-  },
-  {
-   "s": "ko",
-   "r": "Admin: en sida med allt",
    "t": 1798905509431
   }
  ]
