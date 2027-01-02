@@ -1,5 +1,5 @@
 {
- "t": 1798852886787,
+ "t": 1798852888528,
  "nu": [
   {
    "id": "o18-6",
@@ -11,6 +11,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "admin-notis",
+   "r": "Notis när en uppgift läggs in eller börjar göras",
+   "x": "Telefonen säger till när något läggs i kön, börjar göras och blir klart. Mellan 23 och 8 samlas allt till en notis på morgonen.",
+   "b": [],
+   "t": 1798852888527
+  },
   {
    "id": "admin-live",
    "r": "Nya uppgifter syns direkt",
@@ -335,23 +342,12 @@
    "x": "Epic och uppåt kommer nästan lika ofta som i början, bara lite mer sällan. En Epic kommer senast efter 75 stenar och en Legendary senast efter 500.",
    "b": [],
    "t": 1798566482654
-  },
-  {
-   "id": "flyt",
-   "r": "Grottan och auran flyter",
-   "x": "Auran och sprickorna i golvet kostar telefonen ungefär hälften mot förut. Bilden stannar inte längre när någon ny kommer in eller när jättestenen slår ner. Allt ser likadant ut, alla 144 är jämförda.",
-   "b": [],
-   "t": 1798565995526
   }
  ],
  "kvar": [
   {
    "id": "fusk-klick",
    "r": "Autoclicker slutar fungera"
-  },
-  {
-   "id": "admin-notis",
-   "r": "Bygget: notis när en uppgift läggs in eller börjar göras"
   },
   {
    "id": "odds-djup",
@@ -443,6 +439,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Notis när en uppgift läggs in eller börjar göras",
+   "t": 1798852888527
+  },
   {
    "s": "klart",
    "r": "Nya uppgifter syns direkt",
