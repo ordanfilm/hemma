@@ -1,17 +1,16 @@
 {
- "t": 1798895498901,
- "nu": [
+ "t": 1798895501080,
+ "nu": [],
+ "klart": [
   {
    "id": "admin-graf",
    "r": "Admin: graf över nya spelare",
-   "x": "Skickad. Den nya versionen når alla om ett par minuter.",
-   "k": 0.95,
-   "a": null,
-   "t": 1798895336416,
-   "b0": 1798894583241
-  }
- ],
- "klart": [
+   "x": "En linje som en aktie på sidan Spelare. Staplarna visar hur många nya som kom varje dag. Dra fingret över för att se en dag.",
+   "b": [
+    "b/admin-graf-6412dec4-872x996.jpg"
+   ],
+   "t": 1798895500998
+  },
   {
    "id": "admin-ga",
    "r": "Admin: gå till spelaren",
@@ -332,19 +331,15 @@
     "b/o18-5a-ed690f86-900x965.jpg"
    ],
    "t": 1798839286534
-  },
-  {
-   "id": "o18-3b",
-   "r": "Krocken känns på riktigt",
-   "x": "Auran slår ut en vind när den släpps. Två auror möts med en smäll, båda spjärnar emot och den som förlorar slungas iväg. Nya ljud till allt.",
-   "b": [
-    "b/o18-3b-79c3172e-786x989.jpg"
-   ],
-   "t": 1798833485878
   }
  ],
  "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: graf över nya spelare",
+   "t": 1798895500998
+  },
   {
    "s": "klart",
    "r": "Admin: gå till spelaren",
@@ -539,11 +534,6 @@
    "s": "nu",
    "r": "Bytesbordet i Grottan",
    "t": 1798855675905
-  },
-  {
-   "s": "nu",
-   "r": "Jätten bakom den som har 100 i renhet",
-   "t": 1798855674056
   }
  ]
 }
