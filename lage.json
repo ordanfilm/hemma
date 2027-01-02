@@ -1,5 +1,5 @@
 {
- "t": 1798859546250,
+ "t": 1798859548386,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -12,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kropp-pangaea",
+   "r": "Pangaea har fått en ny kropp",
+   "x": "En svävande världsdel med berg, skog och vattenfall. Armarna är öar som har brutit sig loss.",
+   "b": [
+    "b/kropp-pangaea-42f78dde-872x702.jpg"
+   ],
+   "t": 1798859548298
+  },
   {
    "id": "kropp-ruby",
    "r": "Ruby har fått en ny kropp",
@@ -330,23 +339,12 @@
    "x": "De som spelar ser den inte längre. Spelet byter till den nya av sig självt.",
    "b": [],
    "t": 1798585545638
-  },
-  {
-   "id": "vanegen",
-   "r": "Vännens egen Coro syns",
-   "x": "Den som en vän har valt att vara syns med bild och namn. Resten av samlingen är fortfarande hemlig.",
-   "b": [],
-   "t": 1798585541918
   }
  ],
  "kvar": [
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
-   "id": "kropp-pangaea",
-   "r": "Ny kropp: Pangaea"
   },
   {
    "id": "kropp-neon",
@@ -386,6 +384,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Pangaea har fått en ny kropp",
+   "t": 1798859548298
+  },
   {
    "s": "klart",
    "r": "Ruby har fått en ny kropp",
