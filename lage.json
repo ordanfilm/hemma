@@ -1,15 +1,6 @@
 {
- "t": 1798922026510,
+ "t": 1798923160427,
  "nu": [
-  {
-   "id": "hem-oppning",
-   "r": "Egen öppning i Lobbyns vägg",
-   "x": "En öppning som glöder i din Coros färg. Kliver du in är du hemma.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798922023558,
-   "b0": 1798922023558
-  },
   {
    "id": "hem-gor",
    "r": "Saker som gör något",
@@ -21,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "hem-oppning",
+   "r": "En öppning i Lobbyns vägg",
+   "x": "Den glöder i din Coros färg. Kliver du in är du hemma i din egen grotta, och går du ut kommer du tillbaka till Lobbyn. Bara Admin ser den.",
+   "b": [
+    "b/hem-oppning-d186806f-872x1242.jpg"
+   ],
+   "t": 1798923160268
+  },
   {
    "id": "hem-staty",
    "r": "Staty av ditt finaste fynd",
@@ -351,15 +351,6 @@
     "b/o18-6-ed2e2708-900x641.jpg"
    ],
    "t": 1798855668009
-  },
-  {
-   "id": "bytupp-alla",
-   "r": "Byt upp alla på en gång",
-   "x": "En egen knapp byter upp allt som räcker och visar allt man fick. Den finaste av varje sort blir kvar. Väckta, nivå II och uppåt, de som arbetar och de över 95 i renhet rörs aldrig.",
-   "b": [
-    "b/bytupp-alla-23238417-900x642.jpg"
-   ],
-   "t": 1798855080952
   }
  ],
  "kvar": [
@@ -380,6 +371,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "En öppning i Lobbyns vägg",
+   "t": 1798923160268
+  },
   {
    "s": "nu",
    "r": "Saker som gör något",
@@ -574,11 +570,6 @@
    "s": "nu",
    "r": "Admin: en sida med allt",
    "t": 1798905731972
-  },
-  {
-   "s": "ko",
-   "r": "Admin: översikt först",
-   "t": 1798905509431
   }
  ]
 }
