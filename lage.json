@@ -1,5 +1,5 @@
 {
- "t": 1798851948406,
+ "t": 1798852884852,
  "nu": [
   {
    "id": "o18-6",
@@ -20,6 +20,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "admin-alla",
+   "r": "Varje uppgift har en egen rad",
+   "x": "Allt som ska göras ligger nu på sidan Bygget, en rad för varje sak. Nya uppgifter läggs in var för sig.",
+   "b": [],
+   "t": 1798852884849
+  },
   {
    "id": "fusk-tid",
    "r": "Det går inte att spola fram tiden",
@@ -344,23 +351,12 @@
    "x": "Coron räknades ut fyra gånger i varje bild, nu en gång. Slagen är ungefär en tredjedel lättare och bilden när Coron står där är två till tre gånger lättare. Allt ser likadant ut, alla 144 är jämförda.",
    "b": [],
    "t": 1798563107630
-  },
-  {
-   "id": "resa",
-   "r": "Coron åker inte ner till Collection längre",
-   "x": "När man trycker Keep löses den upp där den står, och knappen Collection lyser till.",
-   "b": [],
-   "t": 1798559436751
   }
  ],
  "kvar": [
   {
    "id": "fusk-klick",
    "r": "Autoclicker slutar fungera"
-  },
-  {
-   "id": "admin-alla",
-   "r": "Bygget: varje uppgift på en egen rad"
   },
   {
    "id": "admin-notis",
@@ -456,6 +452,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Varje uppgift har en egen rad",
+   "t": 1798852884849
+  },
   {
    "s": "nu",
    "r": "Bygget: nya uppgifter syns direkt, utan omstart",
