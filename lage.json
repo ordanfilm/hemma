@@ -1,5 +1,5 @@
 {
- "t": 1798898796410,
+ "t": 1798898865549,
  "nu": [
   {
    "id": "odds-trappa",
@@ -12,15 +12,6 @@
   }
  ],
  "klart": [
-  {
-   "id": "vrid-gubbar",
-   "r": "Figurerna vänder sig dit de går",
-   "x": "I Grottan gick de nya figurerna baklänges när de gick bort från en. Nu vänder de sig dit de går, 61 stycken. De platta, som Galaxy och Snöflinga, går på sned så att de aldrig blir ett streck.",
-   "b": [
-    "b/vrid-gubbar-bc883047-872x951.jpg"
-   ],
-   "t": 1798898791153
-  },
   {
    "id": "admin-graf",
    "r": "Admin: graf över nya spelare",
