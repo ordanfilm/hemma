@@ -1,5 +1,5 @@
 {
- "t": 1798900477209,
+ "t": 1798900479170,
  "nu": [],
  "klart": [
   {
@@ -324,19 +324,16 @@
    "t": 1798839718056
   },
   {
-   "id": "hopp-radiant",
-   "r": "Chansen på Radiant växer",
-   "x": "Varje sten utan en Radiant eller bättre gör nästa lite lättare, som mest tre gånger. Den är aldrig säker, och börjar om när man får en.",
-   "b": [],
+   "id": "byt-upp-mythic",
+   "r": "15 olika Mythic blir en Radiant",
+   "x": "I Byt upp kostar en säker Radiant en av varje Mythic som finns. Alla andra steg är som förut, nio olika.",
+   "b": [
+    "b/byt-upp-mythic-df7f708c-872x1705.jpg"
+   ],
    "t": 978445920000
   }
  ],
  "kvar": [
-  {
-   "id": "byt-upp-mythic",
-   "r": "Byt upp: alla 15 Mythic blir en säker Radiant",
-   "t": 1798898218012
-  },
   {
    "id": "forsta-fynden",
    "r": "Nya spelare får sin första Legendary och Mythic snabbare",
@@ -359,6 +356,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "15 olika Mythic blir en Radiant",
+   "t": 1798900479014
+  },
   {
    "s": "klart",
    "r": "Chansen på Radiant växer",
@@ -553,11 +555,6 @@
    "s": "klart",
    "r": "Den som förlorar ramlar ihop på riktigt",
    "t": 1798880407690
-  },
-  {
-   "s": "klart",
-   "r": "Sea Sparkle har fått en ny kropp",
-   "t": 1798880404409
   }
  ]
 }
