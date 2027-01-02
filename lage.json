@@ -1,5 +1,5 @@
 {
- "t": 1798861566332,
+ "t": 1798867191181,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -13,10 +13,10 @@
   {
    "id": "kropp-thorium",
    "r": "Ny kropp: Thorium",
-   "x": "Kroppen hänger som en kil mellan två berg, och bergen är armarna.",
-   "k": 0.1,
+   "x": "Kroppen hänger som en kil mellan två berg, och bergen är armarna. Klar, släpps tillsammans med jätten.",
+   "k": 0.95,
    "a": null,
-   "t": 1798861562543,
+   "t": 1798867191180,
    "b0": 1798861562543
   },
   {
