@@ -1,7 +1,14 @@
 {
- "t": 1798889551515,
+ "t": 1798891001175,
  "nu": [],
  "klart": [
+  {
+   "id": "golv-duellen",
+   "r": "Stenarna ligger kvar på golvet i duellen",
+   "x": "Plattorna och vattnet under fyra av de nya kropparna följde med upp i hoppet. Nu stannar de på marken.",
+   "b": [],
+   "t": 1798891001174
+  },
   {
    "id": "kropp-fluorite",
    "r": "Fluorite har fått en ny kropp",
@@ -330,15 +337,6 @@
     "b/trailer-8d93665d-786x1397.jpg"
    ],
    "t": 1798673063586
-  },
-  {
-   "id": "kvallsrusch",
-   "r": "Kvällsrusch klockan åtta",
-   "x": "Varje kväll klockan 20 faller fem jättestenar i rad i samma sal, en varannan minut. En ruta säger till en minut innan, och under kartan i Grottan står nästa rusch. Första gången imorgon.",
-   "b": [
-    "b/kvallsrusch-8f630613-900x1955.jpg"
-   ],
-   "t": 1798658677114
   }
  ],
  "kvar": [
@@ -348,6 +346,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Stenarna ligger kvar på golvet i duellen",
+   "t": 1798891001174
+  },
   {
    "s": "klart",
    "r": "Fluorite har fått en ny kropp",
@@ -542,11 +545,6 @@
    "s": "klart",
    "r": "Notis när en uppgift läggs in eller börjar göras",
    "t": 1798852888527
-  },
-  {
-   "s": "klart",
-   "r": "Nya uppgifter syns direkt",
-   "t": 1798852886786
   }
  ]
 }
