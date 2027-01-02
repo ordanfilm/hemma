@@ -1,13 +1,13 @@
 {
- "t": 1798894583242,
+ "t": 1798895063881,
  "nu": [
   {
    "id": "admin-graf",
    "r": "Admin: graf över nya spelare",
-   "x": "En linje som en aktie på sidan Spelare. Där syns hur många nya som kommer varje dag och hur många det är totalt.",
-   "k": 0.1,
+   "x": "Färdig och provad på svenska, engelska och turkiska. Den nya versionen byggs och testas en sista gång.",
+   "k": 0.8,
    "a": null,
-   "t": 1798894583241,
+   "t": 1798895063880,
    "b0": 1798894583241
   }
  ],
