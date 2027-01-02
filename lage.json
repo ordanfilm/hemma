@@ -1,5 +1,5 @@
 {
- "t": 1798857843992,
+ "t": 1798857845919,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -9,18 +9,16 @@
    "a": null,
    "t": 1798855674056,
    "b0": 1798855674056
-  },
-  {
-   "id": "byta-alla",
-   "r": "Byta med alla i Grottan",
-   "x": "Man kan byta med vem som helst som står i Grottan, inte bara vänner.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798855677562,
-   "b0": 1798855677562
   }
  ],
  "klart": [
+  {
+   "id": "byta-alla",
+   "r": "Byta med vem som helst i Grottan",
+   "x": "Man behöver inte vara vänner längre. Båda ser direkt om bytet är ojämnt innan de godkänner.",
+   "b": [],
+   "t": 1798857845918
+  },
   {
    "id": "byta-bord",
    "r": "Byta i Grottan",
@@ -339,13 +337,6 @@
     "b/spoiler-d5dddf7b-900x540.jpg"
    ],
    "t": 1798582952386
-  },
-  {
-   "id": "aurakast",
-   "r": "Auran kastar i väg alla nära, varje gång",
-   "x": "Alla som är minst tre nivåer lägre flyger varje gång man släpper sin aura. Även den som står intill berget eller kliver in medan auran brinner.",
-   "b": [],
-   "t": 1798581939641
   }
  ],
  "kvar": [
@@ -399,6 +390,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Byta med vem som helst i Grottan",
+   "t": 1798857845918
+  },
   {
    "s": "klart",
    "r": "Byta i Grottan",
