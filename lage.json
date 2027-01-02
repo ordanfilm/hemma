@@ -1,5 +1,5 @@
 {
- "t": 1798917865244,
+ "t": 1798918951097,
  "nu": [
   {
    "id": "hem-inreda",
@@ -9,18 +9,18 @@
    "a": null,
    "t": 1798915150631,
    "b0": 1798915150631
-  },
-  {
-   "id": "odds-lattare",
-   "r": "Lättare att få Mythic och allt över",
-   "x": "Chansen höjs, mest från Mythic och uppåt, och man ska alltid få något riktigt bra inom ett visst antal stenar.",
-   "k": 0.2,
-   "a": null,
-   "t": 1798917865243,
-   "b0": 1798917865243
   }
  ],
  "klart": [
+  {
+   "id": "odds-lattare",
+   "r": "Lättare att få Mythic och allt över",
+   "x": "Mythic är dubbelt så vanlig, och Radiant och uppåt två och en halv gånger. En Radiant kommer alltid inom 3 000 stenar, och den första redan inom 1 500.",
+   "b": [
+    "b/odds-lattare-2177a664-872x1268.jpg"
+   ],
+   "t": 1798918951010
+  },
   {
    "id": "kristall-gava",
    "r": "Kristaller till alla som har konto",
@@ -343,15 +343,6 @@
    "x": "En Mythic är lika svår i Kärnan som högst upp i berget, och det gäller alla sorter.",
    "b": [],
    "t": 1798854485133
-  },
-  {
-   "id": "fusk-klick",
-   "r": "Autoclicker slutar fungera",
-   "x": "Trycker något som en maskin slår stenen upp ett öga, och den går inte att hacka på förrän någon har tryckt på det. Den som hackar för hand märker inget.",
-   "b": [
-    "b/fusk-klick-e682d5f5-660x1434.jpg"
-   ],
-   "t": 1798853693314
   }
  ],
  "kvar": [
@@ -397,6 +388,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Lättare att få Mythic och allt över",
+   "t": 1798918951010
+  },
   {
    "s": "nu",
    "r": "Lättare att få Mythic och allt över",
@@ -591,11 +587,6 @@
    "s": "klart",
    "r": "15 olika Mythic blir en Radiant",
    "t": 1798900479014
-  },
-  {
-   "s": "klart",
-   "r": "Chansen på Radiant växer",
-   "t": 1798900477206
   }
  ]
 }
