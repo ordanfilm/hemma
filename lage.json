@@ -1,5 +1,5 @@
 {
- "t": 1798851626940,
+ "t": 1798851946319,
  "nu": [
   {
    "id": "o18-6",
@@ -8,17 +8,16 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "fusk-tid",
-   "r": "Det går inte att spola fram tiden",
-   "x": "Spelet tar tiden från nätet i stället för från telefonen. Byggt och provat, går ut nu",
-   "k": 0.9,
-   "a": null,
-   "t": 1798851624977
   }
  ],
  "klart": [
+  {
+   "id": "fusk-tid",
+   "r": "Det går inte att spola fram tiden",
+   "x": "Spelet tar tiden från nätet. Att ställa om telefonens klocka ger ingen lön, ingen ny sten och inga andra priser. Utan nät väntar lönen tills telefonen har kontakt igen.",
+   "b": [],
+   "t": 1798851946316
+  },
   {
    "id": "o18-8",
    "r": "Nivåer upp till X",
@@ -343,13 +342,6 @@
    "x": "När man trycker Keep löses den upp där den står, och knappen Collection lyser till.",
    "b": [],
    "t": 1798559436751
-  },
-  {
-   "id": "flytsten",
-   "r": "Stenarna hackar inte längre",
-   "x": "Spelet stannade till när nästa Coro gjordes i ordning. Nu görs det vid sidan av spelet, så bilden rör sig hela tiden när man hackar och öppnar. Allt ser likadant ut.",
-   "b": [],
-   "t": 1798557898372
   }
  ],
  "kvar": [
@@ -456,6 +448,13 @@
   {
    "id": "niva-andra",
    "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
+  }
+ ],
+ "h": [
+  {
+   "s": "klart",
+   "r": "Det går inte att spola fram tiden",
+   "t": 1798851946316
   }
  ]
 }
