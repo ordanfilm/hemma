@@ -1,13 +1,14 @@
 {
- "t": 1798855082901,
+ "t": 1798855084529,
  "nu": [
   {
    "id": "o18-6",
    "r": "Gömda trädgården",
-   "x": "Byggs hela vägen till färdig: vattenfall, glödande växter, ljus från mineralerna och en egen väg in",
-   "k": 0.5,
-   "a": "7 av 10",
-   "t": 1798843680090
+   "x": "Trädgården är byggd och provas i spelet. Den kommer ut härnäst.",
+   "k": 0.9,
+   "a": "9 av 10",
+   "t": 1798855084528,
+   "b0": 1798843680090
   },
   {
    "id": "ren100-slar",
