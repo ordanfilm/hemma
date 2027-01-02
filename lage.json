@@ -1,5 +1,5 @@
 {
- "t": 1798915987814,
+ "t": 1798915990497,
  "nu": [
   {
    "id": "hem-inreda",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798915150631,
    "b0": 1798915150631
+  },
+  {
+   "id": "kristall-gava",
+   "r": "Kristaller till alla som har konto",
+   "x": "När man går in i spelet får man veta att kristallerna finns i Grottan, och får så många att en Coro på 97 kan bli 100.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798915990496,
+   "b0": 1798915990496
   }
  ],
  "klart": [
@@ -383,14 +392,14 @@
    "id": "hem-sallsynt",
    "r": "Egen grotta: sällsynta saker att hitta och byta",
    "t": 1798912274344
-  },
-  {
-   "id": "kristall-gava",
-   "r": "Kristaller till alla som har konto, med en ruta som visar var de finns",
-   "t": 1798915987813
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Kristaller till alla som har konto",
+   "t": 1798915990496
+  },
   {
    "s": "ko",
    "r": "Kristaller till alla som har konto, med en ruta som visar var de finns",
@@ -585,11 +594,6 @@
    "s": "klart",
    "r": "Nya odds för alla rarities",
    "t": 1798900470691
-  },
-  {
-   "s": "ko",
-   "r": "Rare öppnas lika snabbt som Common och Uncommon",
-   "t": 1798900200541
   }
  ]
 }
