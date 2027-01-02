@@ -1,5 +1,5 @@
 {
- "t": 1798859554670,
+ "t": 1798861562544,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798857847505,
    "b0": 1798855674056
+  },
+  {
+   "id": "kropp-thorium",
+   "r": "Ny kropp: Thorium",
+   "x": "Kroppen hänger som en kil mellan två berg, och bergen är armarna.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798861562543,
+   "b0": 1798861562543
   }
  ],
  "klart": [
@@ -353,10 +362,6 @@
    "r": "100 i renhet: marken lyfter där den går"
   },
   {
-   "id": "kropp-thorium",
-   "r": "Ny kropp: Thorium"
-  },
-  {
    "id": "kropp-radon",
    "r": "Ny kropp: Radon"
   },
@@ -378,6 +383,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Ny kropp: Thorium",
+   "t": 1798861562543
+  },
   {
    "s": "klart",
    "r": "First Life har fått en ny kropp",
