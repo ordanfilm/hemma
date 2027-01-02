@@ -1,5 +1,5 @@
 {
- "t": 1798894280593,
+ "t": 1798894580286,
  "nu": [],
  "klart": [
   {
@@ -335,8 +335,29 @@
    "t": 1798829298354
   }
  ],
- "kvar": [],
+ "kvar": [
+  {
+   "id": "admin-van",
+   "r": "Admin: lägg till en spelare som vän",
+   "t": 1798894580284
+  },
+  {
+   "id": "admin-ga",
+   "r": "Admin: gå till där spelaren är",
+   "t": 1798894580284
+  }
+ ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Admin: gå till där spelaren är",
+   "t": 1798894580284
+  },
+  {
+   "s": "ko",
+   "r": "Admin: lägg till en spelare som vän",
+   "t": 1798894580284
+  },
   {
    "s": "klart",
    "r": "Admin: alla som har ett konto",
@@ -526,16 +547,6 @@
    "s": "klart",
    "r": "Den gömda trädgården",
    "t": 1798855668009
-  },
-  {
-   "s": "nu",
-   "r": "100 i renhet slår tre rarities högre",
-   "t": 1798855082900
-  },
-  {
-   "s": "klart",
-   "r": "Byt upp alla på en gång",
-   "t": 1798855080952
   }
  ]
 }
