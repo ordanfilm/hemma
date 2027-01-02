@@ -1,5 +1,5 @@
 {
- "t": 1798854486821,
+ "t": 1798854488386,
  "nu": [
   {
    "id": "o18-6",
@@ -11,6 +11,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "odds-saknad",
+   "r": "Ingen extra chans längre",
+   "x": "Den Coro man saknar är precis lika svår som alla andra i sin rarity.",
+   "b": [],
+   "t": 1798854488386
+  },
   {
    "id": "odds-hemma",
    "r": "De som hör hemma på ett djup",
@@ -331,22 +338,9 @@
     "b/samlingen-fc35364c-880x1070.jpg"
    ],
    "t": 1798572208064
-  },
-  {
-   "id": "grottknapp",
-   "r": "Ny knapp till Grottan",
-   "x": "En grotta av stenpelare där din egen Coro står i öppningen, med ljus i sin egen färg. Byter du Coro så byts den i knappen också.",
-   "b": [
-    "b/grottknapp-9cbf791a-900x587.jpg"
-   ],
-   "t": 1798571932163
   }
  ],
  "kvar": [
-  {
-   "id": "odds-saknad",
-   "r": "Ingen extra chans för de Coros man saknar"
-  },
   {
    "id": "bytupp-rad",
    "r": "Byt upp flera gånger i rad utan att gå ut och in"
@@ -425,6 +419,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Ingen extra chans längre",
+   "t": 1798854488386
+  },
   {
    "s": "klart",
    "r": "De som hör hemma på ett djup",
