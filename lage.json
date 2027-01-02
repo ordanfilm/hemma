@@ -1,5 +1,5 @@
 {
- "t": 1798900486111,
+ "t": 1798900488928,
  "nu": [
   {
    "id": "nova-armar",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798900486109,
    "b0": 1798900486109
+  },
+  {
+   "id": "rare-snabb",
+   "r": "Rare öppnas lika snabbt",
+   "x": "Rare brister direkt, precis som Common och Uncommon. Epic och uppåt är som förut.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798900488926,
+   "b0": 1798900488926
   }
  ],
  "klart": [
@@ -343,14 +352,13 @@
    "t": 978445920000
   }
  ],
- "kvar": [
-  {
-   "id": "rare-snabb",
-   "r": "Rare öppnas lika snabbt som Common och Uncommon",
-   "t": 1798900200541
-  }
- ],
+ "kvar": [],
  "h": [
+  {
+   "s": "nu",
+   "r": "Rare öppnas lika snabbt",
+   "t": 1798900488926
+  },
   {
    "s": "nu",
    "r": "Supernova går med armarna nere",
@@ -545,11 +553,6 @@
    "s": "klart",
    "r": "Fluorite har fått en ny kropp",
    "t": 1798889551330
-  },
-  {
-   "s": "nu",
-   "r": "Ny kropp: Fluorite",
-   "t": 1798881662335
   }
  ]
 }
