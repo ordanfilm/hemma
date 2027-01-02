@@ -1,5 +1,5 @@
 {
- "t": 1798850104372,
+ "t": 1798850175775,
  "nu": [
   {
    "id": "o18-6",
@@ -356,6 +356,14 @@
   {
    "id": "odds",
    "r": "Djupet gör inte längre de sällsynta mycket lättare"
+  },
+  {
+   "id": "byt",
+   "r": "Byt upp: fortsätt direkt, eller alla på en gång"
+  },
+  {
+   "id": "hundra",
+   "r": "Något helt sjukt i auran på 100 i renhet"
   },
   {
    "id": "o18-9",
