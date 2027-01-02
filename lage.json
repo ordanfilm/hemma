@@ -1,5 +1,5 @@
 {
- "t": 1798855677563,
+ "t": 1798857843992,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -9,15 +9,6 @@
    "a": null,
    "t": 1798855674056,
    "b0": 1798855674056
-  },
-  {
-   "id": "byta-bord",
-   "r": "Bytesbordet i Grottan",
-   "x": "Båda lägger fram i samma fönster, upp till nio var, och båda måste godkänna. Provas mellan två telefoner.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798855675905,
-   "b0": 1798855675905
   },
   {
    "id": "byta-alla",
@@ -30,6 +21,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "byta-bord",
+   "r": "Byta i Grottan",
+   "x": "Tryck på någon i Grottan och välj Byt. Båda lägger fram upp till nio Coros och båda måste godkänna. Ändrar någon en sak får båda godkänna igen.",
+   "b": [
+    "b/byta-bord-837dbcea-540x614.jpg"
+   ],
+   "t": 1798857843920
+  },
   {
    "id": "ren100-slar",
    "r": "100 i renhet slår tre rarities högre",
@@ -346,15 +346,6 @@
    "x": "Alla som är minst tre nivåer lägre flyger varje gång man släpper sin aura. Även den som står intill berget eller kliver in medan auran brinner.",
    "b": [],
    "t": 1798581939641
-  },
-  {
-   "id": "vackta",
-   "r": "Alla Coros kan bli awakened",
-   "x": "Ljuset spräcker dem inifrån. Chansen är lika stor för alla, ungefär 1 på 71, och en awakened är värd 14 gånger så mycket. Kryptons öga lyser också som det ska igen.",
-   "b": [
-    "b/vackta-a22d4ace-900x1413.jpg"
-   ],
-   "t": 1798581242288
   }
  ],
  "kvar": [
@@ -408,6 +399,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Byta i Grottan",
+   "t": 1798857843920
+  },
   {
    "s": "nu",
    "r": "Byta med alla i Grottan",
