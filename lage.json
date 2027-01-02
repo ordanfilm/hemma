@@ -1,5 +1,5 @@
 {
- "t": 1798857847506,
+ "t": 1798859546250,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -12,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kropp-ruby",
+   "r": "Ruby har fått en ny kropp",
+   "x": "En rubin sitter som en kärna mitt i kroppen och håller ihop den. De ljusa stenarna bärs upp av den, och ena handen är av rubin.",
+   "b": [
+    "b/kropp-ruby-1ee93dcc-872x702.jpg"
+   ],
+   "t": 1798859546146
+  },
   {
    "id": "byta-alla",
    "r": "Byta med vem som helst i Grottan",
@@ -328,25 +337,12 @@
    "x": "Den som en vän har valt att vara syns med bild och namn. Resten av samlingen är fortfarande hemlig.",
    "b": [],
    "t": 1798585541918
-  },
-  {
-   "id": "spoiler",
-   "r": "Inga spoilers i andras samlingar",
-   "x": "Coros du inte har hittat syns bara som en mörk kontur hos andra, i byten, på topplistan och på Börsen. Du ser hur sällsynt den är, men inte vilken.",
-   "b": [
-    "b/spoiler-d5dddf7b-900x540.jpg"
-   ],
-   "t": 1798582952386
   }
  ],
  "kvar": [
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
-   "id": "kropp-ruby",
-   "r": "Ny kropp: Ruby"
   },
   {
    "id": "kropp-pangaea",
@@ -390,6 +386,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Ruby har fått en ny kropp",
+   "t": 1798859546146
+  },
   {
    "s": "klart",
    "r": "Byta med vem som helst i Grottan",
