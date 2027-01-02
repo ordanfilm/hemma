@@ -1,5 +1,5 @@
 {
- "t": 1798852891069,
+ "t": 1798853693730,
  "nu": [
   {
    "id": "o18-6",
@@ -8,18 +8,18 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "fusk-klick",
-   "r": "Autoclicker slutar fungera",
-   "x": "Trycker något som en maskin slår stenen upp ett öga, och den går inte att hacka på förrän någon har tryckt på ögat",
-   "k": 0.8,
-   "a": null,
-   "t": 1798852891068,
-   "b0": 1798852891068
   }
  ],
  "klart": [
+  {
+   "id": "fusk-klick",
+   "r": "Autoclicker slutar fungera",
+   "x": "Trycker något som en maskin slår stenen upp ett öga, och den går inte att hacka på förrän någon har tryckt på det. Den som hackar för hand märker inget.",
+   "b": [
+    "b/fusk-klick-e682d5f5-660x1434.jpg"
+   ],
+   "t": 1798853693314
+  },
   {
    "id": "admin-notis",
    "r": "Notis när en uppgift läggs in eller börjar göras",
@@ -344,13 +344,6 @@
     "b/aurag-067742f8-900x1617.jpg"
    ],
    "t": 1798569003326
-  },
-  {
-   "id": "chanser3",
-   "r": "Lättare att få höga rarities",
-   "x": "Epic och uppåt kommer nästan lika ofta som i början, bara lite mer sällan. En Epic kommer senast efter 75 stenar och en Legendary senast efter 500.",
-   "b": [],
-   "t": 1798566482654
   }
  ],
  "kvar": [
@@ -444,6 +437,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Autoclicker slutar fungera",
+   "t": 1798853693314
+  },
   {
    "s": "nu",
    "r": "Autoclicker slutar fungera",
