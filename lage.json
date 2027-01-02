@@ -1,6 +1,16 @@
 {
- "t": 1798918955221,
- "nu": [],
+ "t": 1798918971124,
+ "nu": [
+  {
+   "id": "hem-djup",
+   "r": "Golv och väggar från varje djup",
+   "x": "Välj berg i din egen grotta: ett för varje djup du har nått, och det nya sprider sig från dig över hela rummet.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798918971123,
+   "b0": 1798918971123
+  }
+ ],
  "klart": [
   {
    "id": "hem-inreda",
@@ -339,11 +349,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-djup",
-   "r": "Egen grotta: väggar och golv från djupen",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-coros",
    "r": "Egen grotta: dina Coros bor där",
    "t": 1798912274344
@@ -380,6 +385,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Golv och väggar från varje djup",
+   "t": 1798918971123
+  },
   {
    "s": "klart",
    "r": "Inred din egen grotta",
@@ -574,11 +584,6 @@
    "s": "klart",
    "r": "Egna odds för varje Coro",
    "t": 1798900482971
-  },
-  {
-   "s": "klart",
-   "r": "Snabbare första fynd för nya",
-   "t": 1798900481190
   }
  ]
 }
