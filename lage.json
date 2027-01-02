@@ -1,15 +1,6 @@
 {
- "t": 1798867193027,
+ "t": 1798871760104,
  "nu": [
-  {
-   "id": "ren100-jatte",
-   "r": "Jätten av eld vid 100 i renhet",
-   "x": "En jätte av eld i Corons egen form reser sig bakom den. Byggd, provas nu.",
-   "k": 0.8,
-   "a": null,
-   "t": 1798861564591,
-   "b0": 1798855674056
-  },
   {
    "id": "kropp-thorium",
    "r": "Ny kropp: Thorium",
@@ -39,6 +30,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "ren100-jatte",
+   "r": "Jätten av eld vid 100 i renhet",
+   "x": "Bakom Coron reser sig en jätte av eld i exakt samma form. Den syns i Grottan, i öppningen, på Corons egen sida och på bilden man delar.",
+   "b": [
+    "b/ren100-jatte-a37e3496-800x1041.jpg"
+   ],
+   "t": 1798871759993
+  },
   {
    "id": "kropp-firstlife",
    "r": "First Life har fått en ny kropp",
@@ -365,13 +365,6 @@
     "b/pilar-75c83c7d-900x969.jpg"
    ],
    "t": 1798639774821
-  },
-  {
-   "id": "chatt",
-   "r": "Chatt med vänner",
-   "x": "I Vänner har varje vän en pratbubbla. Man ser vem som är inne, i Grottan eller offline, och bara ni två kan läsa. Stäng spelet och öppna det igen.",
-   "b": [],
-   "t": 1798611730001
   }
  ],
  "kvar": [
@@ -393,6 +386,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Jätten av eld vid 100 i renhet",
+   "t": 1798871759993
+  },
   {
    "s": "nu",
    "r": "Ny kropp: Radon",
