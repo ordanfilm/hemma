@@ -1,17 +1,16 @@
 {
- "t": 1798871767979,
- "nu": [
+ "t": 1798875495573,
+ "nu": [],
+ "klart": [
   {
    "id": "kropp-radon",
-   "r": "Ny kropp: Radon",
-   "x": "Gul frusen gas som stiger ur en spricka. Två band av sten vindlar upp runt den och blir armar.",
-   "k": 0.6,
-   "a": null,
-   "t": 1798871767978,
-   "b0": 1798867193026
-  }
- ],
- "klart": [
+   "r": "Radon har fått en ny kropp",
+   "x": "En gul kärna av frusen gas som stiger ur en spricka i marken. Stenarna runt den har blivit två långa armar.",
+   "b": [
+    "b/kropp-radon-675969dc-872x613.jpg"
+   ],
+   "t": 1798875495433
+  },
   {
    "id": "kropp-thorium",
    "r": "Thorium har fått en ny kropp",
@@ -338,15 +337,6 @@
     "b/hackvinkel-fef66ce4-900x377.jpg"
    ],
    "t": 1798641941965
-  },
-  {
-   "id": "grottvan",
-   "r": "Bli vän med dem man möter i grottan",
-   "x": "Riktiga spelare nära dig har ett litet märke bredvid namnet. Tryck på det för att fråga. Den andra trycker på samma märke för att säga ja.",
-   "b": [
-    "b/grottvan-9ddb11b7-900x969.jpg"
-   ],
-   "t": 1798641116944
   }
  ],
  "kvar": [
@@ -368,6 +358,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Radon har fått en ny kropp",
+   "t": 1798875495433
+  },
   {
    "s": "klart",
    "r": "Thorium har fått en ny kropp",
