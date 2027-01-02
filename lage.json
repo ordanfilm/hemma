@@ -1,5 +1,5 @@
 {
- "t": 1798893267156,
+ "t": 1798893830076,
  "nu": [
   {
    "id": "admin-konton",
@@ -22,10 +22,10 @@
   {
    "id": "autoclicker-dator",
    "r": "Autoclickern på datorn ska stoppas",
-   "x": "OP Auto Clicker på en dator går fortfarande att fuska med. Den ska inte ge något i spelet.",
-   "k": 0.1,
+   "x": "Programmet stoppas nu efter ungefär tre sekunder. Kommer i nästa version av spelet.",
+   "k": 0.8,
    "a": null,
-   "t": 1798893267153,
+   "t": 1798893830075,
    "b0": 1798893267153
   }
  ],
