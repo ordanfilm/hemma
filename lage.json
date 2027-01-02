@@ -1,5 +1,5 @@
 {
- "t": 1798900470862,
+ "t": 1798900473092,
  "nu": [],
  "klart": [
   {
@@ -324,21 +324,14 @@
    "t": 1798839718056
   },
   {
-   "id": "odds-trappa",
-   "r": "Nya odds för alla rarities",
-   "x": "Ungefär fem gånger svårare för varje steg upp till Mythic. Sedan kommer väggen: en Radiant är åtta gånger svårare än en Mythic.",
-   "b": [
-    "b/odds-trappa-19d34693-872x1474.jpg"
-   ],
+   "id": "tur-vagg",
+   "r": "Turen hjälper mest upp till Mythic",
+   "x": "Full tur gör allt upp till Mythic ungefär dubbelt så vanligt, men Radiant och uppåt bara en halv gång vanligare. Väggen går inte att köpa sig förbi.",
+   "b": [],
    "t": 978445920000
   }
  ],
  "kvar": [
-  {
-   "id": "tur-vagg",
-   "r": "Turen i verkstaden: dubbelt så ofta upp till Mythic, bara lite för Radiant",
-   "t": 1798898218012
-  },
   {
    "id": "mythic-senast",
    "r": "En Mythic kommer alltid inom 2 000 stenar, Epic och Legendary snabbare",
@@ -376,6 +369,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Turen hjälper mest upp till Mythic",
+   "t": 1798900473089
+  },
   {
    "s": "klart",
    "r": "Nya odds för alla rarities",
@@ -570,11 +568,6 @@
    "s": "klart",
    "r": "Radon har fått en ny kropp",
    "t": 1798875495433
-  },
-  {
-   "s": "klart",
-   "r": "Thorium har fått en ny kropp",
-   "t": 1798871766042
   }
  ]
 }
