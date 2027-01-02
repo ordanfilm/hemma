@@ -1,5 +1,5 @@
 {
- "t": 1798852884852,
+ "t": 1798852886787,
  "nu": [
   {
    "id": "o18-6",
@@ -8,18 +8,16 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "admin-live",
-   "r": "Bygget: nya uppgifter syns direkt, utan omstart",
-   "x": "Sidan hämtar det nya var sjätte sekund, och spelet säger till när något läggs in",
-   "k": 0.8,
-   "a": null,
-   "t": 1798851948405,
-   "b0": 1798851948405
   }
  ],
  "klart": [
+  {
+   "id": "admin-live",
+   "r": "Nya uppgifter syns direkt",
+   "x": "Sidan Bygget uppdaterar sig själv medan den är öppen, och spelet säger till överst på skärmen var man än är. Ingen omstart behövs.",
+   "b": [],
+   "t": 1798852886786
+  },
   {
    "id": "admin-alla",
    "r": "Varje uppgift har en egen rad",
@@ -344,13 +342,6 @@
    "x": "Auran och sprickorna i golvet kostar telefonen ungefär hälften mot förut. Bilden stannar inte längre när någon ny kommer in eller när jättestenen slår ner. Allt ser likadant ut, alla 144 är jämförda.",
    "b": [],
    "t": 1798565995526
-  },
-  {
-   "id": "hacklag",
-   "r": "Hackningen är mycket lättare för telefonen",
-   "x": "Coron räknades ut fyra gånger i varje bild, nu en gång. Slagen är ungefär en tredjedel lättare och bilden när Coron står där är två till tre gånger lättare. Allt ser likadant ut, alla 144 är jämförda.",
-   "b": [],
-   "t": 1798563107630
   }
  ],
  "kvar": [
@@ -452,6 +443,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Nya uppgifter syns direkt",
+   "t": 1798852886786
+  },
   {
    "s": "klart",
    "r": "Varje uppgift har en egen rad",
