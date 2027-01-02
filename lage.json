@@ -1,15 +1,6 @@
 {
- "t": 1798871763975,
+ "t": 1798871766133,
  "nu": [
-  {
-   "id": "kropp-thorium",
-   "r": "Ny kropp: Thorium",
-   "x": "Kroppen hänger som en kil mellan två berg, och bergen är armarna. Klar, släpps tillsammans med jätten.",
-   "k": 0.95,
-   "a": null,
-   "t": 1798867191180,
-   "b0": 1798861562543
-  },
   {
    "id": "kropp-radon",
    "r": "Ny kropp: Radon",
@@ -21,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kropp-thorium",
+   "r": "Thorium har fått en ny kropp",
+   "x": "Ögat sitter i en svart sten som hänger mellan två glödande berg. Bergen är armarna.",
+   "b": [
+    "b/kropp-thorium-e1f2f90e-872x587.jpg"
+   ],
+   "t": 1798871766042
+  },
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken släpper där den går",
@@ -347,15 +347,6 @@
     "b/grottvan-9ddb11b7-900x969.jpg"
    ],
    "t": 1798641116944
-  },
-  {
-   "id": "volym",
-   "r": "Volymen går att höja och sänka",
-   "x": "Under Inställningar finns ett reglage för ljud och ett för musik. Dra åt höger för högre och åt vänster för lägre. Längst till vänster är det tyst.",
-   "b": [
-    "b/volym-b0874cc9-880x1912.jpg"
-   ],
-   "t": 1798640193956
   }
  ],
  "kvar": [
@@ -377,6 +368,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Thorium har fått en ny kropp",
+   "t": 1798871766042
+  },
   {
    "s": "klart",
    "r": "100 i renhet: marken släpper där den går",
