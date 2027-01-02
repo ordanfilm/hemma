@@ -1,5 +1,5 @@
 {
- "t": 1798854485135,
+ "t": 1798854486821,
  "nu": [
   {
    "id": "o18-6",
@@ -11,6 +11,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "odds-hemma",
+   "r": "De som hör hemma på ett djup",
+   "x": "De blir bara lite lättare just där: från 0 procent högst upp till 7 procent i Kärnan.",
+   "b": [],
+   "t": 1798854486819
+  },
   {
    "id": "odds-djup",
    "r": "Chanserna är lika på alla djup",
@@ -333,22 +340,9 @@
     "b/grottknapp-9cbf791a-900x587.jpg"
    ],
    "t": 1798571932163
-  },
-  {
-   "id": "galjud",
-   "r": "Nya gåljud",
-   "x": "Tio gåljud som alla Coros delar på: sten, grus, kristall, metall, is, glöd, rullar, vatten, luft och rymd. Var och en får det som passar hur den rör sig.",
-   "b": [
-    "b/galjud-82d80fd5-900x638.jpg"
-   ],
-   "t": 1798569588313
   }
  ],
  "kvar": [
-  {
-   "id": "odds-hemma",
-   "r": "De som hör hemma på ett djup blir bara lite lättare där"
-  },
   {
    "id": "odds-saknad",
    "r": "Ingen extra chans för de Coros man saknar"
@@ -431,6 +425,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "De som hör hemma på ett djup",
+   "t": 1798854486819
+  },
   {
    "s": "klart",
    "r": "Chanserna är lika på alla djup",
