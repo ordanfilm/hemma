@@ -1,17 +1,16 @@
 {
- "t": 1798918951097,
- "nu": [
+ "t": 1798918955221,
+ "nu": [],
+ "klart": [
   {
    "id": "hem-inreda",
-   "r": "Egen grotta: inreda",
-   "x": "Femton saker av sten, kristall, eld, lava och vatten. Man drar dem dit man vill, vrider och byter färg.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798915150631,
-   "b0": 1798915150631
-  }
- ],
- "klart": [
+   "r": "Inred din egen grotta",
+   "x": "Femton saker att ställa ut: kristaller, eld, lava, vatten och mer. Dra en sak dit du vill, vrid den och byt färg. Breda Coros kommer nu också ut genom ljuset.",
+   "b": [
+    "b/hem-inreda-b2fbed9e-872x1242.jpg"
+   ],
+   "t": 1798918955121
+  },
   {
    "id": "odds-lattare",
    "r": "Lättare att få Mythic och allt över",
@@ -336,13 +335,6 @@
    "x": "De blir bara lite lättare just där: från 0 procent högst upp till 7 procent i Kärnan.",
    "b": [],
    "t": 1798854486819
-  },
-  {
-   "id": "odds-djup",
-   "r": "Chanserna är lika på alla djup",
-   "x": "En Mythic är lika svår i Kärnan som högst upp i berget, och det gäller alla sorter.",
-   "b": [],
-   "t": 1798854485133
   }
  ],
  "kvar": [
@@ -388,6 +380,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Inred din egen grotta",
+   "t": 1798918955121
+  },
   {
    "s": "klart",
    "r": "Lättare att få Mythic och allt över",
@@ -582,11 +579,6 @@
    "s": "klart",
    "r": "Snabbare första fynd för nya",
    "t": 1798900481190
-  },
-  {
-   "s": "klart",
-   "r": "15 olika Mythic blir en Radiant",
-   "t": 1798900479014
   }
  ]
 }
