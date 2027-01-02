@@ -1,5 +1,5 @@
 {
- "t": 1798915990497,
+ "t": 1798917689024,
  "nu": [
   {
    "id": "hem-inreda",
@@ -9,18 +9,18 @@
    "a": null,
    "t": 1798915150631,
    "b0": 1798915150631
-  },
-  {
-   "id": "kristall-gava",
-   "r": "Kristaller till alla som har konto",
-   "x": "När man går in i spelet får man veta att kristallerna finns i Grottan, och får så många att en Coro på 97 kan bli 100.",
-   "k": 0.1,
-   "a": null,
-   "t": 1798915990496,
-   "b0": 1798915990496
   }
  ],
  "klart": [
+  {
+   "id": "kristall-gava",
+   "r": "Kristaller till alla som har konto",
+   "x": "När man går in i spelet visas hur kristallerna ser ut i Grottan, och man får fem. De räcker för att höja en Coro från 97 till 100 i renhet. Nya konton får inga.",
+   "b": [
+    "b/kristall-gava-b55ccf6d-872x1381.jpg"
+   ],
+   "t": 1798917688887
+  },
   {
    "id": "hem-knapp",
    "r": "Egen grotta: knappen hem",
@@ -343,13 +343,6 @@
     "b/fusk-klick-e682d5f5-660x1434.jpg"
    ],
    "t": 1798853693314
-  },
-  {
-   "id": "admin-notis",
-   "r": "Notis när en uppgift läggs in eller börjar göras",
-   "x": "Telefonen säger till när något läggs i kön, börjar göras och blir klart. Mellan 23 och 8 samlas allt till en notis på morgonen.",
-   "b": [],
-   "t": 1798852888527
   }
  ],
  "kvar": [
@@ -395,6 +388,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Kristaller till alla som har konto",
+   "t": 1798917688887
+  },
   {
    "s": "nu",
    "r": "Kristaller till alla som har konto",
@@ -589,11 +587,6 @@
    "s": "klart",
    "r": "Turen hjälper mest upp till Mythic",
    "t": 1798900473089
-  },
-  {
-   "s": "klart",
-   "r": "Nya odds för alla rarities",
-   "t": 1798900470691
   }
  ]
 }
