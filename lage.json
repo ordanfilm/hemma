@@ -1,5 +1,5 @@
 {
- "t": 1798899089264,
+ "t": 1798899820885,
  "nu": [
   {
    "id": "odds-trappa",
@@ -373,9 +373,19 @@
    "id": "trappan",
    "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
    "t": 1798899089262
+  },
+  {
+   "id": "nova-armar",
+   "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
+   "t": 1798899820884
   }
  ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
+   "t": 1798899820884
+  },
   {
    "s": "ko",
    "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
@@ -570,11 +580,6 @@
    "s": "klart",
    "r": "Jätten av eld vid 100 i renhet",
    "t": 1798871759993
-  },
-  {
-   "s": "nu",
-   "r": "Ny kropp: Radon",
-   "t": 1798867193026
   }
  ]
 }
