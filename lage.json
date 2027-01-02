@@ -1,5 +1,5 @@
 {
- "t": 1798893833904,
+ "t": 1798893835634,
  "nu": [
   {
    "id": "admin-konton",
@@ -13,10 +13,10 @@
   {
    "id": "niva-andra",
    "r": "Andra ser nivå VI till X",
-   "x": "Den som har en Coro på nivå VI eller högre ska se ut så för alla andra också.",
-   "k": 0.2,
+   "x": "Klart och provat. Kommer i nästa version av spelet.",
+   "k": 0.9,
    "a": null,
-   "t": 1798892611406,
+   "t": 1798893835632,
    "b0": 1798892611406
   },
   {
