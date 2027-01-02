@@ -1,6 +1,16 @@
 {
- "t": 1798905509433,
- "nu": [],
+ "t": 1798905731975,
+ "nu": [
+  {
+   "id": "admin-sida",
+   "r": "Admin: en sida med allt",
+   "x": "Översikt, Bygget, Spelare och alla Coros får varsin flik på samma sida.",
+   "k": 0.1,
+   "a": null,
+   "t": 1798905731972,
+   "b0": 1798905731972
+  }
+ ],
  "klart": [
   {
    "id": "admin-graf",
@@ -333,11 +343,6 @@
  ],
  "kvar": [
   {
-   "id": "admin-sida",
-   "r": "Admin: en sida med allt",
-   "t": 1798905509431
-  },
-  {
    "id": "admin-profil-rad",
    "r": "Admin: tydlig rad i profilen",
    "t": 1798905509431
@@ -349,6 +354,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Admin: en sida med allt",
+   "t": 1798905731972
+  },
   {
    "s": "ko",
    "r": "Admin: översikt först",
@@ -543,11 +553,6 @@
    "s": "nu",
    "r": "Autoclickern på datorn ska stoppas",
    "t": 1798893267153
-  },
-  {
-   "s": "nu",
-   "r": "Andra ser nivå VI till X",
-   "t": 1798892611406
   }
  ]
 }
