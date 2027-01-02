@@ -1,7 +1,14 @@
 {
- "t": 1798909572957,
+ "t": 1798909576157,
  "nu": [],
  "klart": [
+  {
+   "id": "admin-utan-oversikt",
+   "r": "Admin: fliken Översikt är borta",
+   "x": "Flikarna är Status, Spelare och Coros.",
+   "b": [],
+   "t": 1798909576156
+  },
   {
    "id": "admin-status",
    "r": "Admin: Bygget heter Status och kommer först",
@@ -322,23 +329,15 @@
    "x": "Allt som ska göras ligger nu på sidan Bygget, en rad för varje sak. Nya uppgifter läggs in var för sig.",
    "b": [],
    "t": 1798852884849
-  },
-  {
-   "id": "fusk-tid",
-   "r": "Det går inte att spola fram tiden",
-   "x": "Spelet tar tiden från nätet. Att ställa om telefonens klocka ger ingen lön, ingen ny sten och inga andra priser. Utan nät väntar lönen tills telefonen har kontakt igen.",
-   "b": [],
-   "t": 1798851946316
   }
  ],
- "kvar": [
-  {
-   "id": "admin-utan-oversikt",
-   "r": "Admin: fliken Översikt tas bort",
-   "t": 1798908862499
-  }
- ],
+ "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: fliken Översikt är borta",
+   "t": 1798909576156
+  },
   {
    "s": "klart",
    "r": "Admin: Bygget heter Status och kommer först",
@@ -533,11 +532,6 @@
    "s": "nu",
    "r": "Admin: graf över nya spelare",
    "t": 1798894583241
-  },
-  {
-   "s": "ko",
-   "r": "Admin: gå till där spelaren är",
-   "t": 1798894580284
   }
  ]
 }
