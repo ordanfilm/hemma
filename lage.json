@@ -1,6 +1,16 @@
 {
- "t": 1798919561362,
- "nu": [],
+ "t": 1798919564329,
+ "nu": [
+  {
+   "id": "hem-coros",
+   "r": "Dina Coros flyttar in",
+   "x": "De sover när du kommer hem, vaknar, går omkring och värmer sig vid elden. Du väljer vilka som ska bo där.",
+   "k": 0.6,
+   "a": null,
+   "t": 1798919564328,
+   "b0": 1798919564328
+  }
+ ],
  "klart": [
   {
    "id": "hem-djup",
@@ -341,11 +351,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-coros",
-   "r": "Egen grotta: dina Coros bor där",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-staty",
    "r": "Egen grotta: staty av ditt finaste fynd",
    "t": 1798912274344
@@ -377,6 +382,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Dina Coros flyttar in",
+   "t": 1798919564328
+  },
   {
    "s": "klart",
    "r": "Golv och väggar från varje djup",
@@ -571,11 +581,6 @@
    "s": "nu",
    "r": "Rare öppnas lika snabbt",
    "t": 1798900488926
-  },
-  {
-   "s": "nu",
-   "r": "Supernova går med armarna nere",
-   "t": 1798900486109
   }
  ]
 }
