@@ -1,5 +1,5 @@
 {
- "t": 1798850102613,
+ "t": 1798850104372,
  "nu": [
   {
    "id": "o18-6",
@@ -353,6 +353,10 @@
   }
  ],
  "kvar": [
+  {
+   "id": "odds",
+   "r": "Djupet gör inte längre de sällsynta mycket lättare"
+  },
   {
    "id": "o18-9",
    "r": "Ny kropp på tio Coros"
