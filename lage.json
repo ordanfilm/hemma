@@ -1,13 +1,13 @@
 {
- "t": 1798893830076,
+ "t": 1798893831949,
  "nu": [
   {
    "id": "admin-konton",
    "r": "Admin: se alla som har ett konto",
-   "x": "En lista med alla spelare, när de var inne senast och hur många stenar de hackat.",
-   "k": 0.1,
+   "x": "Listan och profilerna är klara och provade. Kommer i nästa version av spelet.",
+   "k": 0.9,
    "a": null,
-   "t": 1798892586224,
+   "t": 1798893831948,
    "b0": 1798892586224
   },
   {
