@@ -1,5 +1,5 @@
 {
- "t": 1798852888528,
+ "t": 1798852891069,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,15 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "fusk-klick",
+   "r": "Autoclicker slutar fungera",
+   "x": "Trycker något som en maskin slår stenen upp ett öga, och den går inte att hacka på förrän någon har tryckt på ögat",
+   "k": 0.8,
+   "a": null,
+   "t": 1798852891068,
+   "b0": 1798852891068
   }
  ],
  "klart": [
@@ -346,10 +355,6 @@
  ],
  "kvar": [
   {
-   "id": "fusk-klick",
-   "r": "Autoclicker slutar fungera"
-  },
-  {
    "id": "odds-djup",
    "r": "Chanserna blir lika på alla djup"
   },
@@ -439,6 +444,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Autoclicker slutar fungera",
+   "t": 1798852891068
+  },
   {
    "s": "klart",
    "r": "Notis när en uppgift läggs in eller börjar göras",
