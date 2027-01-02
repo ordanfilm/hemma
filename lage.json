@@ -1,5 +1,5 @@
 {
- "t": 1798859548386,
+ "t": 1798859550547,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -12,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kropp-neon",
+   "r": "Neon har fått en ny kropp",
+   "x": "Klart glas med lysande ljus som går runt hela kroppen i en enda slinga.",
+   "b": [
+    "b/kropp-neon-93a05f5d-872x702.jpg"
+   ],
+   "t": 1798859550450
+  },
   {
    "id": "kropp-pangaea",
    "r": "Pangaea har fått en ny kropp",
@@ -332,23 +341,12 @@
    "x": "Och när man trycker bort en Coro för att gå vidare. Inte medan stenen öppnas.",
    "b": [],
    "t": 1798586282096
-  },
-  {
-   "id": "nyruta",
-   "r": "Rutan om ny version bara för admin",
-   "x": "De som spelar ser den inte längre. Spelet byter till den nya av sig självt.",
-   "b": [],
-   "t": 1798585545638
   }
  ],
  "kvar": [
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
-   "id": "kropp-neon",
-   "r": "Ny kropp: Neon"
   },
   {
    "id": "kropp-phosphorus",
@@ -384,6 +382,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Neon har fått en ny kropp",
+   "t": 1798859550450
+  },
   {
    "s": "klart",
    "r": "Pangaea har fått en ny kropp",
