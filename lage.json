@@ -1,5 +1,5 @@
 {
- "t": 1798899820885,
+ "t": 1798900200542,
  "nu": [
   {
    "id": "odds-trappa",
@@ -378,9 +378,19 @@
    "id": "nova-armar",
    "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
    "t": 1798899820884
+  },
+  {
+   "id": "rare-snabb",
+   "r": "Rare öppnas lika snabbt som Common och Uncommon",
+   "t": 1798900200541
   }
  ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Rare öppnas lika snabbt som Common och Uncommon",
+   "t": 1798900200541
+  },
   {
    "s": "ko",
    "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
@@ -575,11 +585,6 @@
    "s": "klart",
    "r": "100 i renhet: marken släpper där den går",
    "t": 1798871763854
-  },
-  {
-   "s": "klart",
-   "r": "Jätten av eld vid 100 i renhet",
-   "t": 1798871759993
   }
  ]
 }
