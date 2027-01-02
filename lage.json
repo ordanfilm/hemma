@@ -1,5 +1,5 @@
 {
- "t": 1798895496936,
+ "t": 1798895498901,
  "nu": [
   {
    "id": "admin-graf",
@@ -12,6 +12,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "admin-ga",
+   "r": "Admin: gå till spelaren",
+   "x": "Är spelaren i Grottan finns knappen Gå dit, och då hamnar man där spelaren står.",
+   "b": [],
+   "t": 1798895498899
+  },
   {
    "id": "admin-van",
    "r": "Admin: lägg till som vän",
@@ -334,25 +341,15 @@
     "b/o18-3b-79c3172e-786x989.jpg"
    ],
    "t": 1798833485878
-  },
-  {
-   "id": "o18-4",
-   "r": "Meteorer och stråle ur ögat",
-   "x": "Stå nära en meteor och tryck på ögat nere till höger. Strålen går rakt ur ögat och fler som skjuter knäcker den fortare. Du får en Meteorit som alltid ger minst Epic.",
-   "b": [
-    "b/o18-4-44232a0d-590x1279.jpg"
-   ],
-   "t": 1798831612923
   }
  ],
- "kvar": [
-  {
-   "id": "admin-ga",
-   "r": "Admin: gå till där spelaren är",
-   "t": 1798894580284
-  }
- ],
+ "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: gå till spelaren",
+   "t": 1798895498899
+  },
   {
    "s": "klart",
    "r": "Admin: lägg till som vän",
@@ -547,11 +544,6 @@
    "s": "nu",
    "r": "Jätten bakom den som har 100 i renhet",
    "t": 1798855674056
-  },
-  {
-   "s": "klart",
-   "r": "100 i renhet slår tre rarities högre",
-   "t": 1798855672356
   }
  ]
 }
