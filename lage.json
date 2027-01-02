@@ -1,5 +1,5 @@
 {
- "t": 1798894276812,
+ "t": 1798894278661,
  "nu": [
   {
    "id": "admin-konton",
@@ -9,18 +9,16 @@
    "a": null,
    "t": 1798893831948,
    "b0": 1798892586224
-  },
-  {
-   "id": "admin-profil",
-   "r": "Admin: öppna en spelare och se profilen",
-   "x": "Klar och provad. Kommer i nästa version av spelet.",
-   "k": 0.9,
-   "a": null,
-   "t": 1798893833903,
-   "b0": 1798893833903
   }
  ],
  "klart": [
+  {
+   "id": "admin-profil",
+   "r": "Admin: öppna en spelare",
+   "x": "Tryck på någon i listan: när de började, stenar, djup, hacka, värde, finaste fyndet och hela samlingen.",
+   "b": [],
+   "t": 1798894278659
+  },
   {
    "id": "niva-andra",
    "r": "Andra ser nivå VI till X",
@@ -345,19 +343,15 @@
     "b/o18-2-5b5e800b-900x477.jpg"
    ],
    "t": 1798826796449
-  },
-  {
-   "id": "o18-1",
-   "r": "Samlingen, väckt-chansen och spaken",
-   "x": "Ordna Samlingen efter renhet eller säljpris. En väckt Coro visar sin egen chans, 1 på 74 miljoner för den på bilden. Spaken i Grottan står kvar där man sätter tummen.",
-   "b": [
-    "b/o18-1-11240547-900x642.jpg"
-   ],
-   "t": 1798825490285
   }
  ],
  "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: öppna en spelare",
+   "t": 1798894278659
+  },
   {
    "s": "klart",
    "r": "Andra ser nivå VI till X",
@@ -552,11 +546,6 @@
    "s": "klart",
    "r": "Byt upp flera gånger i rad",
    "t": 1798855078682
-  },
-  {
-   "s": "nu",
-   "r": "Byt upp alla på en gång",
-   "t": 1798854493344
   }
  ]
 }
