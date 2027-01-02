@@ -1,13 +1,13 @@
 {
- "t": 1798912277351,
+ "t": 1798913591923,
  "nu": [
   {
    "id": "hem-hacka",
    "r": "Egen grotta: hacka ut rummet själv",
-   "x": "Ett litet hål i berget som du gör större själv. Syns bara för admin.",
-   "k": 0.05,
+   "x": "Väggen går att hacka och rummet växer precis där. Testas nu.",
+   "k": 0.8,
    "a": null,
-   "t": 1798912277350,
+   "t": 1798913591915,
    "b0": 1798912277350
   }
  ],
