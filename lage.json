@@ -1,16 +1,6 @@
 {
- "t": 1798900200542,
- "nu": [
-  {
-   "id": "odds-trappa",
-   "r": "Nya odds",
-   "x": "Epic, Legendary och Mythic kommer oftare. Radiant och uppåt blir svårare.",
-   "k": 0.5,
-   "a": null,
-   "t": 1798898796409,
-   "b0": 1798898796409
-  }
- ],
+ "t": 1798900470862,
+ "nu": [],
  "klart": [
   {
    "id": "admin-graf",
@@ -334,13 +324,13 @@
    "t": 1798839718056
   },
   {
-   "id": "vrid-gubbar",
-   "r": "Figurerna vänder sig dit de går",
-   "x": "I Grottan gick de nya figurerna baklänges när de gick bort från en. Nu vänder de sig dit de går, 61 stycken. De platta, som Galaxy och Snöflinga, går på sned så att de aldrig blir ett streck.",
+   "id": "odds-trappa",
+   "r": "Nya odds för alla rarities",
+   "x": "Ungefär fem gånger svårare för varje steg upp till Mythic. Sedan kommer väggen: en Radiant är åtta gånger svårare än en Mythic.",
    "b": [
-    "b/vrid-gubbar-f509f382-872x951.jpg"
+    "b/odds-trappa-19d34693-872x1474.jpg"
    ],
-   "t": 978444240000
+   "t": 978445920000
   }
  ],
  "kvar": [
@@ -386,6 +376,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Nya odds för alla rarities",
+   "t": 1798900470691
+  },
   {
    "s": "ko",
    "r": "Rare öppnas lika snabbt som Common och Uncommon",
@@ -580,11 +575,6 @@
    "s": "klart",
    "r": "Thorium har fått en ny kropp",
    "t": 1798871766042
-  },
-  {
-   "s": "klart",
-   "r": "100 i renhet: marken släpper där den går",
-   "t": 1798871763854
   }
  ]
 }
