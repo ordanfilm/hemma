@@ -1,5 +1,5 @@
 {
- "t": 1798851946319,
+ "t": 1798851948406,
  "nu": [
   {
    "id": "o18-6",
@@ -8,6 +8,15 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
+  },
+  {
+   "id": "admin-live",
+   "r": "Bygget: nya uppgifter syns direkt, utan omstart",
+   "x": "Sidan hämtar det nya var sjätte sekund, och spelet säger till när något läggs in",
+   "k": 0.8,
+   "a": null,
+   "t": 1798851948405,
+   "b0": 1798851948405
   }
  ],
  "klart": [
@@ -354,10 +363,6 @@
    "r": "Bygget: varje uppgift på en egen rad"
   },
   {
-   "id": "admin-live",
-   "r": "Bygget: nya uppgifter syns direkt, utan omstart"
-  },
-  {
    "id": "admin-notis",
    "r": "Bygget: notis när en uppgift läggs in eller börjar göras"
   },
@@ -451,6 +456,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Bygget: nya uppgifter syns direkt, utan omstart",
+   "t": 1798851948405
+  },
   {
    "s": "klart",
    "r": "Det går inte att spola fram tiden",
