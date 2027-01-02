@@ -1,17 +1,16 @@
 {
- "t": 1798913591923,
- "nu": [
+ "t": 1798915145794,
+ "nu": [],
+ "klart": [
   {
    "id": "hem-hacka",
    "r": "Egen grotta: hacka ut rummet själv",
-   "x": "Väggen går att hacka och rummet växer precis där. Testas nu.",
-   "k": 0.8,
-   "a": null,
-   "t": 1798913591915,
-   "b0": 1798912277350
-  }
- ],
- "klart": [
+   "x": "Ett litet hål från början. Tryck på väggen så hackar Coron och rummet växer precis där. Längre ut är berget hårdare, och ibland sitter det något i väggen. Bara Admin ser den.",
+   "b": [
+    "b/hem-hacka-b9abd186-872x1136.jpg"
+   ],
+   "t": 1798915145674
+  },
   {
    "id": "admin-utan-oversikt",
    "r": "Admin: fliken Översikt är borta",
@@ -332,13 +331,6 @@
    "x": "Sidan Bygget uppdaterar sig själv medan den är öppen, och spelet säger till överst på skärmen var man än är. Ingen omstart behövs.",
    "b": [],
    "t": 1798852886786
-  },
-  {
-   "id": "admin-alla",
-   "r": "Varje uppgift har en egen rad",
-   "x": "Allt som ska göras ligger nu på sidan Bygget, en rad för varje sak. Nya uppgifter läggs in var för sig.",
-   "b": [],
-   "t": 1798852884849
   }
  ],
  "kvar": [
@@ -394,6 +386,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Egen grotta: hacka ut rummet själv",
+   "t": 1798915145674
+  },
   {
    "s": "nu",
    "r": "Egen grotta: hacka ut rummet själv",
@@ -588,11 +585,6 @@
    "s": "klart",
    "r": "Figurerna vänder sig dit de går",
    "t": 1798898867435
-  },
-  {
-   "s": "nu",
-   "r": "Nya odds",
-   "t": 1798898796409
   }
  ]
 }
