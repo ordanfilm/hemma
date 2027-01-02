@@ -1,6 +1,16 @@
 {
- "t": 1798898791285,
- "nu": [],
+ "t": 1798898796410,
+ "nu": [
+  {
+   "id": "odds-trappa",
+   "r": "Nya odds",
+   "x": "Epic, Legendary och Mythic kommer oftare. Radiant och uppåt blir svårare.",
+   "k": 0.5,
+   "a": null,
+   "t": 1798898796409,
+   "b0": 1798898796409
+  }
+ ],
  "klart": [
   {
    "id": "vrid-gubbar",
@@ -335,11 +345,6 @@
  ],
  "kvar": [
   {
-   "id": "odds-trappa",
-   "r": "Nya odds: Epic, Legendary och Mythic oftare, Radiant och uppåt svårare",
-   "t": 1798898218012
-  },
-  {
    "id": "tur-vagg",
    "r": "Turen i verkstaden: dubbelt så ofta upp till Mythic, bara lite för Radiant",
    "t": 1798898218012
@@ -366,6 +371,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Nya odds",
+   "t": 1798898796409
+  },
   {
    "s": "klart",
    "r": "Figurerna vänder sig dit de går",
@@ -560,11 +570,6 @@
    "s": "nu",
    "r": "Ny kropp: Thorium",
    "t": 1798861562543
-  },
-  {
-   "s": "klart",
-   "r": "First Life har fått en ny kropp",
-   "t": 1798859554570
   }
  ]
 }
