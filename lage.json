@@ -1,6 +1,16 @@
 {
- "t": 1798908862502,
- "nu": [],
+ "t": 1798908865361,
+ "nu": [
+  {
+   "id": "admin-status",
+   "r": "Admin: Bygget heter Status och kommer först",
+   "x": "Status blir det första man ser på sidan Admin.",
+   "k": 0.3,
+   "a": null,
+   "t": 1798908865360,
+   "b0": 1798908865360
+  }
+ ],
  "klart": [
   {
    "id": "admin-oversikt",
@@ -336,14 +346,14 @@
    "id": "admin-utan-oversikt",
    "r": "Admin: fliken Översikt tas bort",
    "t": 1798908862499
-  },
-  {
-   "id": "admin-status",
-   "r": "Admin: Bygget heter Status och kommer först",
-   "t": 1798908862499
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Admin: Bygget heter Status och kommer först",
+   "t": 1798908865360
+  },
   {
    "s": "ko",
    "r": "Admin: Bygget heter Status och kommer först",
@@ -538,11 +548,6 @@
    "s": "ko",
    "r": "Admin: lägg till en spelare som vän",
    "t": 1798894580284
-  },
-  {
-   "s": "klart",
-   "r": "Admin: alla som har ett konto",
-   "t": 1798894280461
   }
  ]
 }
