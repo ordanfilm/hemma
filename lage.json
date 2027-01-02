@@ -1,5 +1,5 @@
 {
- "t": 1798900473092,
+ "t": 1798900475237,
  "nu": [],
  "klart": [
   {
@@ -324,19 +324,14 @@
    "t": 1798839718056
   },
   {
-   "id": "tur-vagg",
-   "r": "Turen hjälper mest upp till Mythic",
-   "x": "Full tur gör allt upp till Mythic ungefär dubbelt så vanligt, men Radiant och uppåt bara en halv gång vanligare. Väggen går inte att köpa sig förbi.",
+   "id": "mythic-senast",
+   "r": "En Mythic inom 2 000 stenar",
+   "x": "En Epic kommer inom 60 stenar, en Legendary inom 400 och en Mythic inom 2 000. Alla som redan spelar får en Mythic inom 600 stenar.",
    "b": [],
    "t": 978445920000
   }
  ],
  "kvar": [
-  {
-   "id": "mythic-senast",
-   "r": "En Mythic kommer alltid inom 2 000 stenar, Epic och Legendary snabbare",
-   "t": 1798898218012
-  },
   {
    "id": "hopp-radiant",
    "r": "Chansen på Radiant växer för varje sten tills man får en",
@@ -369,6 +364,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "En Mythic inom 2 000 stenar",
+   "t": 1798900475235
+  },
   {
    "s": "klart",
    "r": "Turen hjälper mest upp till Mythic",
@@ -563,11 +563,6 @@
    "s": "nu",
    "r": "Ny kropp: Sea Sparkle",
    "t": 1798875498744
-  },
-  {
-   "s": "klart",
-   "r": "Radon har fått en ny kropp",
-   "t": 1798875495433
   }
  ]
 }
