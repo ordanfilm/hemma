@@ -1,13 +1,13 @@
 {
- "t": 1798905731975,
+ "t": 1798906496764,
  "nu": [
   {
    "id": "admin-sida",
    "r": "Admin: en sida med allt",
-   "x": "Översikt, Bygget, Spelare och alla Coros får varsin flik på samma sida.",
-   "k": 0.1,
+   "x": "Översikt, Bygget, Spelare och alla Coros har varsin flik. Läggs ut nu.",
+   "k": 0.9,
    "a": null,
-   "t": 1798905731972,
+   "t": 1798906496762,
    "b0": 1798905731972
   }
  ],
