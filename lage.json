@@ -1,5 +1,5 @@
 {
- "t": 1798909576157,
+ "t": 1798912274346,
  "nu": [],
  "klart": [
   {
@@ -331,8 +331,119 @@
    "t": 1798852884849
   }
  ],
- "kvar": [],
+ "kvar": [
+  {
+   "id": "hem-hacka",
+   "r": "Egen grotta: hacka ut rummet själv",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-inreda",
+   "r": "Egen grotta: inreda med saker",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-djup",
+   "r": "Egen grotta: väggar och golv från djupen",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-coros",
+   "r": "Egen grotta: dina Coros bor där",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-staty",
+   "r": "Egen grotta: staty av ditt finaste fynd",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-knapp",
+   "r": "Egen grotta: hemknapp i Grottan",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-oppning",
+   "r": "Egen grotta: din öppning i Lobbyn",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-gor",
+   "r": "Egen grotta: saker som gör något",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-besok",
+   "r": "Egen grotta: bjud in vänner",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-avtryck",
+   "r": "Egen grotta: gäster lämnar avtryck",
+   "t": 1798912274344
+  },
+  {
+   "id": "hem-sallsynt",
+   "r": "Egen grotta: sällsynta saker att hitta och byta",
+   "t": 1798912274344
+  }
+ ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Egen grotta: sällsynta saker att hitta och byta",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: gäster lämnar avtryck",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: bjud in vänner",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: saker som gör något",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: din öppning i Lobbyn",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: hemknapp i Grottan",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: staty av ditt finaste fynd",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: dina Coros bor där",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: väggar och golv från djupen",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: inreda med saker",
+   "t": 1798912274344
+  },
+  {
+   "s": "ko",
+   "r": "Egen grotta: hacka ut rummet själv",
+   "t": 1798912274344
+  },
   {
    "s": "klart",
    "r": "Admin: fliken Översikt är borta",
@@ -477,61 +588,6 @@
    "s": "klart",
    "r": "Figurerna vänder sig dit de går",
    "t": 1798898791153
-  },
-  {
-   "s": "ko",
-   "r": "Nya spelare får sin första Legendary och Mythic snabbare",
-   "t": 1798898218012
-  },
-  {
-   "s": "ko",
-   "r": "Byt upp: alla 15 Mythic blir en säker Radiant",
-   "t": 1798898218012
-  },
-  {
-   "s": "ko",
-   "r": "Chansen på Radiant växer för varje sten tills man får en",
-   "t": 1798898218012
-  },
-  {
-   "s": "ko",
-   "r": "En Mythic kommer alltid inom 2 000 stenar, Epic och Legendary snabbare",
-   "t": 1798898218012
-  },
-  {
-   "s": "ko",
-   "r": "Turen i verkstaden: dubbelt så ofta upp till Mythic, bara lite för Radiant",
-   "t": 1798898218012
-  },
-  {
-   "s": "ko",
-   "r": "Nya odds: Epic, Legendary och Mythic oftare, Radiant och uppåt svårare",
-   "t": 1798898218012
-  },
-  {
-   "s": "nu",
-   "r": "Nya gubbarna vänder sig i Grottan",
-   "t": 1798896390941
-  },
-  {
-   "s": "klart",
-   "r": "Admin: graf över nya spelare",
-   "t": 1798895500998
-  },
-  {
-   "s": "klart",
-   "r": "Admin: gå till spelaren",
-   "t": 1798895498899
-  },
-  {
-   "s": "klart",
-   "r": "Admin: lägg till som vän",
-   "t": 1798895496853
-  },
-  {
-   "s": "nu",
-   "r": "Admin: graf över nya spelare",
-   "t": 1798894583241
   }
  ]
 }
