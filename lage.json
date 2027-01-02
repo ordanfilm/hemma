@@ -1,5 +1,5 @@
 {
- "t": 1798893831949,
+ "t": 1798893833904,
  "nu": [
   {
    "id": "admin-konton",
@@ -27,6 +27,15 @@
    "a": null,
    "t": 1798893830075,
    "b0": 1798893267153
+  },
+  {
+   "id": "admin-profil",
+   "r": "Admin: öppna en spelare och se profilen",
+   "x": "Klar och provad. Kommer i nästa version av spelet.",
+   "k": 0.9,
+   "a": null,
+   "t": 1798893833903,
+   "b0": 1798893833903
   }
  ],
  "klart": [
@@ -367,14 +376,13 @@
    "t": 1798673063586
   }
  ],
- "kvar": [
-  {
-   "id": "admin-profil",
-   "r": "Admin: öppna en spelare och se profilen",
-   "t": 1798892582942
-  }
- ],
+ "kvar": [],
  "h": [
+  {
+   "s": "nu",
+   "r": "Admin: öppna en spelare och se profilen",
+   "t": 1798893833903
+  },
   {
    "s": "nu",
    "r": "Autoclickern på datorn ska stoppas",
@@ -569,11 +577,6 @@
    "s": "klart",
    "r": "Ingen extra chans längre",
    "t": 1798854488386
-  },
-  {
-   "s": "klart",
-   "r": "De som hör hemma på ett djup",
-   "t": 1798854486819
   }
  ]
 }
