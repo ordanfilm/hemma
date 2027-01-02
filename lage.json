@@ -1,5 +1,5 @@
 {
- "t": 1798901764179,
+ "t": 1798905509433,
  "nu": [],
  "klart": [
   {
@@ -331,8 +331,39 @@
    "t": 978447300000
   }
  ],
- "kvar": [],
+ "kvar": [
+  {
+   "id": "admin-sida",
+   "r": "Admin: en sida med allt",
+   "t": 1798905509431
+  },
+  {
+   "id": "admin-profil-rad",
+   "r": "Admin: tydlig rad i profilen",
+   "t": 1798905509431
+  },
+  {
+   "id": "admin-oversikt",
+   "r": "Admin: översikt först",
+   "t": 1798905509431
+  }
+ ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Admin: översikt först",
+   "t": 1798905509431
+  },
+  {
+   "s": "ko",
+   "r": "Admin: tydlig rad i profilen",
+   "t": 1798905509431
+  },
+  {
+   "s": "ko",
+   "r": "Admin: en sida med allt",
+   "t": 1798905509431
+  },
   {
    "s": "klart",
    "r": "Rare öppnas lika snabbt",
@@ -517,21 +548,6 @@
    "s": "nu",
    "r": "Andra ser nivå VI till X",
    "t": 1798892611406
-  },
-  {
-   "s": "nu",
-   "r": "Admin: se alla som har ett konto",
-   "t": 1798892586224
-  },
-  {
-   "s": "ko",
-   "r": "Admin: öppna en spelare och se profilen",
-   "t": 1798892582942
-  },
-  {
-   "s": "ko",
-   "r": "Admin: se alla som har ett konto",
-   "t": 1798892582942
   }
  ]
 }
