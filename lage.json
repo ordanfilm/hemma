@@ -1,5 +1,5 @@
 {
- "t": 1798855078685,
+ "t": 1798855081080,
  "nu": [
   {
    "id": "o18-6",
@@ -8,18 +8,18 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "bytupp-alla",
-   "r": "Byt upp alla på en gång",
-   "x": "En knapp byter upp allt man har för många av",
-   "k": 0.9,
-   "a": null,
-   "t": 1798854493344,
-   "b0": 1798854493344
   }
  ],
  "klart": [
+  {
+   "id": "bytupp-alla",
+   "r": "Byt upp alla på en gång",
+   "x": "En egen knapp byter upp allt som räcker och visar allt man fick. Den finaste av varje sort blir kvar. Väckta, nivå II och uppåt, de som arbetar och de över 95 i renhet rörs aldrig.",
+   "b": [
+    "b/bytupp-alla-23238417-900x642.jpg"
+   ],
+   "t": 1798855080952
+  },
   {
    "id": "bytupp-rad",
    "r": "Byt upp flera gånger i rad",
@@ -338,15 +338,6 @@
    "x": "Nästa Coro görs nu i ordning en hel sten i förväg, lite i taget. Förut gjordes allt på en gång precis när stenen sprack. Entrén är också lättare för telefonen. Allt ser likadant ut.",
    "b": [],
    "t": 1798576962357
-  },
-  {
-   "id": "samlingen",
-   "r": "Coro Collection",
-   "x": "Samlingens sida heter Coro Collection, på svenska Coro-samlingen. I menyn står det korta ordet kvar, för där får inte hela namnet plats.",
-   "b": [
-    "b/samlingen-fc35364c-880x1070.jpg"
-   ],
-   "t": 1798572208064
   }
  ],
  "kvar": [
@@ -420,6 +411,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Byt upp alla på en gång",
+   "t": 1798855080952
+  },
   {
    "s": "klart",
    "r": "Byt upp flera gånger i rad",
