@@ -1,6 +1,16 @@
 {
- "t": 1798881657967,
- "nu": [],
+ "t": 1798881662336,
+ "nu": [
+  {
+   "id": "kropp-fluorite",
+   "r": "Ny kropp: Fluorite",
+   "x": "Den sista av de tio. Den fotas just nu.",
+   "k": 0.5,
+   "a": null,
+   "t": 1798881662335,
+   "b0": 1798881662335
+  }
+ ],
  "klart": [
   {
    "id": "kropp-wisp",
@@ -341,15 +351,16 @@
  ],
  "kvar": [
   {
-   "id": "kropp-fluorite",
-   "r": "Ny kropp: Fluorite"
-  },
-  {
    "id": "niva-andra",
    "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Ny kropp: Fluorite",
+   "t": 1798881662335
+  },
   {
    "s": "klart",
    "r": "Will o' Wisp har fått en ny kropp",
@@ -544,11 +555,6 @@
    "s": "klart",
    "r": "Varje uppgift har en egen rad",
    "t": 1798852884849
-  },
-  {
-   "s": "nu",
-   "r": "Bygget: nya uppgifter syns direkt, utan omstart",
-   "t": 1798851948405
   }
  ]
 }
