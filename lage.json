@@ -1,7 +1,16 @@
 {
- "t": 1798906973418,
+ "t": 1798906976408,
  "nu": [],
  "klart": [
+  {
+   "id": "admin-profil-rad",
+   "r": "Admin: tydlig rad i profilen",
+   "x": "Raden ligger direkt under namnet på sidan Vänner, och inte längre i Inställningar.",
+   "b": [
+    "b/admin-profil-rad-2528ae5b-872x879.jpg"
+   ],
+   "t": 1798906976273
+  },
   {
    "id": "admin-sida",
    "r": "Admin: en sida med allt",
@@ -320,23 +329,9 @@
     "b/o18-7-0d3f2caf-660x1434.jpg"
    ],
    "t": 1798843675143
-  },
-  {
-   "id": "o18-5",
-   "r": "Dolda gångar och hål i golvet",
-   "x": "Några gångar i Grottan är rasade. Auran, strålen eller hackan öppnar dem, och golvet lyser under fötterna där inne. I golvet finns hål som man ramlar ner i och kommer ut någon annanstans.",
-   "b": [
-    "b/o18-5-150063e8-900x923.jpg"
-   ],
-   "t": 1798839718056
   }
  ],
  "kvar": [
-  {
-   "id": "admin-profil-rad",
-   "r": "Admin: tydlig rad i profilen",
-   "t": 1798905509431
-  },
   {
    "id": "admin-oversikt",
    "r": "Admin: översikt först",
@@ -344,6 +339,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Admin: tydlig rad i profilen",
+   "t": 1798906976273
+  },
   {
    "s": "klart",
    "r": "Admin: en sida med allt",
@@ -538,11 +538,6 @@
    "s": "klart",
    "r": "Autoclickern på datorn stoppas",
    "t": 1798894273604
-  },
-  {
-   "s": "nu",
-   "r": "Admin: öppna en spelare och se profilen",
-   "t": 1798893833903
   }
  ]
 }
