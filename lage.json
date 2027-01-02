@@ -1,5 +1,5 @@
 {
- "t": 1798893835634,
+ "t": 1798894273737,
  "nu": [
   {
    "id": "admin-konton",
@@ -20,15 +20,6 @@
    "b0": 1798892611406
   },
   {
-   "id": "autoclicker-dator",
-   "r": "Autoclickern på datorn ska stoppas",
-   "x": "Programmet stoppas nu efter ungefär tre sekunder. Kommer i nästa version av spelet.",
-   "k": 0.8,
-   "a": null,
-   "t": 1798893830075,
-   "b0": 1798893267153
-  },
-  {
    "id": "admin-profil",
    "r": "Admin: öppna en spelare och se profilen",
    "x": "Klar och provad. Kommer i nästa version av spelet.",
@@ -39,6 +30,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "autoclicker-dator",
+   "r": "Autoclickern på datorn stoppas",
+   "x": "OP Auto Clicker fastnar efter ungefär tre sekunder. Stenen slår upp ögat, och programmet får inte ett hugg till.",
+   "b": [
+    "b/autoclicker-dator-1c367881-872x656.jpg"
+   ],
+   "t": 1798894273604
+  },
   {
    "id": "golv-duellen",
    "r": "Stenarna ligger kvar på golvet i duellen",
@@ -365,19 +365,15 @@
     "b/svartgolv-ffc06d99-900x1211.jpg"
    ],
    "t": 1798710398493
-  },
-  {
-   "id": "trailer",
-   "r": "Trailern är klar",
-   "x": "46 sekunder i full skärpa. Filmscener där två Coros möts i en grotta, blandat med riktigt spel. Stående format, gjord för TikTok.",
-   "b": [
-    "b/trailer-8d93665d-786x1397.jpg"
-   ],
-   "t": 1798673063586
   }
  ],
  "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Autoclickern på datorn stoppas",
+   "t": 1798894273604
+  },
   {
    "s": "nu",
    "r": "Admin: öppna en spelare och se profilen",
@@ -572,11 +568,6 @@
    "s": "nu",
    "r": "Byt upp flera gånger i rad",
    "t": 1798854491728
-  },
-  {
-   "s": "klart",
-   "r": "Ingen extra chans längre",
-   "t": 1798854488386
   }
  ]
 }
