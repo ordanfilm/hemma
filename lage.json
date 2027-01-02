@@ -1,6 +1,16 @@
 {
- "t": 1798912274346,
- "nu": [],
+ "t": 1798912277351,
+ "nu": [
+  {
+   "id": "hem-hacka",
+   "r": "Egen grotta: hacka ut rummet själv",
+   "x": "Ett litet hål i berget som du gör större själv. Syns bara för admin.",
+   "k": 0.05,
+   "a": null,
+   "t": 1798912277350,
+   "b0": 1798912277350
+  }
+ ],
  "klart": [
   {
    "id": "admin-utan-oversikt",
@@ -333,11 +343,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-hacka",
-   "r": "Egen grotta: hacka ut rummet själv",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-inreda",
    "r": "Egen grotta: inreda med saker",
    "t": 1798912274344
@@ -389,6 +394,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Egen grotta: hacka ut rummet själv",
+   "t": 1798912277350
+  },
   {
    "s": "ko",
    "r": "Egen grotta: sällsynta saker att hitta och byta",
@@ -583,11 +593,6 @@
    "s": "nu",
    "r": "Nya odds",
    "t": 1798898796409
-  },
-  {
-   "s": "klart",
-   "r": "Figurerna vänder sig dit de går",
-   "t": 1798898791153
   }
  ]
 }
