@@ -1,5 +1,5 @@
 {
- "t": 1798892586226,
+ "t": 1798892611408,
  "nu": [
   {
    "id": "admin-konton",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798892586224,
    "b0": 1798892586224
+  },
+  {
+   "id": "niva-andra",
+   "r": "Andra ser nivå VI till X",
+   "x": "Den som har en Coro på nivå VI eller högre ska se ut så för alla andra också.",
+   "k": 0.2,
+   "a": null,
+   "t": 1798892611406,
+   "b0": 1798892611406
   }
  ],
  "klart": [
@@ -351,16 +360,17 @@
  ],
  "kvar": [
   {
-   "id": "niva-andra",
-   "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
-  },
-  {
    "id": "admin-profil",
    "r": "Admin: öppna en spelare och se profilen",
    "t": 1798892582942
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Andra ser nivå VI till X",
+   "t": 1798892611406
+  },
   {
    "s": "nu",
    "r": "Admin: se alla som har ett konto",
@@ -555,11 +565,6 @@
    "s": "klart",
    "r": "Chanserna är lika på alla djup",
    "t": 1798854485133
-  },
-  {
-   "s": "nu",
-   "r": "Chanserna blir lika på alla djup",
-   "t": 1798853695811
   }
  ]
 }
