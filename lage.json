@@ -1,5 +1,5 @@
 {
- "t": 1798859550547,
+ "t": 1798859552701,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -12,6 +12,15 @@
   }
  ],
  "klart": [
+  {
+   "id": "kropp-phosphorus",
+   "r": "Phosphorus har fått en ny kropp",
+   "x": "Ena halvan är svart sten. Den andra halvan har tänt sig själv och lyser grön.",
+   "b": [
+    "b/kropp-phosphorus-66b6d4e9-872x702.jpg"
+   ],
+   "t": 1798859552610
+  },
   {
    "id": "kropp-neon",
    "r": "Neon har fått en ny kropp",
@@ -334,23 +343,12 @@
    "x": "Det mjukare bytet är borttaget. Det är precis som det var innan igen.",
    "b": [],
    "t": 1798586283954
-  },
-  {
-   "id": "vibbar",
-   "r": "Vibrationen bara när man slår stenen",
-   "x": "Och när man trycker bort en Coro för att gå vidare. Inte medan stenen öppnas.",
-   "b": [],
-   "t": 1798586282096
   }
  ],
  "kvar": [
   {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
-  },
-  {
-   "id": "kropp-phosphorus",
-   "r": "Ny kropp: Phosphorus"
   },
   {
    "id": "kropp-firstlife",
@@ -382,6 +380,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Phosphorus har fått en ny kropp",
+   "t": 1798859552610
+  },
   {
    "s": "klart",
    "r": "Neon har fått en ny kropp",
