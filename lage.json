@@ -1,5 +1,5 @@
 {
- "t": 1798900481193,
+ "t": 1798900483079,
  "nu": [],
  "klart": [
   {
@@ -324,19 +324,16 @@
    "t": 1798839718056
   },
   {
-   "id": "forsta-fynden",
-   "r": "Snabbare första fynd för nya",
-   "x": "En ny spelare får sin första Legendary inom 120 stenar och sin första Mythic inom 600.",
-   "b": [],
+   "id": "trappan",
+   "r": "Egna odds för varje Coro",
+   "x": "Alla 144 ligger i en enda trappa. Den som är värd mer är alltid svårare att hitta, på alla djup. Tryck på en skugga i Samlingen så står chansen.",
+   "b": [
+    "b/trappan-827d31a1-872x1380.jpg"
+   ],
    "t": 978445920000
   }
  ],
  "kvar": [
-  {
-   "id": "trappan",
-   "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
-   "t": 1798899089262
-  },
   {
    "id": "nova-armar",
    "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
@@ -349,6 +346,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Egna odds för varje Coro",
+   "t": 1798900482971
+  },
   {
    "s": "klart",
    "r": "Snabbare första fynd för nya",
@@ -543,11 +545,6 @@
    "s": "klart",
    "r": "Will o' Wisp har fått en ny kropp",
    "t": 1798881657870
-  },
-  {
-   "s": "nu",
-   "r": "Ny kropp: Will o' Wisp",
-   "t": 1798880409698
   }
  ]
 }
