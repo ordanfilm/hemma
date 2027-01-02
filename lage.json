@@ -1,5 +1,5 @@
 {
- "t": 1798847574855,
+ "t": 1798850099470,
  "nu": [
   {
    "id": "o18-6",
@@ -8,17 +8,18 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "o18-8",
-   "r": "Nivåer upp till X",
-   "x": "Varje nivå över I är ett ljus till som far runt din Coro. Provas nu.",
-   "k": 0.9,
-   "a": "8 av 10",
-   "t": 1798847572962
   }
  ],
  "klart": [
+  {
+   "id": "o18-8",
+   "r": "Nivåer upp till X",
+   "x": "Nivå II till IX ger fler ljus runt Coron och en större aura. På X blir ljusen en ring av sten och ljus. Från V räcker en till på V för varje steg.",
+   "b": [
+    "b/o18-8-273f5852-900x639.jpg"
+   ],
+   "t": 1798850099254
+  },
   {
    "id": "o18-7",
    "r": "Renhetskristallen",
@@ -341,15 +342,6 @@
    "x": "Spelet stannade till när nästa Coro gjordes i ordning. Nu görs det vid sidan av spelet, så bilden rör sig hela tiden när man hackar och öppnar. Allt ser likadant ut.",
    "b": [],
    "t": 1798557898372
-  },
-  {
-   "id": "slagtext",
-   "r": "Siffran vid varje slag är borta",
-   "x": "När man slår på stenen flyger ingen siffra upp längre. Man ser sprickorna, strecket och takten.",
-   "b": [
-    "b/slagtext-26e97211-786x1704.jpg"
-   ],
-   "t": 1798555406577
   }
  ],
  "kvar": [
