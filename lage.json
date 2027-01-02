@@ -1,5 +1,5 @@
 {
- "t": 1798900475237,
+ "t": 1798900477209,
  "nu": [],
  "klart": [
   {
@@ -324,19 +324,14 @@
    "t": 1798839718056
   },
   {
-   "id": "mythic-senast",
-   "r": "En Mythic inom 2 000 stenar",
-   "x": "En Epic kommer inom 60 stenar, en Legendary inom 400 och en Mythic inom 2 000. Alla som redan spelar får en Mythic inom 600 stenar.",
+   "id": "hopp-radiant",
+   "r": "Chansen på Radiant växer",
+   "x": "Varje sten utan en Radiant eller bättre gör nästa lite lättare, som mest tre gånger. Den är aldrig säker, och börjar om när man får en.",
    "b": [],
    "t": 978445920000
   }
  ],
  "kvar": [
-  {
-   "id": "hopp-radiant",
-   "r": "Chansen på Radiant växer för varje sten tills man får en",
-   "t": 1798898218012
-  },
   {
    "id": "byt-upp-mythic",
    "r": "Byt upp: alla 15 Mythic blir en säker Radiant",
@@ -364,6 +359,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Chansen på Radiant växer",
+   "t": 1798900477206
+  },
   {
    "s": "klart",
    "r": "En Mythic inom 2 000 stenar",
@@ -558,11 +558,6 @@
    "s": "klart",
    "r": "Sea Sparkle har fått en ny kropp",
    "t": 1798880404409
-  },
-  {
-   "s": "nu",
-   "r": "Ny kropp: Sea Sparkle",
-   "t": 1798875498744
   }
  ]
 }
