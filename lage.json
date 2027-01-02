@@ -1,6 +1,16 @@
 {
- "t": 1798855672357,
- "nu": [],
+ "t": 1798855674056,
+ "nu": [
+  {
+   "id": "ren100-jatte",
+   "r": "Jätten bakom den som har 100 i renhet",
+   "x": "En jätte av eld i exakt samma form reser sig bakom Coron och gör allt den gör.",
+   "k": 0.2,
+   "a": null,
+   "t": 1798855674056,
+   "b0": 1798855674056
+  }
+ ],
  "klart": [
   {
    "id": "ren100-slar",
@@ -331,10 +341,6 @@
  ],
  "kvar": [
   {
-   "id": "ren100-jatte",
-   "r": "100 i renhet: en jätte av eld reser sig bakom Coron"
-  },
-  {
    "id": "ren100-mark",
    "r": "100 i renhet: marken lyfter där den går"
   },
@@ -392,6 +398,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Jätten bakom den som har 100 i renhet",
+   "t": 1798855674056
+  },
   {
    "s": "klart",
    "r": "100 i renhet slår tre rarities högre",
