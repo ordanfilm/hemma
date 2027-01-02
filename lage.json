@@ -1,5 +1,5 @@
 {
- "t": 1798854493345,
+ "t": 1798855078685,
  "nu": [
   {
    "id": "o18-6",
@@ -8,15 +8,6 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "bytupp-rad",
-   "r": "Byt upp flera gånger i rad",
-   "x": "Efter ett byte ligger nästa nio redan framme",
-   "k": 0.9,
-   "a": null,
-   "t": 1798854491728,
-   "b0": 1798854491728
   },
   {
    "id": "bytupp-alla",
@@ -29,6 +20,13 @@
   }
  ],
  "klart": [
+  {
+   "id": "bytupp-rad",
+   "r": "Byt upp flera gånger i rad",
+   "x": "När öppningen är slut kommer man tillbaka till samma sida, och nästa nio ligger redan framme. Man behöver inte gå ut och in.",
+   "b": [],
+   "t": 1798855078682
+  },
   {
    "id": "odds-saknad",
    "r": "Ingen extra chans längre",
@@ -422,6 +420,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Byt upp flera gånger i rad",
+   "t": 1798855078682
+  },
   {
    "s": "nu",
    "r": "Byt upp alla på en gång",
