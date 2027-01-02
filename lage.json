@@ -1,17 +1,16 @@
 {
- "t": 1798919564329,
- "nu": [
+ "t": 1798920541694,
+ "nu": [],
+ "klart": [
   {
    "id": "hem-coros",
-   "r": "Dina Coros flyttar in",
-   "x": "De sover när du kommer hem, vaknar, går omkring och värmer sig vid elden. Du väljer vilka som ska bo där.",
-   "k": 0.6,
-   "a": null,
-   "t": 1798919564328,
-   "b0": 1798919564328
-  }
- ],
- "klart": [
+   "r": "Dina Coros bor hemma hos dig",
+   "x": "De sover när du kommer hem, vaknar en i taget, går omkring och värmer sig vid elden. Under Inreda väljer du vilka sex som ska bo där.",
+   "b": [
+    "b/hem-coros-8c5eaf53-872x1242.jpg"
+   ],
+   "t": 1798920541563
+  },
   {
    "id": "hem-djup",
    "r": "Golv och väggar från varje djup",
@@ -340,13 +339,6 @@
    "x": "När öppningen är slut kommer man tillbaka till samma sida, och nästa nio ligger redan framme. Man behöver inte gå ut och in.",
    "b": [],
    "t": 1798855078682
-  },
-  {
-   "id": "odds-saknad",
-   "r": "Ingen extra chans längre",
-   "x": "Den Coro man saknar är precis lika svår som alla andra i sin rarity.",
-   "b": [],
-   "t": 1798854488386
   }
  ],
  "kvar": [
@@ -382,6 +374,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Dina Coros bor hemma hos dig",
+   "t": 1798920541563
+  },
   {
    "s": "nu",
    "r": "Dina Coros flyttar in",
@@ -576,11 +573,6 @@
    "s": "klart",
    "r": "Supernova går med armarna nere",
    "t": 1798901760264
-  },
-  {
-   "s": "nu",
-   "r": "Rare öppnas lika snabbt",
-   "t": 1798900488926
   }
  ]
 }
