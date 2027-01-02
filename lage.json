@@ -1,5 +1,5 @@
 {
- "t": 1798915150632,
+ "t": 1798915987814,
  "nu": [
   {
    "id": "hem-inreda",
@@ -383,9 +383,19 @@
    "id": "hem-sallsynt",
    "r": "Egen grotta: sällsynta saker att hitta och byta",
    "t": 1798912274344
+  },
+  {
+   "id": "kristall-gava",
+   "r": "Kristaller till alla som har konto, med en ruta som visar var de finns",
+   "t": 1798915987813
   }
  ],
  "h": [
+  {
+   "s": "ko",
+   "r": "Kristaller till alla som har konto, med en ruta som visar var de finns",
+   "t": 1798915987813
+  },
   {
    "s": "nu",
    "r": "Egen grotta: inreda",
@@ -580,11 +590,6 @@
    "s": "ko",
    "r": "Rare öppnas lika snabbt som Common och Uncommon",
    "t": 1798900200541
-  },
-  {
-   "s": "ko",
-   "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
-   "t": 1798899820884
   }
  ]
 }
