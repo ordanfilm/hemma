@@ -1,5 +1,5 @@
 {
- "t": 1798855675907,
+ "t": 1798855677563,
  "nu": [
   {
    "id": "ren100-jatte",
@@ -18,6 +18,15 @@
    "a": null,
    "t": 1798855675905,
    "b0": 1798855675905
+  },
+  {
+   "id": "byta-alla",
+   "r": "Byta med alla i Grottan",
+   "x": "Man kan byta med vem som helst som står i Grottan, inte bara vänner.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798855677562,
+   "b0": 1798855677562
   }
  ],
  "klart": [
@@ -394,15 +403,16 @@
    "r": "Ny kropp: Fluorite"
   },
   {
-   "id": "byta-alla",
-   "r": "Byta med vem som helst i Grottan, även om man inte är vänner"
-  },
-  {
    "id": "niva-andra",
    "r": "Nivå VI till X syns för andra (väntar på svar om databasen)"
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Byta med alla i Grottan",
+   "t": 1798855677562
+  },
   {
    "s": "nu",
    "r": "Bytesbordet i Grottan",
