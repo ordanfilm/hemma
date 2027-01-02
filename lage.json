@@ -1,15 +1,6 @@
 {
- "t": 1798900488928,
+ "t": 1798901760412,
  "nu": [
-  {
-   "id": "nova-armar",
-   "r": "Supernova går med armarna nere",
-   "x": "Armarna hänger och svänger mot benen när den går. Den lyfter dem när den jublar.",
-   "k": 0.7,
-   "a": null,
-   "t": 1798900486109,
-   "b0": 1798900486109
-  },
   {
    "id": "rare-snabb",
    "r": "Rare öppnas lika snabbt",
@@ -343,17 +334,22 @@
    "t": 1798839718056
   },
   {
-   "id": "trappan",
-   "r": "Egna odds för varje Coro",
-   "x": "Alla 144 ligger i en enda trappa. Den som är värd mer är alltid svårare att hitta, på alla djup. Tryck på en skugga i Samlingen så står chansen.",
+   "id": "nova-armar",
+   "r": "Supernova går med armarna nere",
+   "x": "Armarna hänger och svänger mot benen när den går och står. Den lyfter dem bara när den jublar eller vinkar.",
    "b": [
-    "b/trappan-827d31a1-872x1380.jpg"
+    "b/nova-armar-96f81922-872x642.jpg"
    ],
-   "t": 978445920000
+   "t": 978447300000
   }
  ],
  "kvar": [],
  "h": [
+  {
+   "s": "klart",
+   "r": "Supernova går med armarna nere",
+   "t": 1798901760264
+  },
   {
    "s": "nu",
    "r": "Rare öppnas lika snabbt",
@@ -548,11 +544,6 @@
    "s": "klart",
    "r": "Stenarna ligger kvar på golvet i duellen",
    "t": 1798891001174
-  },
-  {
-   "s": "klart",
-   "r": "Fluorite har fått en ny kropp",
-   "t": 1798889551330
   }
  ]
 }
