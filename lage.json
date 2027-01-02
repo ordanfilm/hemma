@@ -1,5 +1,5 @@
 {
- "t": 1798854491729,
+ "t": 1798854493345,
  "nu": [
   {
    "id": "o18-6",
@@ -17,6 +17,15 @@
    "a": null,
    "t": 1798854491728,
    "b0": 1798854491728
+  },
+  {
+   "id": "bytupp-alla",
+   "r": "Byt upp alla på en gång",
+   "x": "En knapp byter upp allt man har för många av",
+   "k": 0.9,
+   "a": null,
+   "t": 1798854493344,
+   "b0": 1798854493344
   }
  ],
  "klart": [
@@ -344,10 +353,6 @@
  ],
  "kvar": [
   {
-   "id": "bytupp-alla",
-   "r": "Byt upp alla på en gång"
-  },
-  {
    "id": "ren100-jatte",
    "r": "100 i renhet: en jätte av eld reser sig bakom Coron"
   },
@@ -417,6 +422,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Byt upp alla på en gång",
+   "t": 1798854493344
+  },
   {
    "s": "nu",
    "r": "Byt upp flera gånger i rad",
