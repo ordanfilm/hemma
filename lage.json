@@ -1,17 +1,14 @@
 {
- "t": 1798855670358,
- "nu": [
+ "t": 1798855672357,
+ "nu": [],
+ "klart": [
   {
    "id": "ren100-slar",
    "r": "100 i renhet slår tre rarities högre",
    "x": "När två auror möts slår den som har 100 i renhet alla upp till tre rarities högre. Har båda 100 vinner den högre.",
-   "k": 0.9,
-   "a": null,
-   "t": 1798855082900,
-   "b0": 1798855082900
-  }
- ],
- "klart": [
+   "b": [],
+   "t": 1798855672356
+  },
   {
    "id": "tradgard-void",
    "r": "Ingen skadas av auror i trädgården",
@@ -330,15 +327,6 @@
     "b/vackta-a22d4ace-900x1413.jpg"
    ],
    "t": 1798581242288
-  },
-  {
-   "id": "appikonen",
-   "r": "Ny appikon",
-   "x": "En sten som just har öppnats, full av kristaller, och någon därinne som tittar ut.",
-   "b": [
-    "b/appikonen-f0cf2d90-900x900.jpg"
-   ],
-   "t": 1798578724270
   }
  ],
  "kvar": [
@@ -404,6 +392,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "100 i renhet slår tre rarities högre",
+   "t": 1798855672356
+  },
   {
    "s": "klart",
    "r": "Ingen skadas av auror i trädgården",
