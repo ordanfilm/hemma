@@ -1,5 +1,5 @@
 {
- "t": 1798917862681,
+ "t": 1798917865244,
  "nu": [
   {
    "id": "hem-inreda",
@@ -9,6 +9,15 @@
    "a": null,
    "t": 1798915150631,
    "b0": 1798915150631
+  },
+  {
+   "id": "odds-lattare",
+   "r": "Lättare att få Mythic och allt över",
+   "x": "Chansen höjs, mest från Mythic och uppåt, och man ska alltid få något riktigt bra inom ett visst antal stenar.",
+   "k": 0.2,
+   "a": null,
+   "t": 1798917865243,
+   "b0": 1798917865243
   }
  ],
  "klart": [
@@ -385,14 +394,14 @@
    "id": "hem-sallsynt",
    "r": "Egen grotta: sällsynta saker att hitta och byta",
    "t": 1798912274344
-  },
-  {
-   "id": "odds-lattare",
-   "r": "Lättare att få Mythic och allt över",
-   "t": 1798917862680
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Lättare att få Mythic och allt över",
+   "t": 1798917865243
+  },
   {
    "s": "ko",
    "r": "Lättare att få Mythic och allt över",
@@ -587,11 +596,6 @@
    "s": "klart",
    "r": "Chansen på Radiant växer",
    "t": 1798900477206
-  },
-  {
-   "s": "klart",
-   "r": "En Mythic inom 2 000 stenar",
-   "t": 1798900475235
   }
  ]
 }
