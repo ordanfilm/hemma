@@ -1,5 +1,5 @@
 {
- "t": 1798853695812,
+ "t": 1798854485135,
  "nu": [
   {
    "id": "o18-6",
@@ -8,18 +8,16 @@
    "k": 0.5,
    "a": "7 av 10",
    "t": 1798843680090
-  },
-  {
-   "id": "odds-djup",
-   "r": "Chanserna blir lika på alla djup",
-   "x": "Djupet ska inte göra det lättare att få de ovanligaste",
-   "k": 0.2,
-   "a": null,
-   "t": 1798853695811,
-   "b0": 1798853695811
   }
  ],
  "klart": [
+  {
+   "id": "odds-djup",
+   "r": "Chanserna är lika på alla djup",
+   "x": "En Mythic är lika svår i Kärnan som högst upp i berget, och det gäller alla sorter.",
+   "b": [],
+   "t": 1798854485133
+  },
   {
    "id": "fusk-klick",
    "r": "Autoclicker slutar fungera",
@@ -344,15 +342,6 @@
     "b/galjud-82d80fd5-900x638.jpg"
    ],
    "t": 1798569588313
-  },
-  {
-   "id": "aurag",
-   "r": "Auran när man går",
-   "x": "Lågan sitter på kroppen och lutar mjukt bakåt när man går, även när man går bredvid någon annan. Den avskurna fläcken på golvet är borta.",
-   "b": [
-    "b/aurag-067742f8-900x1617.jpg"
-   ],
-   "t": 1798569003326
   }
  ],
  "kvar": [
@@ -442,6 +431,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Chanserna är lika på alla djup",
+   "t": 1798854485133
+  },
   {
    "s": "nu",
    "r": "Chanserna blir lika på alla djup",
