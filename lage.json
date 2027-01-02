@@ -1,7 +1,14 @@
 {
- "t": 1798915145794,
+ "t": 1798915148903,
  "nu": [],
  "klart": [
+  {
+   "id": "hem-knapp",
+   "r": "Egen grotta: knappen hem",
+   "x": "En liten knapp uppe till höger i Grottan. Samma knapp går ut igen, eller så går man in i ljuset.",
+   "b": [],
+   "t": 1798915148902
+  },
   {
    "id": "hem-hacka",
    "r": "Egen grotta: hacka ut rummet själv",
@@ -324,13 +331,6 @@
    "x": "Telefonen säger till när något läggs i kön, börjar göras och blir klart. Mellan 23 och 8 samlas allt till en notis på morgonen.",
    "b": [],
    "t": 1798852888527
-  },
-  {
-   "id": "admin-live",
-   "r": "Nya uppgifter syns direkt",
-   "x": "Sidan Bygget uppdaterar sig själv medan den är öppen, och spelet säger till överst på skärmen var man än är. Ingen omstart behövs.",
-   "b": [],
-   "t": 1798852886786
   }
  ],
  "kvar": [
@@ -352,11 +352,6 @@
   {
    "id": "hem-staty",
    "r": "Egen grotta: staty av ditt finaste fynd",
-   "t": 1798912274344
-  },
-  {
-   "id": "hem-knapp",
-   "r": "Egen grotta: hemknapp i Grottan",
    "t": 1798912274344
   },
   {
@@ -386,6 +381,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Egen grotta: knappen hem",
+   "t": 1798915148902
+  },
   {
    "s": "klart",
    "r": "Egen grotta: hacka ut rummet själv",
@@ -580,11 +580,6 @@
    "s": "ko",
    "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
    "t": 1798899089262
-  },
-  {
-   "s": "klart",
-   "r": "Figurerna vänder sig dit de går",
-   "t": 1798898867435
   }
  ]
 }
