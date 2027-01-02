@@ -1,5 +1,5 @@
 {
- "t": 1798898865549,
+ "t": 1798898867535,
  "nu": [
   {
    "id": "odds-trappa",
@@ -332,6 +332,15 @@
     "b/o18-5-150063e8-900x923.jpg"
    ],
    "t": 1798839718056
+  },
+  {
+   "id": "vrid-gubbar",
+   "r": "Figurerna vänder sig dit de går",
+   "x": "I Grottan gick de nya figurerna baklänges när de gick bort från en. Nu vänder de sig dit de går, 61 stycken. De platta, som Galaxy och Snöflinga, går på sned så att de aldrig blir ett streck.",
+   "b": [
+    "b/vrid-gubbar-f509f382-872x951.jpg"
+   ],
+   "t": 978444240000
   }
  ],
  "kvar": [
@@ -362,6 +371,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Figurerna vänder sig dit de går",
+   "t": 1798898867435
+  },
   {
    "s": "nu",
    "r": "Nya odds",
@@ -556,11 +570,6 @@
    "s": "nu",
    "r": "100 i renhet: marken lyfter där den går",
    "t": 1798861566331
-  },
-  {
-   "s": "nu",
-   "r": "Ny kropp: Thorium",
-   "t": 1798861562543
   }
  ]
 }
