@@ -1,13 +1,13 @@
 {
- "t": 1798857845919,
+ "t": 1798857847506,
  "nu": [
   {
    "id": "ren100-jatte",
-   "r": "Jätten bakom den som har 100 i renhet",
-   "x": "En jätte av eld i exakt samma form reser sig bakom Coron och gör allt den gör.",
-   "k": 0.2,
+   "r": "Jätten av eld vid 100 i renhet",
+   "x": "En jätte av eld i Corons egen form reser sig bakom den.",
+   "k": 0.5,
    "a": null,
-   "t": 1798855674056,
+   "t": 1798857847505,
    "b0": 1798855674056
   }
  ],
