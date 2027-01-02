@@ -1,17 +1,16 @@
 {
- "t": 1798880421086,
- "nu": [
+ "t": 1798881657967,
+ "nu": [],
+ "klart": [
   {
    "id": "kropp-wisp",
-   "r": "Ny kropp: Will o' Wisp",
-   "x": "Den näst sista av de tio. Den fotas just nu.",
-   "k": 0.5,
-   "a": null,
-   "t": 1798880421085,
-   "b0": 1798880409698
-  }
- ],
- "klart": [
+   "r": "Will o' Wisp har fått en ny kropp",
+   "x": "En vandrare av kall eld utan ben. Armarna är lågor, och en liten låga svävar fritt bredvid handen.",
+   "b": [
+    "b/kropp-wisp-564997f3-872x613.jpg"
+   ],
+   "t": 1798881657870
+  },
   {
    "id": "faller-ihop",
    "r": "Den som förlorar ramlar ihop på riktigt",
@@ -338,15 +337,6 @@
    "x": "Den som hade valt att vara en av fem sällsynta Coros kom inte in i Grottan. Nu kommer man in vem man än är.",
    "b": [],
    "t": 1798652906517
-  },
-  {
-   "id": "gavor",
-   "r": "Inslagna gåvor",
-   "x": "Skickar du en Coro till en vän kommer den i en egen sten. Vännen hackar upp den själv och ser vad det är först när stenen spricker. Ju finare den är, desto fler slag behövs.",
-   "b": [
-    "b/gavor-45900f96-892x956.jpg"
-   ],
-   "t": 1798652903575
   }
  ],
  "kvar": [
@@ -360,6 +350,11 @@
   }
  ],
  "h": [
+  {
+   "s": "klart",
+   "r": "Will o' Wisp har fått en ny kropp",
+   "t": 1798881657870
+  },
   {
    "s": "nu",
    "r": "Ny kropp: Will o' Wisp",
@@ -554,11 +549,6 @@
    "s": "nu",
    "r": "Bygget: nya uppgifter syns direkt, utan omstart",
    "t": 1798851948405
-  },
-  {
-   "s": "klart",
-   "r": "Det går inte att spola fram tiden",
-   "t": 1798851946316
   }
  ]
 }
