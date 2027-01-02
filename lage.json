@@ -1,6 +1,16 @@
 {
- "t": 1798915148903,
- "nu": [],
+ "t": 1798915150632,
+ "nu": [
+  {
+   "id": "hem-inreda",
+   "r": "Egen grotta: inreda",
+   "x": "Femton saker av sten, kristall, eld, lava och vatten. Man drar dem dit man vill, vrider och byter färg.",
+   "k": 0.7,
+   "a": null,
+   "t": 1798915150631,
+   "b0": 1798915150631
+  }
+ ],
  "klart": [
   {
    "id": "hem-knapp",
@@ -335,11 +345,6 @@
  ],
  "kvar": [
   {
-   "id": "hem-inreda",
-   "r": "Egen grotta: inreda med saker",
-   "t": 1798912274344
-  },
-  {
    "id": "hem-djup",
    "r": "Egen grotta: väggar och golv från djupen",
    "t": 1798912274344
@@ -381,6 +386,11 @@
   }
  ],
  "h": [
+  {
+   "s": "nu",
+   "r": "Egen grotta: inreda",
+   "t": 1798915150631
+  },
   {
    "s": "klart",
    "r": "Egen grotta: knappen hem",
@@ -575,11 +585,6 @@
    "s": "ko",
    "r": "Supernova ska ha armarna nere när den går, inte rakt upp",
    "t": 1798899820884
-  },
-  {
-   "s": "ko",
-   "r": "Egna odds för varje Coro: den som är värd mer är alltid svårare att hitta",
-   "t": 1798899089262
   }
  ]
 }
